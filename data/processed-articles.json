@@ -48,18 +48,6 @@
     "classified": true
   },
   {
-    "title": "Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure",
-    "link": "https://www.coindesk.com/markets/2026/11/26/nvidia-shipment-freeze-and-u-s-chip-curbs-put-ai-stocks-under-pressure",
-    "pubDate": "Thu, 26 Nov 2026 10:56:08 +0000",
-    "source": "CoinDesk",
-    "category": "ai",
-    "content": "U.S. export controls have halted Nvidia server shipments to four Southeast Asian countries and put billions in data centre financing under review.",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/6c262ffb248f38b82738fd0f2bad6b32172b1d0f-1900x1268.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "summary": "U.S. export controls have frozen Nvidia server shipments to four Southeast Asian countries, directly impacting data center infrastructure. This regulatory action has also placed billions in data centre financing under review, subsequently putting AI stocks under pressure.",
-    "importance": 9,
-    "classified": true
-  },
-  {
     "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
     "link": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Thu, 26 Nov 2026 21:33:47 +0000",
@@ -69,6 +57,18 @@
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CRF7Q3J730C588BDSC03H1/hi-why-has-central-bank-of-brazil-included-crypto-assets-in-trade-balance-new-2.png",
     "summary": "Binance has successfully completed its phased withdrawal recovery, which began on November 1st with Bitcoin withdrawals. This milestone comes four weeks after the significant $6.3 billion crypto theft.",
     "importance": 9,
+    "classified": true
+  },
+  {
+    "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+    "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+    "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
+    "source": "CoinDesk",
+    "category": "crypto",
+    "content": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/abc7d1dd01270fb8f15f16714372cfa1dcf787a9-2400x1600.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "summary": "Bybit has completed the postmortem report for its $1.4 billion hack but will not release it publicly. CTO Rockman Zhang stated that disclosing detailed information could provide an advantage to potential future attackers, similar to those who targeted Binance. Consequently, Bybit's public explanation continues to rely on preliminary forensic reports expected in 2025.",
+    "importance": 8,
     "classified": true
   },
   {
@@ -156,26 +156,14 @@
     "classified": true
   },
   {
-    "title": "New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech",
-    "link": "https://www.coindesk.com/policy/2026/11/26/new-york-attorney-general-wins-usd1-4-billion-ruling-against-founders-of-crypto-trading-firm-novatech",
-    "pubDate": "Thu, 26 Nov 2026 10:40:33 +0000",
-    "source": "CoinDesk",
+    "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+    "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Sat, 28 Nov 2026 13:28:00 +0000",
+    "source": "Cointelegraph",
     "category": "crypto",
-    "content": "AWS Mining and NovaTech founders Cynthia and Eddie Petion were ordered to pay $1.37 billion after defrauding hundreds of thousands of people, including 11,000 New Yorkers.",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/0a3586cd61e30172e145dfc3a8aa574e5042c267-2306x1297.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "summary": "The New York Attorney General has won a $1.37 billion ruling against Cynthia and Eddie Petion, founders of crypto trading firm NovaTech and AWS Mining. They were ordered to pay this amount after defrauding hundreds of thousands of people, including 11,000 New Yorkers.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "$7 billion of bitcoin options expire Friday, and the biggest bets look starkly different from October",
-    "link": "https://www.coindesk.com/markets/2026/11/26/usd7-billion-of-bitcoin-options-expire-friday-and-the-biggest-bets-look-starkly-different-from-october",
-    "pubDate": "Thu, 26 Nov 2026 08:01:33 +0000",
-    "source": "CoinDesk",
-    "category": "crypto",
-    "content": "Bitcoin options positioning has flipped bearish ahead of Friday’s $7 billion expiry, with traders piling into downside protection as volatility rises.",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/7df47bc493288e9906477fe85bd7ea2906e4e186-3200x1800.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "summary": "Approximately $7 billion worth of Bitcoin options are set to expire this Friday. Market positioning has turned bearish, with traders increasingly buying downside protection amidst rising volatility.",
+    "content": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8H5C1A6GBRN04YFGTX7SKRM/justin-sun-vs-trump.jpg",
+    "summary": "Justin Sun is urging exchanges to delist the Trump family-linked WLFI token. He also called for exchanges to issue warnings, restrict deposits, and require disclosure of where funds had gone.",
     "importance": 8,
     "classified": true
   },
@@ -228,6 +216,18 @@
     "classified": true
   },
   {
+    "title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
+    "link": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Fri, 27 Nov 2026 11:14:28 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8E8WVNGNK0E20925SNTZQAB/bitcoin-price-fall-960x640.webp",
+    "summary": "Bitcoin's seven-day moving average of its supply profit/loss ratio has dropped to an 11-year low. This development, coupled with nearly 20% month-to-date BTC price losses, is being interpreted as a new 'capitulation' signal for the cryptocurrency market.",
+    "importance": 8,
+    "classified": true
+  },
+  {
     "title": "‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express",
     "link": "https://cointelegraph.com/magazine/very-racist-netflix-sbf-series-bitmarts-319m-shortfall-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Thu, 26 Nov 2026 22:39:46 +0000",
@@ -261,6 +261,42 @@
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CJBJZM1MK2FZDDPQ6PK8RE/token-character-pushing-gavel.png",
     "summary": "Coinbase and Stand With Crypto contend that the UK's Financial Conduct Authority (FCA) is mismanaging DeFi regulation. They argue that the proposed rules could inadvertently block UK users from legitimate, regulated access to decentralized finance services.",
     "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+    "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "pubDate": "Sat, 28 Nov 2026 19:06:11 +0000",
+    "source": "CoinDesk",
+    "category": "crypto",
+    "content": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/8b9eafc261897071d833d5d80ed7831e8e6437d5-5712x4284.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "summary": "Latvia's central bank is taking a cautious approach regarding bitcoin reserve plans and tokenization. Meanwhile, Latvia's Financial Intelligence Unit supported a 10% crypto tax declaration window, even as it elevated the risk rating for crypto firms to medium-high.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+    "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+    "pubDate": "Sat, 28 Nov 2026 16:01:54 +0000",
+    "source": "CoinDesk",
+    "category": "crypto",
+    "content": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/bfd80702a660a5deef3d056a315228038910dde5-1405x790.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "summary": "Tether has increased its investment in Bitdeer by $10 million, adding nearly 10% to its holdings to a total of 41.45 million shares, despite previously holding through an 87% drop in Bitdeer's stock. This purchase also slightly diluted Tether's Class A voting stake to 17.9%.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+    "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+    "pubDate": "Sat, 28 Nov 2026 13:02:18 +0000",
+    "source": "CoinDesk",
+    "category": "crypto",
+    "content": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/8bb45156b2a59d73db97095476e11b37716d1f7b-6720x4480.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "summary": "The article describes the extremely negative sentiment surrounding Bitcoin, with a digital asset veteran questioning BTC's value amidst the ongoing bear market. Current market sentiment is characterized as being 'many layers below rock bottom'.",
+    "importance": 7,
     "classified": true
   },
   {
@@ -446,7 +482,7 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 27 Nov 2026 22:12:51 +0000",
+    "pubDate": "Sat, 28 Nov 2026 13:55:00 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -466,17 +502,6 @@
     "summary": "Bitcoin's price experienced renewed volatility, falling to local lows of $58,700 at the Wall Street open. This decline occurred as traditional markets, including stocks and gold, showed upward trends.",
     "importance": 5,
     "classified": true
-  },
-  {
-    "title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
-    "link": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 27 Nov 2026 11:14:28 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The seven-day moving average of Bitcoin’s supply profit/loss ratio hit an 11-year low as BTC price losses month-to-date remain near 20%.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8E8WVNGNK0E20925SNTZQAB/bitcoin-price-fall-960x640.webp",
-    "summary": "",
-    "importance": 5
   },
   {
     "title": "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs",
@@ -600,13 +625,13 @@
     "importance": 5
   },
   {
-    "title": "7 bizarre things crypto whales spent a fortune on",
-    "link": "https://cointelegraph.com/magazine/7-bizarre-things-crypto-whales-spent-a-fortune-on?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 26 Nov 2026 13:30:00 +0000",
-    "source": "Cointelegraph",
+    "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
+    "link": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
+    "pubDate": "Sat, 28 Nov 2026 15:16:48 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "The crypto rich have spent their fortunes on everything from dinosaur skeletons to rotting fruit, with some purchases defying belief.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8AJF5HX1DMMV7AVXD5FM0BD/transformed-surreal-scene.png",
+    "content": "Zhao said the show may be trying to shift public perception ahead of a possible pardon push for convicted FTX founder Sam Bankman-Fried.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/Tech-Conference-Speaker-on-CELO-Binance-Stage-unmarker.jpg",
     "summary": "",
     "importance": 5
   },
@@ -816,17 +841,6 @@
     "category": "crypto",
     "content": "Sens. Warren and Van Hollen sent two letters to SEC Chair Atkins demanding he rescind the innovation exemption and Regulation Crypto.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/gettyimages-2305951485-594x594-1.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Bitcoin miners hit by hashrate hijacking attack exploiting unencrypted connections",
-    "link": "https://www.theblock.co/news/ecosystems/2026-11-25-bitcoin-miners-hit-hashrate-hijacking-attack-exploiting-unencrypted-connections-446723",
-    "pubDate": "Wed, 25 Nov 2026 19:37:10 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Braiins warns that an attacker is redirecting miners' compute power to steal bitcoin mining rewards.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-1371375644-scaled.jpg",
     "summary": "",
     "importance": 5
   },
@@ -1051,6 +1065,28 @@
     "importance": 5
   },
   {
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "pubDate": "Sat, 28 Nov 2026 17:46:47 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "image": "",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "image": "",
+    "summary": "",
+    "importance": 5
+  },
+  {
     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
     "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
     "pubDate": "Thu, 26 Nov 2026 20:03:54 +0000",
@@ -1249,24 +1285,13 @@
     "importance": 5
   },
   {
-    "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-    "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-    "pubDate": "Tue, 24 Nov 2026 18:02:59 +0000",
-    "source": "TechCrunch AI",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "pubDate": "2026-11-28T18:54:58.000Z",
+    "source": "The Verge AI",
     "category": "ai",
-    "content": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-    "link": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-    "pubDate": "Tue, 24 Nov 2026 17:00:00 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
-    "image": "",
+    "content": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:\nDrag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.\nAnd:\nMove this slider to make background objects appear closer or farther away.\nThe Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "summary": "",
     "importance": 5
   },
@@ -1366,17 +1391,6 @@
     "category": "ai",
     "content": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it feel more like slop than the sort of polished film you'd expect from the director of sleek productions like Fight Club and The Social Network.\nFollowing a number of Cliff Booth critics screenings that took place last week ahead of the film's premiere on November 25th, moviegoers rushed to social med …\nRead the full story at The Verge.",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0363314_R2.jpg?quality=90&#038;strip=all&#038;crop=20.001873779297,0,79.998126220703,100",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Tidal will start banning AI-generated music next month",
-    "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-    "pubDate": "2026-11-24T17:17:09.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen.\nThe move comes just months after Tidal began labeling and demonetizing tracks identified as 100 percent AI-generated. In a post on X, Andersen says Tidal needed to take a more \"drastic\" measure, as AI music made up 43 percent of the tracks distributed to the platform in the last 90 days. \"We believe this will resonate with both artists and listeners alike, as 96% of all AI-generated songs recei …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25319678/STK301_Tidal_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "summary": "",
     "importance": 5
   },
@@ -1599,18 +1613,6 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ukraine-data-center-under-attack-1152x648.jpg",
     "summary": "",
     "importance": 5
-  },
-  {
-    "title": "Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving",
-    "link": "https://www.coindesk.com/markets/2026/11/26/bitcoin-little-changed-defi-tokens-lead-the-bounce-as-u-s-marks-thanksgiving",
-    "pubDate": "Thu, 26 Nov 2026 11:17:22 +0000",
-    "source": "CoinDesk",
-    "category": "crypto",
-    "content": "Bitcoin is holding near $60,800 after rebounding from Wednesday's $57,500 low, while DeFi and infrastructure tokens are gaining nearly twice as much.",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/55b49d453bf3450dcd675d81c5c526ac29136550-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "summary": "Bitcoin is holding steady near $60,800 after rebounding from a recent low of $57,500. Meanwhile, DeFi and infrastructure tokens are showing stronger performance, gaining nearly twice as much.",
-    "importance": 4,
-    "classified": true
   },
   {
     "title": "What was Coinbase worth while Nasdaq was closed?",
