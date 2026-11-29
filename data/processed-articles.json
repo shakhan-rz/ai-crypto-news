@@ -180,6 +180,30 @@
     "classified": true
   },
   {
+    "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+    "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Sun, 29 Nov 2026 10:38:00 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M20CE9T36VRN8990HWRW8AJS/hi-ledger-is-in-deep-trouble-that-may-only-just-be-starting.jpg",
+    "summary": "Pots Money IBS suffered an exploit resulting in $5.71 million in USDT being drained from the BNB Chain. The stolen funds are currently held in an identified wallet, while IBS has seen a complete 100% drop in value.",
+    "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+    "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Sun, 29 Nov 2026 07:55:00 +0000",
+    "source": "Cointelegraph",
+    "category": "ai",
+    "content": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8K4S4JASSB2XJ1DC8S8CKYD/elon-striped-bg.jpg",
+    "summary": "Elon Musk has stated that Google is seeking to rent additional computing capacity from SpaceX. This increased demand is primarily fueled by the rapid growth of AI companies, which is also driving substantial investment in data centers.",
+    "importance": 8,
+    "classified": true
+  },
+  {
     "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
     "link": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Sat, 28 Nov 2026 13:28:00 +0000",
@@ -296,6 +320,54 @@
     "content": "Coinbase and Stand With Crypto argue that the FCA’s proposed DeFi rules could leave UK users without regulated access to decentralized finance.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CJBJZM1MK2FZDDPQ6PK8RE/token-character-pushing-gavel.png",
     "summary": "Coinbase and Stand With Crypto contend that the UK's Financial Conduct Authority (FCA) is mismanaging DeFi regulation. They argue that the proposed rules could inadvertently block UK users from legitimate, regulated access to decentralized finance services.",
+    "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Spain moves to grant financial watchdog power to freeze crypto accounts",
+    "link": "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 26 Nov 2026 18:26:31 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "A new decree would allow Spain’s financial intelligence unit to suspend crypto accounts, with firms facing fines for noncompliance.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CCD2RN9Y8M1ZHAA60WA1ZA/frozen-token-with-spanish-flag.png",
+    "summary": "Spain is preparing a new decree that would empower its financial intelligence unit to freeze cryptocurrency accounts. Crypto firms operating in Spain would face penalties, including fines, for noncompliance with these new regulations.",
+    "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Crypto on notice as hawkish Fed risks December ‘meltdown’",
+    "link": "https://cointelegraph.com/markets/crypto-hawkish-fed-risks-december-meltdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 26 Nov 2026 17:39:53 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Economist Robin Brooks warned of dire consequences for stocks if the Federal Reserve fails to deliver dovish cues before the FOMC blackout period.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CA3FNTMVJ8NYKSJGRZZ4NT/hi-impact-of-fed-interest-rates-on-crypto-holders-2-960x640.webp",
+    "summary": "Economist Robin Brooks has issued a warning that stocks, including crypto, could face a \"meltdown\" in December if the Federal Reserve does not provide dovish signals. He cautioned against dire consequences if the Fed remains hawkish before the FOMC blackout period.",
+    "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "BIS chief Pablo Hernández de Cos set to become next ECB president: FT",
+    "link": "https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 26 Nov 2026 16:40:44 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The Spanish economist has questioned the viability of stablecoins for widespread payments while backing the development of a digital euro.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8C8RT1W7XDK23XH1A1525VP/hi-the-digital-euro-project-how-it-will-impact-the-current-financial-system-ecb.png",
+    "summary": "Pablo Hernández de Cos, the current BIS chief, is reportedly set to become the next ECB president. He has previously questioned the viability of stablecoins for widespread payments while advocating for the development of a digital euro.",
+    "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+    "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+    "pubDate": "Sat, 28 Nov 2026 22:09:15 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/drawkit-illustrations-5xlHjrzQO54-unsplash-1.jpg",
+    "summary": "A Russian venture capitalist, Bezrodnykh, has been revealed as a multibillion-dollar stakeholder in Tether, having invested in the stablecoin around 2017. Bezrodnykh was also a former executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
     "importance": 8,
     "classified": true
   },
@@ -576,72 +648,6 @@
     "classified": true
   },
   {
-    "title": "Spain moves to grant financial watchdog power to freeze crypto accounts",
-    "link": "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 26 Nov 2026 18:26:31 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "A new decree would allow Spain’s financial intelligence unit to suspend crypto accounts, with firms facing fines for noncompliance.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CCD2RN9Y8M1ZHAA60WA1ZA/frozen-token-with-spanish-flag.png",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Crypto on notice as hawkish Fed risks December ‘meltdown’",
-    "link": "https://cointelegraph.com/markets/crypto-hawkish-fed-risks-december-meltdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 26 Nov 2026 17:39:53 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Economist Robin Brooks warned of dire consequences for stocks if the Federal Reserve fails to deliver dovish cues before the FOMC blackout period.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CA3FNTMVJ8NYKSJGRZZ4NT/hi-impact-of-fed-interest-rates-on-crypto-holders-2-960x640.webp",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "BIS chief Pablo Hernández de Cos set to become next ECB president: FT",
-    "link": "https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 26 Nov 2026 16:40:44 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The Spanish economist has questioned the viability of stablecoins for widespread payments while backing the development of a digital euro.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8C8RT1W7XDK23XH1A1525VP/hi-the-digital-euro-project-how-it-will-impact-the-current-financial-system-ecb.png",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "How EU brokers could lose access to Kyrgyz crypto exchanges",
-    "link": "https://cointelegraph.com/news/how-eu-brokers-could-lose-access-to-kyrgyz-crypto-exchanges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 26 Nov 2026 15:45:07 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "A vote on Kyrgyzstan could make an exchange’s home country the deciding factor in whether a European broker can use it to settle a trade.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8C3GD14M87H9WKHF5WVDZN0/hi-from-kyrgyzstan-how-cryptocurrencies-are-regulated-in-the-central-asia.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Nasdaq exec pushes for common EU rules on tokenized securities",
-    "link": "https://cointelegraph.com/news/nasdaq-exec-eu-wide-legal-framework-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 26 Nov 2026 13:47:56 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Nasdaq’s Roland Chai backed exploring common EU rules for tokenized securities and said its Swedish subsidiary had applied for a DLT license.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8C09F24P5KHBWTW0KT3PDYS/hi-ericx-launches-spot-market2.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
-    "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
-    "pubDate": "Sat, 28 Nov 2026 22:09:15 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/drawkit-illustrations-5xlHjrzQO54-unsplash-1.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
     "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
     "link": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
     "pubDate": "Sat, 28 Nov 2026 20:33:47 +0000",
@@ -851,6 +857,17 @@
     "importance": 5
   },
   {
+    "title": "Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso",
+    "link": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
+    "pubDate": "Sat, 28 Nov 2026 15:00:12 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "▶\n\nBitcoin Magazine\n\nInside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso\nTommaso Mancuso — President & CIO of 3iQ — joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built one of the world's most unusual Bitcoin stories.\nThis post Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso first appeared on Bitcoin Magazine and is written by Mark Mason.",
+    "image": "https://img.youtube.com/vi/kC51Ta8Lm_E/hqdefault.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
     "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
     "link": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack",
     "pubDate": "Fri, 27 Nov 2026 18:00:00 +0000",
@@ -946,17 +963,6 @@
     "category": "crypto",
     "content": "Bitcoin Magazine\n\nBitcoin Has Become Boring, Finally\nBitcoin isn't a shiny new technology any more, it is established, and it is here to stay. \nThis post Bitcoin Has Become Boring, Finally first appeared on Bitcoin Magazine and is written by Roy Sheinfeld.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/boringbitcoin-scaled.jpeg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Bitcoin is Vanishing into “Deep Storage” Faster than Miners Make It",
-    "link": "https://bitcoinmagazine.com/videos/bitcoin-is-vanishing-into-deep-storage-faster-than-miners-make-it",
-    "pubDate": "Wed, 25 Nov 2026 23:30:12 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nBitcoin is Vanishing into “Deep Storage” Faster than Miners Make It\nMiners produce about 450 new Bitcoin a day, but over the past year about 630 a day moved into wallets dormant for 10 years.\nThis post Bitcoin is Vanishing into “Deep Storage” Faster than Miners Make It first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/rWfTVQTY8vU/hqdefault.jpg",
     "summary": "",
     "importance": 5
   },
