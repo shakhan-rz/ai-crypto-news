@@ -24,18 +24,6 @@
     "classified": true
   },
   {
-    "title": "A tiny payment can expose the IP address behind a bitcoin wallet, developer finds",
-    "link": "https://www.coindesk.com/tech/2026/11/26/a-tiny-payment-can-expose-the-ip-address-behind-a-bitcoin-wallet-developer-finds",
-    "pubDate": "Thu, 26 Nov 2026 17:30:00 +0000",
-    "source": "CoinDesk",
-    "category": "crypto",
-    "content": "A Bitcoin Core contributor found that the wallet's habit of resending stuck payments lets anyone link an address to the computer watching it, for under 35 cents.",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "summary": "A Bitcoin Core contributor discovered a critical privacy vulnerability allowing the IP address behind a bitcoin wallet to be exposed for under 35 cents. This exploit leverages the wallet's tendency to resend stuck payments, enabling an attacker to link a wallet address to its monitoring computer.",
-    "importance": 9,
-    "classified": true
-  },
-  {
     "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
     "link": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Sun, 29 Nov 2026 23:10:47 +0000",
@@ -56,30 +44,6 @@
     "content": "The judgment follows an August 2025 default ruling against the founders over a Ponzi scheme that targeted Haitian and other immigrant communities.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25608EVZEXN61YVC0S0C6R6/regulation-judgement-judge-crypto-breaking-news.jpg",
     "summary": "The New York Attorney General has secured a $1.37 billion court judgment against the founders of NovaTech. This action follows an August 2025 default ruling concerning a Ponzi scheme that defrauded Haitian and other immigrant communities.",
-    "importance": 9,
-    "classified": true
-  },
-  {
-    "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
-    "link": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 26 Nov 2026 21:33:47 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The announcement concludes a phased withdrawal recovery that began on Nov. 1, when Binance restored Bitcoin withdrawals following the record crypto theft.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CRF7Q3J730C588BDSC03H1/hi-why-has-central-bank-of-brazil-included-crypto-assets-in-trade-balance-new-2.png",
-    "summary": "Binance has successfully completed its phased withdrawal recovery, which began on November 1st with Bitcoin withdrawals. This milestone comes four weeks after the significant $6.3 billion crypto theft.",
-    "importance": 9,
-    "classified": true
-  },
-  {
-    "title": "Japan weighs tighter oversight of DeFi, self-custodial wallets",
-    "link": "https://cointelegraph.com/news/japan-tighter-oversight-defi-self-custodial-wallets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 26 Nov 2026 20:05:18 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Japan’s financial regulator is exploring measures to curb illicit finance risks, including potential restrictions on access to DeFi services.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CFDEDS67MYHD143YMVQP6X/g20-discuss-crypto-in-japan-desk-table-meeting-hand-paper-people-eth.png",
-    "summary": "Japan's financial regulator is exploring potential restrictions on DeFi services and self-custodial wallets to mitigate illicit finance risks. These measures aim to tighten oversight on decentralized finance platforms as part of a broader regulatory initiative in the country.",
     "importance": 9,
     "classified": true
   },
@@ -176,42 +140,6 @@
     "content": "Tether says it has returned $1.28 billion in frozen USDT, but victims can wait years to recover their money and face fees of up to 20%.",
     "image": "https://cdn.sanity.io/images/s3y3vcno/production/bfd80702a660a5deef3d056a315228038910dde5-1405x790.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
     "summary": "Tether has reportedly returned $1.28 billion in frozen USDT, demonstrating its ability to freeze stolen crypto quickly. However, victims often face lengthy waits, sometimes years, to recover their funds and can incur significant fees of up to 20% of the recovered amount.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
-    "link": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
-    "pubDate": "Fri, 27 Nov 2026 05:06:32 +0000",
-    "source": "CoinDesk",
-    "category": "crypto",
-    "content": "The vaults that would hold lenders' money are on track to switch on Dec. 9. The loan system that draws from them still needs one more validator to start its own two-week clock.",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/7062083f3eac875ac832f0c15d78be2612e57afe-1440x810.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "summary": "Ripple's lending initiative is advancing towards utilizing $800 million in stablecoins from the XRP Ledger. The vaults designed to hold lenders' funds are slated to become active on December 9, with the full loan system awaiting final validator approval.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
-    "link": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-    "pubDate": "Fri, 27 Nov 2026 04:45:47 +0000",
-    "source": "CoinDesk",
-    "category": "crypto",
-    "content": "Binance says it has fully lifted withdrawal suspensions imposed after October’s $6.3 billion hack, though a small number of networks remain paused for unrelated maintenance.",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/6afa7aee3dd3e7c1e37e3929a4ac24b7cebaccdd-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "summary": "Binance has announced the full restoration of customer withdrawals, approximately four weeks after a significant $6.3 billion hack in October. While a small number of networks remain paused, this is attributed to unrelated maintenance and not lingering issues from the security breach.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
-    "link": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
-    "pubDate": "Fri, 27 Nov 2026 04:29:47 +0000",
-    "source": "CoinDesk",
-    "category": "crypto",
-    "content": "Developers have agreed to keep the planned storage charges despite concerns about some existing smart contracts, ending seven weeks of delays to the next major test.",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/c357579ddef2051b405b9e89f8525dd02709081d-5760x3240.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "summary": "Ethereum developers have cleared the \"Glamsterdam\" upgrade for a December test, ending a seven-week delay. They decided to proceed with planned storage charges despite concerns regarding some existing smart contracts.",
     "importance": 8,
     "classified": true
   },
@@ -336,42 +264,6 @@
     "classified": true
   },
   {
-    "title": "‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express",
-    "link": "https://cointelegraph.com/magazine/very-racist-netflix-sbf-series-bitmarts-319m-shortfall-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 26 Nov 2026 22:39:46 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Netflix’s The Altruist has been slammed for its ‘very racist’ portrayal of CZ. BitMart reportedly has a $319.5 million shortfall and just $1.9M in liquid assets.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M3WVGY0BWCZXBWJ212RM1CMX/magazineasia-expresshighway.jpg",
-    "summary": "Netflix's new series, 'The Altruist', about Sam Bankman-Fried, is facing criticism for a 'very racist' depiction of Binance CEO CZ. Separately, crypto exchange BitMart is reportedly in a dire financial situation, facing a $319.5 million shortfall with only $1.9 million in liquid assets.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "BNB Chain details new layer-1 for trading, private finance and AI",
-    "link": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 26 Nov 2026 21:42:43 +0000",
-    "source": "Cointelegraph",
-    "category": "both",
-    "content": "The proposed network will operate alongside BNB Smart Chain and retain BNB as its native token, with a public testnet targeted for the first quarter of 2027.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CNTJ5QY7JX07X77DZB8QA2/hi-malaysian-gvnt-backed-coin-1st-coin-to-fund-political-campaigns3.png",
-    "summary": "BNB Chain is developing a new layer-1 network designed for specialized functions including trading, private finance, and AI applications. This new network will operate alongside the existing BNB Smart Chain, utilize BNB as its native token, and is targeting a public testnet release for the first quarter of 2027.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "UK is ‘getting it wrong’ on DeFi regulation, says Coinbase",
-    "link": "https://cointelegraph.com/news/uk-wrong-defi-regulation-coinbase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 26 Nov 2026 21:13:53 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Coinbase and Stand With Crypto argue that the FCA’s proposed DeFi rules could leave UK users without regulated access to decentralized finance.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CJBJZM1MK2FZDDPQ6PK8RE/token-character-pushing-gavel.png",
-    "summary": "Coinbase and Stand With Crypto contend that the UK's Financial Conduct Authority (FCA) is mismanaging DeFi regulation. They argue that the proposed rules could inadvertently block UK users from legitimate, regulated access to decentralized finance services.",
-    "importance": 8,
-    "classified": true
-  },
-  {
     "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
     "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
     "pubDate": "Sat, 28 Nov 2026 22:09:15 +0000",
@@ -393,6 +285,30 @@
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2229940199.jpg",
     "summary": "WLFI's token price plummeted to a record low, and its USD1 stablecoin briefly depegged following massive sales on Binance. This occurred hours after World Liberty, a Trump-backed project, defended a loan on a protocol co-founded by WLFI's CTO.",
     "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Bitcoin on course to close worst month since June 2022",
+    "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+    "pubDate": "Mon, 30 Nov 2026 11:30:00 +0000",
+    "source": "CoinDesk",
+    "category": "crypto",
+    "content": "Stocks continue to rebound from their plunge earlier in November, but crypto remains near its lows.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/29a7ff879d2c2875342b39a328da3c2cab5122b8-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "summary": "Bitcoin is on track to conclude its worst month since June 2022, indicating a significant downturn. While stock markets have shown a rebound from earlier November plunges, the cryptocurrency market, including Bitcoin, continues to linger near its lows.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+    "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+    "pubDate": "Mon, 30 Nov 2026 05:13:26 +0000",
+    "source": "CoinDesk",
+    "category": "crypto",
+    "content": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/b870a99b3666942b2ac0a5c20219248585e42b45-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "summary": "Ripple's new lending system has been approved, bringing interest payments to the XRP Ledger. This upgrade allows XRP and stablecoin holders to fund loans for businesses that are vetted offchain, and initial lenders are already prepared.",
+    "importance": 7,
     "classified": true
   },
   {
@@ -480,30 +396,6 @@
     "classified": true
   },
   {
-    "title": "Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases",
-    "link": "https://www.coindesk.com/markets/2026/11/26/bitcoin-s-dormant-supply-rises-a-behavior-seen-during-previous-bear-market-bottoming-phases",
-    "pubDate": "Thu, 26 Nov 2026 16:50:23 +0000",
-    "source": "CoinDesk",
-    "category": "crypto",
-    "content": "More bitcoin is sitting untouched onchain as the price holds around $60,000, some 50% below its peak,",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/a06055bd9377c15d8939aba2ce6d312e788a923c-3200x1800.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "summary": "Bitcoin's dormant supply is increasing, a trend historically observed during bear market bottoming phases when prices are significantly below their peak. Currently, Bitcoin is trading around $60,000, which is 50% down from its all-time high.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Crypto for Advisors: Four questions to ask before trusting a crypto exchange",
-    "link": "https://www.coindesk.com/coindesk-indices/2026/11/26/crypto-for-advisors-four-questions-to-ask-before-trusting-a-crypto-exchange",
-    "pubDate": "Thu, 26 Nov 2026 15:42:43 +0000",
-    "source": "CoinDesk",
-    "category": "crypto",
-    "content": "",
-    "image": "https://cdn.sanity.io/images/s3y3vcno/production/05d5ef9229d2c55c6d1b5287d9ef9c3175c3093d-1500x785.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-    "summary": "This article, titled 'Crypto for Advisors', is intended to guide financial advisors on selecting trustworthy cryptocurrency exchanges. It suggests four critical questions advisors should ask to perform due diligence before entrusting client assets to any crypto platform, focusing on secure crypto asset management.",
-    "importance": 7,
-    "classified": true
-  },
-  {
     "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
     "link": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Sat, 28 Nov 2026 07:43:00 +0000",
@@ -572,30 +464,6 @@
     "content": "Glamsterdam’s Hoodi upgrade was delayed in October after concerns that changes to gas pricing could break some existing smart contracts.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8DMV6XD4JQ4P64E80XE8AV9/ethereum-1.jpg",
     "summary": "Ethereum developers have rescheduled the Hoodi upgrade for mid-December, following an October delay. The upgrade was postponed due to concerns that proposed changes to gas pricing could potentially disrupt existing smart contracts.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "AI is driving a flood of crypto bug reports. Now it’s helping sort them",
-    "link": "https://cointelegraph.com/news/ai-driving-flood-of-crypto-bug-reports-now-helping-sort-them?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 27 Nov 2026 01:47:38 +0000",
-    "source": "Cointelegraph",
-    "category": "both",
-    "content": "Bug bounty platform HackerOne said it’s increasing its triage throughput with AI agents after a record quarter of reports in the third quarter.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8DAK96980JS6A0KGTGC3X0A/hi-can-chatgpt-really-predict-the-next-crypto-market-crash.jpg",
-    "summary": "Bug bounty platform HackerOne is leveraging AI agents to enhance its bug report triage process following a record third quarter. This surge in reports, partially driven by AI, necessitates AI assistance in efficiently sorting the increased volume of issues.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Privacy coins face diverging fortunes as KuCoin moves to drop Monero",
-    "link": "https://cointelegraph.com/news/privacy-coins-kucoin-drop-monero-grayscale-zcash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 27 Nov 2026 00:35:39 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "As KuCoin joins exchanges dropping Monero ahead of new EU restrictions, Grayscale argues that Zcash’s privacy design sets it apart.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CWT0VSVGTZXTJSC0TTYCYY/red-graphs-removed.png",
-    "summary": "KuCoin is delisting privacy coin Monero in anticipation of new EU regulations, while Grayscale is simultaneously endorsing Zcash's distinct privacy design. This move highlights the diverging regulatory pressures and differing industry perspectives on privacy-focused cryptocurrencies.",
     "importance": 7,
     "classified": true
   },
@@ -696,9 +564,64 @@
     "classified": true
   },
   {
+    "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
+    "link": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 30 Nov 2026 12:02:54 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "World Liberty owed $31.2 million to a Dolomite USD1 pool with almost no funds available for withdrawals on Sunday, according to Bitquery.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
+    "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 30 Nov 2026 11:16:39 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The former Binance Labs deployed a total of $905 million across 134 investments in 2025 and 2026, including $242 million for robotics.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P034YN3F5GPFSZVW08HSHK/hi-banks-and-blockchain-binance.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+    "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 30 Nov 2026 10:19:57 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NVGW5AHHBY82RRAGGK1WFC/sad-graphics-960x640.webp",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "French Senate advances 2027 budget with higher proposed crypto fines",
+    "link": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 30 Nov 2026 09:56:39 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The proposed penalties remain subject to the legislative process, with the Senate scheduled to vote on the full 2027 budget on Dec. 9.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M59SSVV6QT83TT37RVGQG9M0/hi-what-can-other-algorithmic-stablecoins-learn-for-tougher-limits-france.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+    "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 30 Nov 2026 09:09:56 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NPC6CGC2BF2YTTC8FCG3Q3/hi-while-the-crypto-market-dropped-bitcoin.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Sun, 29 Nov 2026 13:22:00 +0000",
+    "pubDate": "Mon, 30 Nov 2026 06:00:00 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -706,6 +629,28 @@
     "summary": "This article serves as a daily briefing on the cryptocurrency market, offering an overview of the latest trends and events. It covers various aspects including Bitcoin price movements, developments in blockchain, DeFi, Web3, and crypto regulation.",
     "importance": 5,
     "classified": true
+  },
+  {
+    "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+    "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 30 Nov 2026 04:44:54 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The Latin American crypto exchange said customer funds and wallets were unaffected.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NBXR4WQ1HXN7G7321QEYZ5/hi-dexs-and-kyc-red.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+    "link": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 30 Nov 2026 03:00:46 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8N4V10NEAQ99FHQ7ZHC4TNJ/elon-portrait.jpg",
+    "summary": "",
+    "importance": 5
   },
   {
     "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
@@ -718,6 +663,28 @@
     "summary": "Bitcoin's price experienced renewed volatility, falling to local lows of $58,700 at the Wall Street open. This decline occurred as traditional markets, including stocks and gold, showed upward trends.",
     "importance": 5,
     "classified": true
+  },
+  {
+    "title": "DeFi Basics",
+    "link": "https://www.theblock.co/learn/defi/defi-basics-444901",
+    "pubDate": "Mon, 30 Nov 2026 12:48:17 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "DeFi 101 explains what DeFi is and how decentralized finance replaces intermediaries with smart contracts. It covers DEXs and AMMs, lending and collateral, oracles, flash loans and exploits, governance and yield, cross-chain liquidity, and the key risks for beginners.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/cover-16x9-8.png",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "LayerZero developing hash-based prover to add second post-quantum path",
+    "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
+    "pubDate": "Mon, 30 Nov 2026 09:28:48 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "This work aims to provide the Zero network with a second path to post-quantum proving under a different set of cryptographic assumptions.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/high-resolution-169-1920x1080-cinematic.jpg",
+    "summary": "",
+    "importance": 5
   },
   {
     "title": "Tether buys $10 million of Bitdeer shares as stock hovers near all-time low",
@@ -841,24 +808,13 @@
     "importance": 5
   },
   {
-    "title": "Europe’s only spot bitcoin ETF starts trading in Switzerland, BIT says",
-    "link": "https://www.theblock.co/news/markets/2026-11-26-swiss-bitcoin-etf-bbit-begins-trading-europes-only-446724",
-    "pubDate": "Thu, 26 Nov 2026 06:30:00 +0000",
-    "source": "The Block",
+    "title": "Daniel Lacalle: The Coming “Monetary Tsunami” – When to Buy Bitcoin & Gold",
+    "link": "https://bitcoinmagazine.com/videos/daniel-lacalle-the-coming-monetary-tsunami-when-to-buy-bitcoin-gold",
+    "pubDate": "Sun, 29 Nov 2026 15:00:29 +0000",
+    "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "BIT Asset Management's BBIT fund debuted on SIX Swiss Exchange with 350 BTC in assets and a 0.19% annual expense ratio.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-1473813395.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Fidelity files for Chainlink ETF, Musk’s X wins ruling in alleged bitcoin content-farm case, and more",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-11-26-fidelity-chainlink-etf-musk-x-ruling-alleged-bitcoin-content-farm-case-more-crypto-news-446755",
-    "pubDate": "Thu, 26 Nov 2026 05:45:00 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "In today's newsletter, Fidelity files for spot Chainlink ETF; Musk's X wins ruling in alleged bitcoin content-farm case; and more.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2245231384.jpg",
+    "content": "▶\n\nBitcoin Magazine\n\nDaniel Lacalle: The Coming “Monetary Tsunami” – When to Buy Bitcoin & Gold\n\"If you're scared of the volatility, don't buy Bitcoin.\nThis post Daniel Lacalle: The Coming “Monetary Tsunami” – When to Buy Bitcoin & Gold first appeared on Bitcoin Magazine and is written by Mark Mason.",
+    "image": "https://img.youtube.com/vi/QwevdzS3Ys8/hqdefault.jpg",
     "summary": "",
     "importance": 5
   },
@@ -962,13 +918,13 @@
     "importance": 5
   },
   {
-    "title": "Bitcoin Has Become Boring, Finally",
-    "link": "https://bitcoinmagazine.com/culture/bitcoin-has-become-boring-finally",
-    "pubDate": "Thu, 26 Nov 2026 15:51:27 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nBitcoin Has Become Boring, Finally\nBitcoin isn't a shiny new technology any more, it is established, and it is here to stay. \nThis post Bitcoin Has Become Boring, Finally first appeared on Bitcoin Magazine and is written by Roy Sheinfeld.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/boringbitcoin-scaled.jpeg",
+    "title": "AI learns from us. How can we learn from AI?",
+    "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "pubDate": "Mon, 30 Nov 2026 10:00:00 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+    "image": "",
     "summary": "",
     "importance": 5
   },
@@ -1068,17 +1024,6 @@
     "category": "ai",
     "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Data centers are getting their own natural gas power plants One of the biggest obstacles to building a data center is getting approval to connect to the grid, a wait that…",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Data centers are getting their own natural gas power plants",
-    "link": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-    "pubDate": "Tue, 24 Nov 2026 11:00:00 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t willing to wait and are instead opting to build their own off-grid, or behind-the-meter, gas power plants to fuel the AI boom.   xAI’s…",
-    "image": "",
     "summary": "",
     "importance": 5
   },
@@ -1633,6 +1578,42 @@
     "importance": 5
   },
   {
+    "title": "Live updates: Bitcoin holding near $59,000, with stocks set to open higher",
+    "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+    "pubDate": "Mon, 30 Nov 2026 12:10:44 +0000",
+    "source": "CoinDesk",
+    "category": "both",
+    "content": "CoreWeave, Cipher Digital and IREN each rose about 2% ahead of the U.S. open, while Nvidia fell 2%.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/abc41dc4370d46cb980b736d2d7d11355816cbf4-1333x999.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "summary": "Bitcoin is holding near $59,000, while several related stocks are seeing pre-market movement. CoreWeave, Cipher Digital, and IREN each rose about 2%, contrasting with a 2% fall for Nvidia ahead of the U.S. market open.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
+    "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+    "pubDate": "Mon, 30 Nov 2026 04:15:23 +0000",
+    "source": "CoinDesk",
+    "category": "crypto",
+    "content": "Bitcoin gave up most of an early climb to $60,500, while one analyst said the daily chart still shows lower highs and pointed to $58,000 as support.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/78571c25d77a3d47cd7ae81da5db0b5367935120-1498x830.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "summary": "Bitcoin experienced a price drop, giving up most of an early climb to $60,500 and falling to $59,000. An analyst pointed out lower highs on the daily chart, identifying $58,000 as a key support level.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+    "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+    "pubDate": "Mon, 30 Nov 2026 09:59:46 +0000",
+    "source": "CoinDesk",
+    "category": "crypto",
+    "content": "Your look at what’s coming in the week starting Nov. 30.",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/f95e45d28e2f7ded7e4f7fbc999f9089c8603d88-1700x701.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "summary": "This article serves as an announcement for a \"Crypto Week Ahead\" preview, detailing what's coming in the week starting November 30th. It indicates that the upcoming report will cover topics such as U.S. jobs, Strategy's exit from MSCI, and Nasdaq's extended hours, all within the context of the crypto market.",
+    "importance": 3,
+    "classified": true
+  },
+  {
     "title": "What was Coinbase worth while Nasdaq was closed?",
     "link": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Fri, 27 Nov 2026 14:40:54 +0000",
@@ -1642,6 +1623,18 @@
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1PRJC4TJX7RTS99QE3AJN32/hi-tokenizing-real-estate-in-the-united-states-crypto-market-1.jpg",
     "summary": "During Thanksgiving, a buyer acquired Coinbase shares for 106.24 USDC each while Nasdaq was closed. The perception of whether this price constituted a holiday rally depended on the individual's prior knowledge of the stock's performance.",
     "importance": 3,
+    "classified": true
+  },
+  {
+    "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
+    "link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+    "pubDate": "Mon, 30 Nov 2026 12:37:47 +0000",
+    "source": "CoinDesk",
+    "category": "crypto",
+    "content": "Your day-ahead look for Nov. 30, 2026",
+    "image": "https://cdn.sanity.io/images/s3y3vcno/production/a188c78c65397976904078eac59897272644525e-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+    "summary": "The article's title suggests that 'Strategy's MSCI index exit' could negatively impact Bitcoin's price. The content itself is merely a placeholder for a future 'day-ahead look' dated November 30, 2026, offering no further details or analysis.",
+    "importance": 2,
     "classified": true
   },
   {
