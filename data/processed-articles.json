@@ -1,5 +1,17 @@
 [
   {
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "pubDate": "2026-12-05T19:49:32.000Z",
+    "source": "The Verge AI",
+    "category": "ai",
+    "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards.\nTheir joint statement begins:\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes …\n\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "OpenAI and Anthropic revealed they independently discovered fundamental mathematical weaknesses in current internet cryptography while testing unreleased models. The AI companies promptly disclosed these vulnerabilities to the US government, confirming they are the frontier safety institutes referenced in a recent NSA announcement urging a faster transition to post-quantum standards.",
+    "importance": 9,
+    "classified": true
+  },
+  {
     "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
     "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
     "pubDate": "Tue, 24 Nov 2026 12:30:05 +0000",
@@ -56,18 +68,6 @@
     "content": "▶\n\nBitcoin Magazine\n\nUTXO Management Just Locked Bitcoin in a Post-Quantum Vault\nUTXO Management locked Bitcoin in a post-quantum vault on mainnet and got it back out.\nThis post UTXO Management Just Locked Bitcoin in a Post-Quantum Vault first appeared on Bitcoin Magazine and is written by Patrick Green.",
     "image": "https://img.youtube.com/vi/w2hy5r3M1HE/hqdefault.jpg",
     "summary": "UTXO Management successfully locked Bitcoin in a post-quantum vault on the mainnet and subsequently retrieved it. This achievement represents a significant milestone in testing Bitcoin's resilience against future quantum computing threats.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
-    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
-    "pubDate": "Fri, 04 Dec 2026 18:13:21 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "both",
-    "content": "Bitcoin Magazine\n\nBitcoin Price Crashes Below $50,000 for First Time Since 2024\nThe bitcoin price fell below $50,000 on Friday afternoon for the first time since August 2024, as quantum security fears, an AI stock selloff and a weak jobs report hit markets.\nThis post Bitcoin Price Crashes Below $50,000 for First Time Since 2024 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg",
-    "summary": "Bitcoin's price plummeted below $50,000 for the first time since August 2024 due to a combination of a weak jobs report, an AI stock selloff, and growing quantum security fears. The market downturn reflects broader macroeconomic pressures and sector-specific concerns affecting both tech and cryptocurrency markets.",
     "importance": 8,
     "classified": true
   },
@@ -252,6 +252,42 @@
     "classified": true
   },
   {
+    "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+    "pubDate": "Sat, 05 Dec 2026 21:31:28 +0000",
+    "source": "The Block",
+    "category": "ai",
+    "content": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sam-roy-jlNzAXIUvMo-unsplash.jpg",
+    "summary": "OpenAI and Anthropic announced that their AI models have identified weaknesses in certain internet cryptography methods. However, they confirmed that U.S. government post-quantum standards remain unaffected and there is no immediate threat to the public.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+    "pubDate": "Sat, 05 Dec 2026 19:26:21 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/valentin-Mg1ITBnXIag-unsplash.jpg",
+    "summary": "A massive movement of $414 million in early-mined Bitcoin occurred this week, capturing the attention of the crypto community. Experts have clarified that these transfers originated from a single early miner rather than Bitcoin's anonymous creator, Satoshi Nakamoto.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+    "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+    "pubDate": "Sat, 05 Dec 2026 16:46:36 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2291185106.jpg",
+    "summary": "Payward, the parent company of cryptocurrency exchange Kraken, has received conditional approval from the Office of the Comptroller of the Currency (OCC) to establish a national trust bank. This regulatory milestone comes despite opposition from the Bank Policy Institute, which had previously submitted a comment letter against the application.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
     "pubDate": "Fri, 04 Dec 2026 19:40:40 +0000",
@@ -320,6 +356,18 @@
     "content": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1917725893-scaled-e1796383195675.jpg",
     "summary": "Bitcoin exchange-traded funds experienced massive volatility, shedding $716 million as trading volume spiked past $10 billion in what was described as a massive capitulation event. This heavy outflow highlights significant market stress and high trading activity within the cryptocurrency sector.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+    "link": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+    "pubDate": "Sat, 05 Dec 2026 19:48:22 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "both",
+    "content": "Bitcoin Magazine\n\nAnthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat\nAnthropic and OpenAI said the cryptography weaknesses their AI models found are not an immediate threat, sending bitcoin briefly back toward $45,000.\nThis post Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-OpenAI-Say-AI-Found-Encryption-Flaws-Pose-No-Immediate-Threat.jpg",
+    "summary": "Anthropic and OpenAI reported that cryptography weaknesses discovered by their AI models do not present an immediate threat. This reassurance caused Bitcoin to briefly trend back toward the $45,000 mark following initial concerns.",
     "importance": 7,
     "classified": true
   },
@@ -440,30 +488,6 @@
     "content": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
     "image": "",
     "summary": "During a Senate hearing, Nvidia CEO Jensen Huang stated that the company cannot reliably track its high-end chips if customers choose to resell them, attributing chip smuggling to supply chain leakages. This highlights the ongoing challenges semiconductor giants face in enforcing export controls and monitoring hardware distribution globally.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "pubDate": "Wed, 02 Dec 2026 20:46:53 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-    "image": "",
-    "summary": "Senator Bernie Sanders has declared artificial intelligence a national emergency, urging Congress to take immediate action to avert a potential catastrophe for humanity. His urgent call to lawmakers coincides with testimony from Nvidia CEO Jensen Huang before Capitol Hill legislators.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "pubDate": "Wed, 02 Dec 2026 19:29:16 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-    "image": "",
-    "summary": "Perplexity successfully thwarted an autonomous AI hacker that attempted to steal tokens using an open-source hacking harness called Cairn. This incident highlights emerging cybersecurity threats involving autonomous AI agents targeting technology platforms.",
     "importance": 7,
     "classified": true
   },
@@ -612,18 +636,6 @@
     "classified": true
   },
   {
-    "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
-    "link": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
-    "pubDate": "Fri, 04 Dec 2026 10:52:21 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Ark added Coinbase and Circle shares while trimming Cloudflare after post-quantum warnings rattled crypto and tech markets.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-20-1.png",
-    "summary": "Cathie Wood's Ark Invest has sold $21.7 million worth of Cloudflare shares while simultaneously purchasing $13 million each in Coinbase and Circle stock. This portfolio adjustment follows recent post-quantum security warnings that caused disruptions across technology and cryptocurrency markets.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
     "link": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
     "pubDate": "Sat, 05 Dec 2026 02:00:00 +0000",
@@ -648,6 +660,30 @@
     "classified": true
   },
   {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "pubDate": "Sat, 05 Dec 2026 20:22:40 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "image": "",
+    "summary": "OpenAI and Anthropic have issued a joint statement addressing recent cryptographic vulnerabilities that previously caused concern among federal security agencies. Both AI companies have reassured the public that these newly discovered flaws do not pose an immediate threat.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "pubDate": "Sat, 05 Dec 2026 18:51:03 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "image": "",
+    "summary": "YouTube has decided to cut off fully AI-generated music tracks from its subscription payouts. However, the platform stopped short of entirely removing these tracks or completely demonetizing them.",
+    "importance": 6,
+    "classified": true
+  },
+  {
     "title": "The most important indicator in AI hasn’t turned red yet",
     "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
     "pubDate": "Thu, 03 Dec 2026 19:59:55 +0000",
@@ -668,18 +704,6 @@
     "content": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
     "image": "",
     "summary": "Senator Elizabeth Warren sharply criticized Nvidia CEO Jensen Huang regarding the company's chip sales to China and its connections to the Trump administration. She framed the situation as a major national security and political corruption concern.",
-    "importance": 6,
-    "classified": true
-  },
-  {
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "pubDate": "Thu, 03 Dec 2026 02:10:36 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-    "image": "",
-    "summary": "OpenAI has reversed its decision to cut off the AI code editor Cursor following a new business agreement with SpaceX. Despite past tensions between the companies' leaders, the partnership has allowed Cursor to maintain its integration.",
     "importance": 6,
     "classified": true
   },
@@ -836,30 +860,6 @@
     "content": "The Hyperliquid Policy Center argues perpetuals are futures, not swaps, in the CFTC's court fight with CME Group.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1303173963-scaled.jpg",
     "summary": "The Hyperliquid Policy Center has filed an amicus brief supporting the CFTC in its legal dispute with CME Group. The brief argues that perpetual contracts are legally futures rather than swaps.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
-    "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
-    "pubDate": "Fri, 04 Dec 2026 07:25:25 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/metaplanet-dome-e1796366987765.png",
-    "summary": "Metaplanet has officially withdrawn its ambitious year-end 2026 target of holding 100,000 BTC and its 2027 timeline to accumulate 210,000 BTC. Additionally, the company has opened the possibility of selling up to 15% of its existing bitcoin holdings.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
-    "pubDate": "Fri, 04 Dec 2026 06:00:00 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2194779803.jpg",
-    "summary": "JPMorgan analysts report bitcoin short covering following extreme bearish positioning in the market. Meanwhile, prominent cryptocurrency leaders are actively addressing and discussing growing concerns regarding post-quantum computing threats.",
     "importance": 5,
     "classified": true
   },
@@ -1152,6 +1152,18 @@
     "classified": true
   },
   {
+    "title": "Jensen Huang does not recall",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "pubDate": "Sat, 05 Dec 2026 16:45:11 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "image": "",
+    "summary": "Nvidia CEO Jensen Huang reportedly used evasive phrases like 'I do not recall' and 'I don't know' hundreds of times during a closed-door congressional testimony. The article highlights a significant political or regulatory event involving the leader of a major artificial intelligence hardware company.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
     "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
     "pubDate": "Fri, 04 Dec 2026 18:52:15 +0000",
@@ -1220,30 +1232,6 @@
     "content": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
     "image": "",
     "summary": "Automattic has acquired Miles, an AI-powered design tool for WordPress created by Andy Peatling. This purchase coincides with an organizational restructure at Automattic, following Peatling's history with the company after his previous startup, BuddyPress, was also bought out.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "My AI shopping agent failed me on Black Friday",
-    "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-    "pubDate": "2026-12-03T17:42:52.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves the spending. This past Black Friday and Cyber Monday period marked the first shopping Super Bowl to flex the power of these AI agents - instead, they seem to have barely made a ripple.\nThe New York Times reported that orders from agents using Link, a digital wallet developed by Stripe, spent j …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "During the recent Black Friday and Cyber Monday shopping events, newly introduced consumer AI shopping agents failed to make a significant impact. Despite promises of autonomously searching, checking out, and completing purchases upon user approval, these bots largely underperformed.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "LinkedIn still has a ton of AI posts",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-    "pubDate": "2026-12-03T17:30:05.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on its platform, which it defines as \"low-effort, AI-generated content that may sound polished on the surface but lacks any real unique perspective or substance.\"\nIf you're not sure whether that includes the latest career advice you've seen on the platform, here's LinkedIn's description of AI-assisted vs. AI slop:\nLinkedI …\n\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "Data from GPTZero reveals that the percentage of fully AI-written posts on LinkedIn increased from 30 percent in March to 42 percent in July. This surge occurred despite a May policy announcement by LinkedIn aimed at limiting the visibility of low-effort, AI-generated 'slop.'",
     "importance": 4,
     "classified": true
   },
@@ -1340,6 +1328,18 @@
     "content": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
     "image": "",
     "summary": "Aikido has quadrupled its valuation to $4 billion, making it Europe's most valuable cybersecurity startup. The company achieved this milestone following a 400% revenue growth over a 10-month period, reaching approximately $100 million.",
+    "importance": 3,
+    "classified": true
+  },
+  {
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "pubDate": "2026-12-05T22:46:47.000Z",
+    "source": "The Verge AI",
+    "category": "ai",
+    "content": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event.\nAccording to reports, most staff only found out who was renting the space as Palantir began loadout for its party, prompting the resignation of at least one employee. Artists began canceling appearances almost immediate …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "Brooklyn art space Pioneer Works faced severe backlash, staff resignations, artist cancellations, and the cancellation of a literary festival after hosting Palantir's holiday party. Protests outside the event also resulted in the arrest of a security guard for assaulting a reporter. Pioneer Works has since been forced to issue an apology.",
     "importance": 3,
     "classified": true
   },
