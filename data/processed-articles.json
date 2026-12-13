@@ -60,6 +60,42 @@
     "classified": true
   },
   {
+    "title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
+    "link": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+    "pubDate": "Fri, 11 Dec 2026 14:26:59 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nLedger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk\nLedger confirmed Friday that older versions of its Bitcoin app can put Taproot keys at risk, and said about 1 BTC has been identified in transactions “consistent with potential exploitation.”\nThis post Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Ledger-Confirms-Flaw-in-Older-Bitcoin-App-Can-Expose-Taproot-Keys-Galaxy-Says-1211-BTC-At-Risk.jpg",
+    "summary": "Ledger has confirmed a security flaw in older versions of its Bitcoin app that threatens Taproot keys, with Galaxy estimating up to 1,211 BTC could be at risk. The company noted that approximately 1 BTC has already been linked to transactions suggesting potential exploitation. Users are urged to update their apps to mitigate the vulnerability.",
+    "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "pubDate": "Sat, 12 Dec 2026 18:00:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "image": "",
+    "summary": "Former safety employees from OpenAI and Anthropic are urging lawmakers to pass legislation that slows down frontier AI development. They argue that intense market competition within these labs has compromised genuine safety and oversight efforts.",
+    "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Sun, 13 Dec 2026 07:07:00 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg",
+    "summary": "Hylo offered a 10% bounty to recover $9.86 million in funds following a Solana exploit where an attacker manipulated hyloSOL pricing and targeted its earn pool. The protocol gave the exploiter 48 hours to return the remaining 90% of the stolen assets.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
     "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Sat, 12 Dec 2026 12:02:00 +0000",
@@ -204,6 +240,18 @@
     "classified": true
   },
   {
+    "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+    "pubDate": "Sat, 12 Dec 2026 21:12:07 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2232628936-scaled.jpg",
+    "summary": "Bitcoin cryptographer Tim Ruffing stated that transitioning to new signature cryptography should be Bitcoin's top priority. He noted that a recent attack discovered by OpenAI and Anthropic could potentially lead to a high one-time cost, after which breaking individual keys might become inexpensive.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
     "pubDate": "Fri, 11 Dec 2026 17:00:11 +0000",
@@ -252,30 +300,6 @@
     "classified": true
   },
   {
-    "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
-    "link": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
-    "pubDate": "Thu, 10 Dec 2026 17:28:01 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Rep. Waters is returning to lead the House Financial Services Committee, where she has previously pressed for tougher rules for crypto.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2309044043-594x594-1.jpg",
-    "summary": "Rep. Maxine Waters is returning to lead the House Financial Services Committee, positioning her to resume her efforts for stricter regulation of the cryptocurrency industry. This leadership change signals upcoming legislative scrutiny for the crypto sector in the House.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
-    "pubDate": "Thu, 10 Dec 2026 17:15:02 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Matt Corallo may sell longtime bitcoin holdings if too few coins have migrated to stronger cryptography by March.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1491619236-e1796921450802.jpg",
-    "summary": "Prominent Bitcoin Core developer Matt Corallo has announced he may sell his longtime bitcoin holdings acquired since 2011. This potential sell-off is contingent on whether a sufficient number of coins migrate to stronger cryptographic standards by March.",
-    "importance": 7,
-    "classified": true
-  },
-  {
     "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
     "link": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
     "pubDate": "Sat, 12 Dec 2026 15:00:16 +0000",
@@ -308,6 +332,18 @@
     "content": "▶\n\nBitcoin Magazine\n\nBitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer\nAaron van Wirdum, author of The Genesis Book, says the code for a quantum-safe Bitcoin upgrade could be written and deployed in weeks.\nThis post Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer first appeared on Bitcoin Magazine and is written by Patrick Green.",
     "image": "https://img.youtube.com/vi/BnPj356IW9c/hqdefault.jpg",
     "summary": "According to author Aaron van Wirdum, the code for a quantum-safe upgrade to Bitcoin could be written and deployed within weeks. However, achieving network consensus on the implementation will likely take a much longer time.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption",
+    "link": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa",
+    "pubDate": "Fri, 11 Dec 2026 15:30:00 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "both",
+    "content": "Bitcoin Magazine\n\nLawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption\nThe House passed a stopgap bill Wednesday with $2 billion for Pentagon cybersecurity and AI, money lawmakers say is meant for the NSA, as the Senate prepared to vote Friday.\nThis post Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Lawmakers-Push-2-Billion-for-NSA-After-Classified-Briefings-on-AI-and-Encryption.jpg",
+    "summary": "The U.S. House has passed a stopgap bill containing $2 billion earmarked for Pentagon cybersecurity and artificial intelligence, directed primarily toward the NSA. This legislative push follows classified briefings concerning AI and encryption. The Senate is preparing to vote on the measure.",
     "importance": 7,
     "classified": true
   },
@@ -456,6 +492,30 @@
     "classified": true
   },
   {
+    "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
+    "link": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
+    "pubDate": "Fri, 11 Dec 2026 14:55:00 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nBlock (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design\nBlock said Thursday it is speeding up post-quantum work across Cash App, Square, Bitkey and Proto, and welcomed the bitcoin developers’ cryptography upgrade design.\nThis post Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Maxi-Jack-Dorsey-Unveils-Chat-App.jpg",
+    "summary": "Block is accelerating its post-quantum security initiatives across products like Cash App, Square, Bitkey, and Proto. The company has also expressed support for evaluating a new cryptography upgrade design proposed by Bitcoin developers.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+    "pubDate": "Fri, 11 Dec 2026 10:00:00 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid…",
+    "image": "",
+    "summary": "Artificial intelligence is increasingly being adopted in medicine, including reproductive care, where scientists and doctors are exploring its use to improve IVF by screening sperm and analyzing eggs. However, it remains uncertain whether these AI tools are actually effective in helping people have babies.",
+    "importance": 6,
+    "classified": true
+  },
+  {
     "title": "The Download: AI maps the world, and reverse game theory",
     "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
     "pubDate": "Wed, 09 Dec 2026 13:10:00 +0000",
@@ -464,6 +524,18 @@
     "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into…",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/08/gettyimages-1289357458-top.webp?w=840",
     "summary": "Niantic Spatial has unveiled Vega, a new artificial intelligence model that can transform ordinary photos and sensor data into a digital mirror of the real world. This development marks a significant step forward in using AI to map physical environments, building on the underlying technology of the creator of Pokémon Go.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "pubDate": "Sat, 12 Dec 2026 17:27:55 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "OpenAI reportedly missed most of its revenue targets in November.",
+    "image": "",
+    "summary": "OpenAI reportedly fell short of most of its revenue targets in November, experiencing a significant slowdown in financial growth. This indicates potential challenges in meeting the high commercial expectations surrounding the artificial intelligence leader.",
     "importance": 6,
     "classified": true
   },
@@ -504,6 +576,18 @@
     "classified": true
   },
   {
+    "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+    "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+    "pubDate": "Sat, 12 Dec 2026 19:01:02 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2309058996-scaled.jpg",
+    "summary": "U.S. spot Bitcoin ETFs snapped a six-week outflow streak with $571 million in weekly inflows, alongside gains in Hyperliquid funds. Despite experiencing losses on Friday, the broader crypto ETF market managed to pull in about $493.3 million combined for the week.",
+    "importance": 5,
+    "classified": true
+  },
+  {
     "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
     "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
     "pubDate": "Sat, 12 Dec 2026 16:12:33 +0000",
@@ -540,39 +624,6 @@
     "classified": true
   },
   {
-    "title": "Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption",
-    "link": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa",
-    "pubDate": "Fri, 11 Dec 2026 15:30:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nLawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption\nThe House passed a stopgap bill Wednesday with $2 billion for Pentagon cybersecurity and AI, money lawmakers say is meant for the NSA, as the Senate prepared to vote Friday.\nThis post Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Lawmakers-Push-2-Billion-for-NSA-After-Classified-Briefings-on-AI-and-Encryption.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
-    "link": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
-    "pubDate": "Fri, 11 Dec 2026 14:55:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nBlock (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design\nBlock said Thursday it is speeding up post-quantum work across Cash App, Square, Bitkey and Proto, and welcomed the bitcoin developers’ cryptography upgrade design.\nThis post Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Maxi-Jack-Dorsey-Unveils-Chat-App.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
-    "link": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
-    "pubDate": "Fri, 11 Dec 2026 14:26:59 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nLedger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk\nLedger confirmed Friday that older versions of its Bitcoin app can put Taproot keys at risk, and said about 1 BTC has been identified in transactions “consistent with potential exploitation.”\nThis post Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Ledger-Confirms-Flaw-in-Older-Bitcoin-App-Can-Expose-Taproot-Keys-Galaxy-Says-1211-BTC-At-Risk.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
     "title": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
     "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-below-47000",
     "pubDate": "Fri, 11 Dec 2026 14:01:22 +0000",
@@ -580,85 +631,9 @@
     "category": "crypto",
     "content": "Bitcoin Magazine\n\nBitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November\nThe bitcoin price fell as low as $46,160 at 2:54 a.m. ET Friday, after the S&P 500 lost 2.9% and spot bitcoin ETFs posted net outflows.\nThis post Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Craters-Over-13-in-a-Week-to-65500-as-Weekend-Selling-Breaks-Fridays-Low.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Why dim software factories are the way forward",
-    "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-    "pubDate": "Fri, 11 Dec 2026 18:23:07 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-    "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-    "pubDate": "Fri, 11 Dec 2026 13:10:00 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.  That’s the hope of…",
-    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f609.png",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Four not-quite-breakthroughs that will shape 2027",
-    "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-    "pubDate": "Fri, 11 Dec 2026 10:00:00 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/2-kidneys.png?w=840",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-    "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-    "pubDate": "Fri, 11 Dec 2026 10:00:00 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid…",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-    "link": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-    "pubDate": "Thu, 10 Dec 2026 10:00:00 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what…",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Fraud prevention as a catalyst for growth",
-    "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-    "pubDate": "Wed, 09 Dec 2026 14:22:13 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "pubDate": "Sat, 12 Dec 2026 17:27:55 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "OpenAI reportedly missed most of its revenue targets in November.",
-    "image": "",
-    "summary": "",
-    "importance": 5
+    "summary": "Bitcoin's price dropped below $47,000, hitting a low of $46,160 following a major downturn on Wall Street where the S&P 500 fell 2.9%. Additionally, spot bitcoin ETFs experienced net outflows during this period.",
+    "importance": 5,
+    "classified": true
   },
   {
     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -848,24 +823,13 @@
     "importance": 5
   },
   {
-    "title": "Former product chief at X launches trust infrastructure startup called Foil",
-    "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-    "pubDate": "Wed, 09 Dec 2026 22:26:39 +0000",
-    "source": "TechCrunch AI",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "pubDate": "2026-12-12T19:13:02.000Z",
+    "source": "The Verge AI",
     "category": "ai",
-    "content": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "pubDate": "Wed, 09 Dec 2026 22:19:32 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-    "image": "",
+    "content": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely.\nWhile some of the more advanced models seemed able to quickly …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "summary": "",
     "importance": 5
   },
@@ -965,17 +929,6 @@
     "category": "ai",
     "content": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.\nAs part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated home screen Siri icon as another way to jump into a …\nRead the full story at The Verge.",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "pubDate": "2026-12-10T21:28:16.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg.\n\"Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own,\" Huang's prepared remarks say. The new framework will give Nvidia \"visibility into where every system is and who is using it,\" according  …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "summary": "",
     "importance": 5
   },
@@ -1221,18 +1174,6 @@
     "classified": true
   },
   {
-    "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-    "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 10 Dec 2026 13:20:33 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2T7NKWN03KJ6ZDTP8T7YWSJ/hi-ethereum-classic-under-the-regulatory-spotlight.jpg",
-    "summary": "The Ethereum Foundation has scheduled its first Kernel funding review for the second quarter of 2027. This initiative aims to identify essential network operations, calculate their costs, and prioritize funding for crucial ecosystem maintenance.",
-    "importance": 4,
-    "classified": true
-  },
-  {
     "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
     "pubDate": "Fri, 11 Dec 2026 18:39:21 +0000",
@@ -1329,6 +1270,42 @@
     "classified": true
   },
   {
+    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+    "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+    "pubDate": "Fri, 11 Dec 2026 13:10:00 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.  That’s the hope of…",
+    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f609.png",
+    "summary": "This newsletter edition discusses the growing integration of artificial intelligence into medicine, specifically highlighting its controversial and unproven application in IVF to help people have babies. It also briefly mentions Nvidia's measures against hardware smuggling.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+    "link": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+    "pubDate": "Thu, 10 Dec 2026 10:00:00 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what…",
+    "image": "",
+    "summary": "MIT Technology Review editors discuss the major storylines in AI and climate tech for 2026 and look ahead to trends expected in 2027. The session features insights from executive editor Niall Firth, climate reporter Casey Crownhart, and AI reporter Grace Huckins.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "pubDate": "Sat, 12 Dec 2026 20:50:56 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "image": "",
+    "summary": "Google has reportedly paused its work with data labeling startup Mercor. This decision comes amidst separate accusations regarding Mercor's business activities in China.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
     "pubDate": "Tue, 08 Dec 2026 14:30:39 +0000",
@@ -1365,6 +1342,30 @@
     "classified": true
   },
   {
+    "title": "Why dim software factories are the way forward",
+    "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "pubDate": "Fri, 11 Dec 2026 18:23:07 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
+    "summary": "The article discusses manufacturing quality control by drawing an analogy between 1980s automobile production and modern software development. It advocates for a shift away from a 'fix-at-the-end mindset' toward building software right the first time.",
+    "importance": 2,
+    "classified": true
+  },
+  {
+    "title": "Four not-quite-breakthroughs that will shape 2027",
+    "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+    "pubDate": "Fri, 11 Dec 2026 10:00:00 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/2-kidneys.png?w=840",
+    "summary": "The article discusses the newsroom's annual tradition of selecting 10 Breakthrough Technologies to guide audiences on significant technological advances. However, this particular piece serves as a teaser or preface rather than the actual list for the year 2027. It highlights the thoughtful curation process behind future breakthrough predictions.",
+    "importance": 2,
+    "classified": true
+  },
+  {
     "title": "The EV transition is coming. What happens to gas stations?",
     "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
     "pubDate": "Thu, 10 Dec 2026 11:00:00 +0000",
@@ -1373,6 +1374,18 @@
     "content": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be…",
     "image": "",
     "summary": "A new study explores the future of gas stations as the transition to electric vehicles (EVs) accelerates and the number of gas-powered cars declines. It highlights how the existing infrastructure of gas stations will likely need to shrink significantly to accommodate the remaining holdouts. The piece raises questions about the future landscape of urban transportation and fuel distribution.",
+    "importance": 2,
+    "classified": true
+  },
+  {
+    "title": "Fraud prevention as a catalyst for growth",
+    "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "pubDate": "Wed, 09 Dec 2026 14:22:13 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840",
+    "summary": "Financing platform Fundwell sought to expand its digital financial tools beyond lending to help businesses manage money more efficiently. However, the company struggled to scale due to a cumbersome onboarding process that caused high applicant drop-off rates.",
     "importance": 2,
     "classified": true
   },
