@@ -1,29 +1,5 @@
 [
   {
-    "title": "Ledger traces private key vulnerability to operating system bug",
-    "link": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 15 Dec 2026 12:49:58 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Ledger revealed that a programming error produced predictable values used in digital signatures, allowing attackers to potentially recover private keys.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4GRGXKMAHZKV9E9CX9KV3TA/cover-42a2e0df9fac2bb5.jpg",
-    "summary": "Hardware wallet manufacturer Ledger disclosed a programming bug in its operating system that generated predictable digital signature values. This flaw could potentially allow malicious actors to recover users' private keys.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "pubDate": "Tue, 15 Dec 2026 15:11:14 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-    "image": "",
-    "summary": "Nvidia has reportedly paused shipments of several AI chips to China despite being legally permitted to sell them under current U.S. export controls. This decision highlights the complex and cautious approach major tech companies are taking regarding the Chinese market amid escalating geopolitical tensions.",
-    "importance": 8,
-    "classified": true
-  },
-  {
     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
     "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
     "pubDate": "Tue, 08 Dec 2026 19:22:29 +0000",
@@ -33,6 +9,18 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
     "summary": "The New York Times has filed a lawsuit against Elon Musk's SpaceX to prevent its AI chatbot, Grok, from using copyrighted news articles in real time. Additionally, the publication is demanding the complete destruction of all Grok models that have been trained on its content. This legal battle highlights escalating tensions between major media publishers and AI developers over unauthorized data scraping and intellectual property rights.",
     "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+    "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 17 Dec 2026 05:14:29 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg",
+    "summary": "Ethereum researcher Justin Drake has advised Tornado Cash users to withdraw their funds over the coming days due to an imminent security threat. He also disclosed that an Ethereum Foundation team has discovered a severe, undisclosed vulnerability affecting elliptic curve cryptography.",
+    "importance": 7,
     "classified": true
   },
   {
@@ -128,6 +116,18 @@
     "content": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one of SoFi’s competitive advantages as a bank.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9X7YSAKQT3DAWFY0D4A6B4J/hi-others-are-making-a-push-to-build-crypto-infrastructure-as-stablecoin-expands-distribution.jpg",
     "summary": "Proposed US stablecoin rules introducing a 40% reserve concentration limit could significantly impact the market. This policy change is expected to steer major players like Circle toward higher-yielding Treasurys while simultaneously reducing a key competitive advantage for SoFi as a bank.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+    "pubDate": "Thu, 17 Dec 2026 04:35:00 +0000",
+    "source": "The Block",
+    "category": "both",
+    "content": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2185954510-scaled.jpg",
+    "summary": "A recent CryptoQuant report reveals that Bitcoin's quantum-exposed supply has decreased by 919,000 BTC as holders reduce their risk. Meanwhile, new AI research outlines a theoretical, though currently impractical, method for breaking Bitcoin's underlying cryptography.",
     "importance": 7,
     "classified": true
   },
@@ -240,14 +240,38 @@
     "classified": true
   },
   {
-    "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
-    "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-    "pubDate": "Tue, 15 Dec 2026 17:37:29 +0000",
-    "source": "The Block",
+    "title": "Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC",
+    "link": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
+    "pubDate": "Wed, 16 Dec 2026 20:15:35 +0000",
+    "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2261265088-594x594-1.jpg",
-    "summary": "The SEC's Division of Corporation Finance issued a no-action letter indicating it will not recommend charges against WisdomTree for operating its tokenized 500-company ETF. This regulatory green light opens the door for traditional financial products to be issued using blockchain tokenization. The development represents a notable step forward for the integration of traditional finance and crypto-related technology.",
+    "content": "Bitcoin Magazine\n\nSenate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC\nSenate Democrats chose Sherrod Brown to lead the Agriculture Committee on Wednesday, handing the gavel over the CFTC to a former Banking chair whom crypto PACs spent about $64 million against in 2026.\nThis post Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Senate-Democrats-Elect-Crypto-Critic-Sherrod-Brown-to-Chair-Agriculture-Committee-Which-Oversees-the-CFTC.jpg",
+    "summary": "Senate Democrats have elected prominent crypto critic Sherrod Brown to chair the Agriculture Committee, giving him oversight of the CFTC. This appointment follows a 2026 election cycle where crypto political action committees spent approximately $64 million campaigning against him.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
+    "link": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
+    "pubDate": "Wed, 16 Dec 2026 20:03:36 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "ai",
+    "content": "Bitcoin Magazine\n\nJustice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave\nHackers using AI-powered tools targeted the Justice Department’s emergency alert system for employees as part of a wave of attacks on government servers, and the department said it is assessing the impact of the Microsoft flaw the hackers exploited.\nThis post Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Justice-Department-Emergency-Alert-System-Hit-in-AI-Powered-Cyberattack-Wave.jpg",
+    "summary": "Hackers utilized AI-powered tools to exploit a Microsoft flaw and target the U.S. Justice Department's employee emergency alert system amidst a broader wave of government server attacks. The Justice Department is currently assessing the impact of the security breach.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
+    "link": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
+    "pubDate": "Wed, 16 Dec 2026 14:58:00 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nCoinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base\nCoinbase added 11 tokens referencing BlackRock’s iShares ETFs to its tokenized stock lineup on Base, each backed by an ETF share in custody, and said its tokenized stocks have passed $11 billion in trading volume since August.\nThis post Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
+    "summary": "Coinbase has expanded its tokenized stock lineup on Base by introducing 11 new tokens that track BlackRock's iShares ETFs, including IBIT. Each token is backed by an actual ETF share held in custody, and the platform's tokenized stock trading volume has surpassed $11 billion since August.",
     "importance": 7,
     "classified": true
   },
@@ -432,18 +456,6 @@
     "classified": true
   },
   {
-    "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-    "link": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 15 Dec 2026 11:39:06 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M31SZBB8Q9BGS5MAPPJDRVD8/hi-the-digital-token-how-it-will-impact-the-current-financial-system-ecb-2.jpg",
-    "summary": "France's central bank and Euroclear have launched a new blockchain-based infrastructure for tokenized commercial paper within a $322 billion market. The initial wave of the project is set to include eight issuers utilizing this digital debt system.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
     "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
     "pubDate": "Wed, 16 Dec 2026 15:15:50 +0000",
@@ -464,6 +476,42 @@
     "content": "In today's newsletter, share of bitcoin supply held at a loss hits 11-year high; senators step up scrutiny of World Liberty Financial's bank charter; and more.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1385861326-scaled.jpg",
     "summary": "Recent data indicates that the share of Bitcoin supply held at a loss has reached an 11-year high, signaling a severe bear market. Meanwhile, U.S. senators are increasing their scrutiny regarding World Liberty Financial's pending bank charter.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+    "link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+    "pubDate": "Wed, 16 Dec 2026 21:30:12 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "▶\n\nBitcoin Magazine\n\nAlex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade\nGalaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives.\nThis post Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/FhEay3yR03s/hqdefault.jpg",
+    "summary": "Galaxy Digital head of firmwide research Alex Thorn stated that people will be surprised by the rapid speed at which Bitcoin's post-quantum upgrade will be implemented. This highlights ongoing preparations within the Bitcoin community to address future quantum computing threats.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
+    "link": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
+    "pubDate": "Wed, 16 Dec 2026 14:16:01 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nDutch Senate Passes Tax on Unrealized Crypto Gains From 2029\nThe Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill.\nThis post Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Pics-57.jpg",
+    "summary": "The Dutch Senate has approved a new Box 3 wealth tax system that will tax Bitcoin held in personal wallets based on its yearly change in value starting in 2029. Additionally, a future switch to taxing capital gains only upon sale is slated for 2030, pending a new bill.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
+    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
+    "pubDate": "Wed, 16 Dec 2026 14:07:18 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nBitcoin Price Falls Near $43,000 as ETF Outflows Continue\nThe bitcoin price fell to $43,359.64 at 4:18 a.m. ET Wednesday, breaking below Tuesday’s overnight low of $43,628.88, as spot bitcoin ETFs lost $250.8 million on Tuesday, their fourth straight day of withdrawals.\nThis post Bitcoin Price Falls Near $43,000 as ETF Outflows Continue first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg",
+    "summary": "Bitcoin's price dropped near $43,000 as spot bitcoin ETFs experienced their fourth consecutive day of withdrawals, losing $250.8 million on Tuesday. This downward trend reflects ongoing market pressures and capital outflows from newly launched exchange-traded funds.",
     "importance": 6,
     "classified": true
   },
@@ -528,6 +576,18 @@
     "classified": true
   },
   {
+    "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+    "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+    "pubDate": "Thu, 17 Dec 2026 07:16:27 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2244047567-scaled-e1797489381305.jpg",
+    "summary": "Solana co-founder Anatoly Yakovenko stated that achieving post-quantum finality on the network by the first quarter is a manageable target. However, reaching post-quantum chain liveness will take more time because it necessitates a comprehensive upgrade to the underlying cryptography.",
+    "importance": 5,
+    "classified": true
+  },
+  {
     "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
     "pubDate": "Wed, 16 Dec 2026 16:07:03 +0000",
@@ -564,138 +624,6 @@
     "classified": true
   },
   {
-    "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
-    "pubDate": "Tue, 15 Dec 2026 16:39:55 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Coinbase is accelerating its post-quantum migration after spending 18 months preparing, according to Head of Cryptography Yehuda Lindell.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2013218538-scaled.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
-    "link": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
-    "pubDate": "Tue, 15 Dec 2026 16:05:02 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "K33 said some 60.7% of bitcoin’s circulating supply is now held at a loss, the highest proportion since 2015.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1472939339-e1797349355177.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
-    "link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
-    "pubDate": "Wed, 16 Dec 2026 21:30:12 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nAlex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade\nGalaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives.\nThis post Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/FhEay3yR03s/hqdefault.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
-    "link": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
-    "pubDate": "Wed, 16 Dec 2026 21:00:20 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nWillem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”\nCommodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets.\nThis post Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/BRWu3F7EU_s/hqdefault.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC",
-    "link": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
-    "pubDate": "Wed, 16 Dec 2026 20:15:35 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nSenate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC\nSenate Democrats chose Sherrod Brown to lead the Agriculture Committee on Wednesday, handing the gavel over the CFTC to a former Banking chair whom crypto PACs spent about $64 million against in 2026.\nThis post Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Senate-Democrats-Elect-Crypto-Critic-Sherrod-Brown-to-Chair-Agriculture-Committee-Which-Oversees-the-CFTC.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
-    "link": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
-    "pubDate": "Wed, 16 Dec 2026 20:10:37 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nMatt Cole: Bitcoin’s Upgrade a “Buy The News” Event\nStrive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a \"buy the news\" event rather than a sell-off.\nThis post Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/HZuhJ49aLL4/hqdefault.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
-    "link": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
-    "pubDate": "Wed, 16 Dec 2026 20:03:36 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nJustice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave\nHackers using AI-powered tools targeted the Justice Department’s emergency alert system for employees as part of a wave of attacks on government servers, and the department said it is assessing the impact of the Microsoft flaw the hackers exploited.\nThis post Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Justice-Department-Emergency-Alert-System-Hit-in-AI-Powered-Cyberattack-Wave.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Why Bitcoin is The Cybersecurity Highground",
-    "link": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
-    "pubDate": "Wed, 16 Dec 2026 17:30:18 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nWhy Bitcoin is The Cybersecurity Highground\nAI hacking is heating up, from nuclear labs and NASA to federal courts, the Patent Office and local governments in 24 states.\nThis post Why Bitcoin is The Cybersecurity Highground first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/9RCIQVjYlCc/hqdefault.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
-    "link": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
-    "pubDate": "Wed, 16 Dec 2026 16:44:54 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nAI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat\nKaiyi Zhang of Tsinghua University posted a preprint, built with OpenAI’s Codex, claiming a classical algorithm for the math behind bitcoin's elliptic curve keys, and wrote that none of his new algorithms poses a practical threat to real-world cryptography.\nThis post AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/AI-Built-Paper-Claims-New-Method-for-Bitcoins-Elliptic-Curve-Keys-Author-Sees-No-Practical-Threat.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
-    "link": "https://bitcoinmagazine.com/news/coinbase-launches-11-tokens-tracking",
-    "pubDate": "Wed, 16 Dec 2026 14:58:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nCoinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base\nCoinbase added 11 tokens referencing BlackRock’s iShares ETFs to its tokenized stock lineup on Base, each backed by an ETF share in custody, and said its tokenized stocks have passed $11 billion in trading volume since August.\nThis post Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
-    "link": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
-    "pubDate": "Wed, 16 Dec 2026 14:16:01 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nDutch Senate Passes Tax on Unrealized Crypto Gains From 2029\nThe Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill.\nThis post Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Pics-57.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
-    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
-    "pubDate": "Wed, 16 Dec 2026 14:07:18 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nBitcoin Price Falls Near $43,000 as ETF Outflows Continue\nThe bitcoin price fell to $43,359.64 at 4:18 a.m. ET Wednesday, breaking below Tuesday’s overnight low of $43,628.88, as spot bitcoin ETFs lost $250.8 million on Tuesday, their fourth straight day of withdrawals.\nThis post Bitcoin Price Falls Near $43,000 as ETF Outflows Continue first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Crashes-Below-50000-for-First-Time-Since-2024.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
     "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
     "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
     "pubDate": "Wed, 16 Dec 2026 14:10:00 +0000",
@@ -703,8 +631,9 @@
     "category": "ai",
     "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818",
-    "summary": "",
-    "importance": 5
+    "summary": "This newsletter edition discusses the growing dominance of bots on the internet, noting that automated traffic has significantly altered the online landscape. It also introduces a new feature focused on practical applications of artificial intelligence in the workplace.",
+    "importance": 5,
+    "classified": true
   },
   {
     "title": "Bots have taken over the internet. The data confirms it",
@@ -751,6 +680,17 @@
     "importance": 5
   },
   {
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "pubDate": "Thu, 17 Dec 2026 04:53:24 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "image": "",
+    "summary": "",
+    "importance": 5
+  },
+  {
     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
     "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
     "pubDate": "Thu, 17 Dec 2026 01:09:22 +0000",
@@ -789,7 +729,7 @@
     "pubDate": "Wed, 16 Dec 2026 20:48:54 +0000",
     "source": "TechCrunch AI",
     "category": "ai",
-    "content": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "content": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
     "image": "",
     "summary": "",
     "importance": 5
@@ -1161,6 +1101,18 @@
     "classified": true
   },
   {
+    "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+    "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 17 Dec 2026 08:17:35 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg",
+    "summary": "Bitcoin's price increased to $45,000, mirroring a broader rally in technology stocks driven by US-China chip optimism. Despite this positive price movement, the Crypto Fear and Greed Index indicated that market sentiment remained in 'extreme fear' ahead of an upcoming European Central Bank rate decision.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
     "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Wed, 16 Dec 2026 16:24:15 +0000",
@@ -1245,6 +1197,18 @@
     "classified": true
   },
   {
+    "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+    "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+    "pubDate": "Thu, 17 Dec 2026 05:09:21 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2309099784-scaled.jpg",
+    "summary": "Nebraska has filed lawsuits against Crypto.com's operating entity OG.com and prediction market platform Underdog. The state is seeking injunctions to halt what it categorizes as illegal online sports betting operations.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "Stablecoin Supply Lowest Level Since 2025",
     "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
     "pubDate": "Wed, 16 Dec 2026 16:45:04 +0000",
@@ -1265,6 +1229,54 @@
     "content": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809496-scaled.jpg",
     "summary": "Cathie Wood's Ark Invest purchased $8.1 million worth of Coinbase shares and another $8.1 million in Circle shares via its ARKK exchange-traded fund. This investment occurred as both companies' shares hit new 52-week lows.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
+    "link": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
+    "pubDate": "Wed, 16 Dec 2026 21:00:20 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "▶\n\nBitcoin Magazine\n\nWillem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”\nCommodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets.\nThis post Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/BRWu3F7EU_s/hqdefault.jpg",
+    "summary": "Commodity Discovery Fund founder Willem Middelkoop predicts that Bitcoin could drop to a bottom near $35,000. Following this potential downturn, he anticipates significant upward price movements driven by a surge into hard assets.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
+    "link": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
+    "pubDate": "Wed, 16 Dec 2026 20:10:37 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "▶\n\nBitcoin Magazine\n\nMatt Cole: Bitcoin’s Upgrade a “Buy The News” Event\nStrive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a \"buy the news\" event rather than a sell-off.\nThis post Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/HZuhJ49aLL4/hqdefault.jpg",
+    "summary": "Strive Chairman and CEO Matt Cole discusses Bitcoin's upcoming quantum-resistant upgrade, predicting it will act as a positive 'buy the news' event rather than triggering a sell-off. The discussion highlights market sentiment surrounding major technological developments in the cryptocurrency ecosystem.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Why Bitcoin is The Cybersecurity Highground",
+    "link": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
+    "pubDate": "Wed, 16 Dec 2026 17:30:18 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "both",
+    "content": "▶\n\nBitcoin Magazine\n\nWhy Bitcoin is The Cybersecurity Highground\nAI hacking is heating up, from nuclear labs and NASA to federal courts, the Patent Office and local governments in 24 states.\nThis post Why Bitcoin is The Cybersecurity Highground first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/9RCIQVjYlCc/hqdefault.jpg",
+    "summary": "As AI-driven cyberattacks increasingly target major institutions like nuclear labs, NASA, and federal courts, Bitcoin Magazine argues that Bitcoin serves as the cybersecurity highground. The article highlights the growing escalation of AI hacking across multiple sectors and government entities.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
+    "link": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
+    "pubDate": "Wed, 16 Dec 2026 16:44:54 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "both",
+    "content": "Bitcoin Magazine\n\nAI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat\nKaiyi Zhang of Tsinghua University posted a preprint, built with OpenAI’s Codex, claiming a classical algorithm for the math behind bitcoin's elliptic curve keys, and wrote that none of his new algorithms poses a practical threat to real-world cryptography.\nThis post AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/AI-Built-Paper-Claims-New-Method-for-Bitcoins-Elliptic-Curve-Keys-Author-Sees-No-Practical-Threat.jpg",
+    "summary": "A researcher from Tsinghua University used OpenAI's Codex to generate a preprint proposing a new classical algorithm for the mathematics behind Bitcoin's elliptic curve keys. However, the author explicitly stated that none of these newly developed algorithms pose a practical threat to real-world cryptography.",
     "importance": 4,
     "classified": true
   },
@@ -1379,7 +1391,7 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Wed, 16 Dec 2026 22:18:37 +0000",
+    "pubDate": "Thu, 17 Dec 2026 06:00:00 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
