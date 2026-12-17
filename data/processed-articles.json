@@ -12,18 +12,6 @@
     "classified": true
   },
   {
-    "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-    "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 15 Dec 2026 09:48:27 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg",
-    "summary": "Cryptocurrency security losses surged by 149% in 2026, reaching a record-shattering $9.6 billion due to rising wallet compromises and a massive Binance hack. CertiK reported that this unprecedented haul breaks previous theft records for the industry.",
-    "importance": 8,
-    "classified": true
-  },
-  {
     "title": "Nvidia reportedly pauses AI chip shipments to China",
     "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
     "pubDate": "Tue, 15 Dec 2026 15:11:14 +0000",
@@ -32,18 +20,6 @@
     "content": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
     "image": "",
     "summary": "Nvidia has reportedly paused shipments of several AI chips to China despite being legally permitted to sell them under current U.S. export controls. This decision highlights the complex and cautious approach major tech companies are taking regarding the Chinese market amid escalating geopolitical tensions.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-    "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "pubDate": "Mon, 14 Dec 2026 20:41:52 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Perplexity's pivot to enterprise AI is working.",
-    "image": "",
-    "summary": "Perplexity has successfully raised funds at a $35 billion valuation, with participation from Nvidia. This financial milestone highlights the success of the company's strategic pivot toward enterprise artificial intelligence solutions.",
     "importance": 8,
     "classified": true
   },
@@ -57,6 +33,30 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
     "summary": "The New York Times has filed a lawsuit against Elon Musk's SpaceX to prevent its AI chatbot, Grok, from using copyrighted news articles in real time. Additionally, the publication is demanding the complete destruction of all Grok models that have been trained on its content. This legal battle highlights escalating tensions between major media publishers and AI developers over unauthorized data scraping and intellectual property rights.",
     "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "SEC staff says certain DeFi lending activities don’t require registration",
+    "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 17 Dec 2026 00:44:15 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg",
+    "summary": "SEC staff has indicated that certain decentralized finance lending activities may not require formal registration. This guidance impacts major DeFi lending protocols like Aave and Morpho, which collectively hold billions in total value locked.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Robinhood joins crypto firms seeking US national bank charters",
+    "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 16 Dec 2026 23:54:23 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg",
+    "summary": "Robinhood has applied for a national trust bank charter in the United States, following similar recent moves by crypto exchange OKX and payments firm MoonPay. This strategic shift highlights the growing trend of digital asset companies seeking federal regulatory oversight to expand their financial services.",
+    "importance": 7,
     "classified": true
   },
   {
@@ -132,26 +132,26 @@
     "classified": true
   },
   {
-    "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-    "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 15 Dec 2026 07:49:13 +0000",
-    "source": "Cointelegraph",
-    "category": "both",
-    "content": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6DNNRNEZ70BJDEPEQ3YPXSJ/hi-report-on-bitcoin-market-1.jpg",
-    "summary": "Bitcoin's price dropped below $45,000 as a broader technology sell-off, driven by concerns over artificial intelligence financing, spread to Asian markets. Analysts are now eyeing $40,000 as a potential support level for the cryptocurrency.",
+    "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+    "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+    "pubDate": "Wed, 16 Dec 2026 22:35:09 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291185387-594x594-1.jpg",
+    "summary": "The SEC has clarified that specific lending pools are exempt from traditional securities registration requirements. This announcement provides crucial regulatory guidance for the cryptocurrency industry as it grapples with the oversight of decentralized finance vaults.",
     "importance": 7,
     "classified": true
   },
   {
-    "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-    "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 15 Dec 2026 05:38:11 +0000",
-    "source": "Cointelegraph",
-    "category": "both",
-    "content": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W2E36HMTCP0ZWHJ8PK72HW/hi-crypto-needs-to-self-regulate-before-regulators-crack-down.jpg",
-    "summary": "Ethereum co-founder Vitalik Buterin has proposed upgrading the network's security to at least 160 bits to future-proof it against advancements in artificial intelligence. He argues that proactive measures are necessary because AI will eventually make it much easier to break current cryptographic standards. This technical proposal aims to safeguard the blockchain against emerging computational threats.",
+    "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+    "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+    "pubDate": "Wed, 16 Dec 2026 19:21:42 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2305766397-594x594-1.jpg",
+    "summary": "Robinhood Markets is applying for a federal bank charter from the Office of the Comptroller of the Currency to expand its cryptocurrency custody services. This move would allow the platform to offer national-level trust banking and enhanced crypto storage capabilities. The initiative marks a significant step for Robinhood in integrating traditional financial regulation with digital asset services.",
     "importance": 7,
     "classified": true
   },
@@ -168,6 +168,42 @@
     "classified": true
   },
   {
+    "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
+    "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+    "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264548467-scaled.jpg",
+    "summary": "Securitize has integrated Neuberger's HINC and Hamilton Lane's SCOPE tokenized funds into the Injective blockchain. This allows these AAA-rated traditional finance assets to be utilized as collateral within decentralized finance (DeFi) applications. The move bridges traditional asset management with blockchain-based financial systems.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+    "pubDate": "Wed, 16 Dec 2026 13:55:46 +0000",
+    "source": "The Block",
+    "category": "both",
+    "content": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2240312575-scaled.jpg",
+    "summary": "Research largely generated by OpenAI's Codex has claimed a theoretical advance in breaking the elliptic curve cryptography used by Bitcoin. However, the proposed method remains impractical for real-world application at this time.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
+    "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+    "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-169190676-scaled.jpg",
+    "summary": "Coinbase has launched digital tokens tracking 11 BlackRock iShares ETFs, such as IBIT and IVV, on its Base network. This offering provides eligible non-U.S. investors with 24/7 trading access to traditional financial assets on-chain. The move bridges traditional finance and decentralized infrastructure by bringing major exchange-traded funds onto a blockchain.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm’s motion for acquittal",
     "link": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
     "pubDate": "Wed, 16 Dec 2026 04:23:00 +0000",
@@ -180,14 +216,38 @@
     "classified": true
   },
   {
-    "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
-    "link": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
-    "pubDate": "Tue, 15 Dec 2026 15:10:47 +0000",
+    "title": "The quantum sell-off and what’s next for crypto liquid funds",
+    "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
+    "pubDate": "Wed, 16 Dec 2026 01:25:00 +0000",
     "source": "The Block",
     "category": "crypto",
-    "content": "The Bank of England retained its £40 billion stablecoin issuance cap, alongside stringent reserve requirements and redemption obligations.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2287611511-scaled.jpg",
-    "summary": "The Bank of England has finalized its regulatory framework for stablecoins by keeping a strict £40 billion issuance cap. The rules also introduce stringent reserve requirements and mandatory redemption obligations for issuers.",
+    "content": "The quantum sell-off sent bitcoin down nearly 30% in three days. I asked crypto liquid fund managers how they're positioned, how they see the risk and what they're watching next.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2222819201.jpg",
+    "summary": "A sharp market downturn dubbed the 'quantum sell-off' caused Bitcoin's price to plummet by nearly 30 percent over the course of three days. Industry journalists are currently surveying crypto liquid fund managers to understand their portfolio positioning, risk assessments, and future market outlooks.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+    "link": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+    "pubDate": "Tue, 15 Dec 2026 21:56:53 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-142436411-scaled.jpg",
+    "summary": "The U.S. Department of Justice has charged an alleged facilitator connected to a multimillion-dollar cryptocurrency scam center operating in Myanmar. Additionally, the U.S. government placed sanctions on Laos Mobile for providing internet infrastructure to support these illicit crypto scam operations.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+    "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+    "pubDate": "Tue, 15 Dec 2026 17:37:29 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2261265088-594x594-1.jpg",
+    "summary": "The SEC's Division of Corporation Finance issued a no-action letter indicating it will not recommend charges against WisdomTree for operating its tokenized 500-company ETF. This regulatory green light opens the door for traditional financial products to be issued using blockchain tokenization. The development represents a notable step forward for the integration of traditional finance and crypto-related technology.",
     "importance": 7,
     "classified": true
   },
@@ -212,30 +272,6 @@
     "content": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
     "image": "",
     "summary": "Startups are paying doctors $500 an hour to create AI clones of themselves for market research purposes. Drug companies are increasingly utilizing these digital replicas as a cheaper and faster alternative to interviewing real physicians about their prescribing habits.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "pubDate": "Tue, 15 Dec 2026 12:41:58 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-    "image": "",
-    "summary": "The UK's Competition and Markets Authority (CMA) has ordered Meta to allow rival AI agents on WhatsApp while it investigates the blocking of Instinct. This antitrust intervention aims to prevent anti-competitive behavior in the growing AI assistant market. The ruling impacts how AI technologies integrate into major messaging platforms.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-    "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "pubDate": "Tue, 15 Dec 2026 12:00:00 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-    "image": "",
-    "summary": "Neuralwatt has developed new software designed to enable current data centers to double their AI inference capacity without requiring additional power sources. This innovation addresses the growing energy constraints faced by the artificial intelligence industry.",
     "importance": 7,
     "classified": true
   },
@@ -297,6 +333,30 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
     "summary": "Microsoft's president stated that artificial intelligence models are now conversing in languages that humans cannot understand. In response to these emerging capabilities, he also floated the idea of pre-release testing or pausing models that are deemed too dangerous.",
     "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+    "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 16 Dec 2026 21:44:46 +0000",
+    "source": "Cointelegraph",
+    "category": "both",
+    "content": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms.jpg",
+    "summary": "Bitcoin miners have secured approximately $150 billion in AI-related contracts, though increasing competition threatens to alter the financial dynamics of these agreements. According to a Schwab strategist, this shift in AI economics could potentially pave the way for a comeback in traditional Bitcoin mining operations.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+    "link": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 16 Dec 2026 21:19:53 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA03Y3V60METKG9JV3X87T8C/day-and-night-split.png",
+    "summary": "Traditional commodity market participants are warning about the risks associated with round-the-clock oil futures trading. Meanwhile, crude oil contracts on the crypto platform Hyperliquid have successfully drawn $4.15 billion in monthly trading volume.",
+    "importance": 6,
     "classified": true
   },
   {
@@ -384,14 +444,14 @@
     "classified": true
   },
   {
-    "title": "EU regulator urges crypto users to avoid unauthorized providers",
-    "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 15 Dec 2026 10:57:55 +0000",
-    "source": "Cointelegraph",
+    "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+    "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+    "pubDate": "Wed, 16 Dec 2026 15:15:50 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2.jpg",
-    "summary": "The EU's securities watchdog is urging cryptocurrency users to verify that their service providers are authorized under the new MiCA regulations. Failing to use authorized providers risks leaving users without crucial regulatory protections.",
+    "content": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1310443789-scaled.jpg",
+    "summary": "Bitcoin's price has stalled below the $44,000 mark following four consecutive days of spot ETF outflows. These outflows have nearly wiped out the $809 million in net inflows recorded just last week, raising market doubts regarding sustained demand.",
     "importance": 6,
     "classified": true
   },
@@ -420,15 +480,15 @@
     "classified": true
   },
   {
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-    "image": "",
-    "summary": "Y Combinator-backed startup Freebuff has raised $15 million in funding to support its business model of using advertisements to pay for free artificial intelligence tools. The company currently reports having one million users and an annual run rate of $7.5 million.",
-    "importance": 6,
+    "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+    "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 16 Dec 2026 20:20:56 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png",
+    "summary": "The Drift Foundation announced that recovery efforts for millions in frozen or blocked cryptocurrency will continue despite the closure of Velocity. Meanwhile, redemptions from the recovery pool have quadrupled since Monday as the situation unfolds.",
+    "importance": 5,
     "classified": true
   },
   {
@@ -438,7 +498,7 @@
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZVHWZBN7VYQM590XHJ6TYB/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin.png",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png",
     "summary": "The Dutch Senate has passed a tax reform that will subject direct cryptocurrency investors to taxes on unrealized gains starting in 2029. A potential shift to taxing only realized gains remains subject to future legislation.",
     "importance": 5,
     "classified": true
@@ -480,50 +540,6 @@
     "classified": true
   },
   {
-    "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
-    "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-    "pubDate": "Wed, 16 Dec 2026 15:15:50 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1310443789-scaled.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
-    "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-    "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264548467-scaled.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-    "pubDate": "Wed, 16 Dec 2026 13:55:46 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2240312575-scaled.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
-    "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
-    "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-169190676-scaled.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
     "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
     "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
     "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
@@ -531,30 +547,9 @@
     "category": "crypto",
     "content": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/curve-finance.png",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "The quantum sell-off and what’s next for crypto liquid funds",
-    "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
-    "pubDate": "Wed, 16 Dec 2026 01:25:00 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "The quantum sell-off sent bitcoin down nearly 30% in three days. I asked crypto liquid fund managers how they're positioned, how they see the risk and what they're watching next.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2222819201.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
-    "link": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
-    "pubDate": "Tue, 15 Dec 2026 21:56:53 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "The U.S. also sanctioned Laos Mobile for allegedly providing internet services to crypto scam centers.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-142436411-scaled.jpg",
-    "summary": "",
-    "importance": 5
+    "summary": "Curve Finance has integrated Chainlink into its Block Oracle to work alongside LayerZero. To resolve potential disagreements between the two oracles, the project implemented a 2-of-3 setup that includes the Curve Emergency DAO.",
+    "importance": 5,
+    "classified": true
   },
   {
     "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
@@ -564,19 +559,9 @@
     "category": "crypto",
     "content": "The turbulence of President Donald Trump-backed World Liberty Financial’s token last month resurfaced Tuesday.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2294598652-594x594-1.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
-    "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-    "pubDate": "Tue, 15 Dec 2026 17:37:29 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2261265088-594x594-1.jpg",
-    "summary": "",
-    "importance": 5
+    "summary": "Senators are questioning the Office of the Comptroller of the Currency regarding World Liberty Financial's bank charter following a significant drop in the value of the project's WLFI token. The political scrutiny highlights ongoing regulatory concerns surrounding crypto initiatives tied to prominent political figures.",
+    "importance": 5,
+    "classified": true
   },
   {
     "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
@@ -601,13 +586,57 @@
     "importance": 5
   },
   {
-    "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
-    "link": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
-    "pubDate": "Tue, 15 Dec 2026 16:00:00 +0000",
-    "source": "The Block",
+    "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+    "link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+    "pubDate": "Wed, 16 Dec 2026 21:30:12 +0000",
+    "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "Coinbase has launched perpetual futures tied to 55 stocks and two exchange-traded funds on its regulated U.S. derivatives platform.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249757135-scaled.jpg",
+    "content": "▶\n\nBitcoin Magazine\n\nAlex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade\nGalaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives.\nThis post Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/FhEay3yR03s/hqdefault.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
+    "link": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
+    "pubDate": "Wed, 16 Dec 2026 21:00:20 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "▶\n\nBitcoin Magazine\n\nWillem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”\nCommodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets.\nThis post Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/BRWu3F7EU_s/hqdefault.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC",
+    "link": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
+    "pubDate": "Wed, 16 Dec 2026 20:15:35 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nSenate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC\nSenate Democrats chose Sherrod Brown to lead the Agriculture Committee on Wednesday, handing the gavel over the CFTC to a former Banking chair whom crypto PACs spent about $64 million against in 2026.\nThis post Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Senate-Democrats-Elect-Crypto-Critic-Sherrod-Brown-to-Chair-Agriculture-Committee-Which-Oversees-the-CFTC.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
+    "link": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
+    "pubDate": "Wed, 16 Dec 2026 20:10:37 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "▶\n\nBitcoin Magazine\n\nMatt Cole: Bitcoin’s Upgrade a “Buy The News” Event\nStrive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a \"buy the news\" event rather than a sell-off.\nThis post Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/HZuhJ49aLL4/hqdefault.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
+    "link": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
+    "pubDate": "Wed, 16 Dec 2026 20:03:36 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nJustice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave\nHackers using AI-powered tools targeted the Justice Department’s emergency alert system for employees as part of a wave of attacks on government servers, and the department said it is assessing the impact of the Microsoft flaw the hackers exploited.\nThis post Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Justice-Department-Emergency-Alert-System-Hit-in-AI-Powered-Cyberattack-Wave.jpg",
     "summary": "",
     "importance": 5
   },
@@ -667,61 +696,6 @@
     "importance": 5
   },
   {
-    "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
-    "link": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
-    "pubDate": "Tue, 15 Dec 2026 23:00:52 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nYale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe\nYale cryptographer and Espresso Systems CEO Ben Fisch reveals how to make Bitcoin quantum-safe today by adding a second lock with no consensus change.\nThis post Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/kTTWptGhRzI/hqdefault.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027",
-    "link": "https://bitcoinmagazine.com/videos/stonexs-mark-palmer-mstr-435-buy-rating-intact-sees-significant-rebound-in-2027",
-    "pubDate": "Tue, 15 Dec 2026 21:00:14 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nStoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027\nStoneX senior analyst Mark Palmer keeps his $435 Strategy (MSTR) price target intact despite AI hacking and quantum fears, calling for a \"significant rebound\" in 2027.\nThis post StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027 first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/xIVchAqL6ss/hqdefault.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029",
-    "link": "https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening",
-    "pubDate": "Tue, 15 Dec 2026 20:58:32 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nNew York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029\nNew York Fed President John Williams said his outlook assumes “some further tightening” next year and that inflation will not return to 2% until 2029, a day after other Fed officials called for more hikes.\nThis post New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/New-York-Feds-Williams-Sees-More-Tightening-Next-Year-2-Inflation-in-2029.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
-    "link": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
-    "pubDate": "Tue, 15 Dec 2026 20:00:53 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nLyn Alden on Bitcoin & AI Hacking’s Threat to Markets\nLyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real security issues.\nThis post Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/xVD7HicfNIo/hqdefault.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS",
-    "link": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
-    "pubDate": "Tue, 15 Dec 2026 17:36:07 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nNakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS\nThe first installment of a Nakamoto and UTXO research series said about 7.16 million BTC, or 35.6% of all unspent bitcoin, sits behind public keys that are visible on the blockchain.\nThis post Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nakamoto-and-UTXO-Report-Explains-Bitcoins-Proposed-Quantum-Upgrade-Built-on-SHRINCS.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
     "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
     "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
     "pubDate": "Wed, 16 Dec 2026 14:10:00 +0000",
@@ -772,6 +746,72 @@
     "source": "MIT Technology Review",
     "category": "ai",
     "content": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having…",
+    "image": "",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "pubDate": "Thu, 17 Dec 2026 01:09:22 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "image": "",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "pubDate": "Thu, 17 Dec 2026 00:21:58 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+    "image": "",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "pubDate": "Wed, 16 Dec 2026 22:01:11 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+    "image": "",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "pubDate": "Wed, 16 Dec 2026 20:48:54 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "image": "",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "pubDate": "Wed, 16 Dec 2026 20:40:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "image": "",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "pubDate": "Wed, 16 Dec 2026 20:38:07 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
     "image": "",
     "summary": "",
     "importance": 5
@@ -918,18 +958,6 @@
     "image": "",
     "summary": "",
     "importance": 5
-  },
-  {
-    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-    "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-    "pubDate": "Tue, 15 Dec 2026 00:46:47 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-    "image": "",
-    "summary": "Oracle has stated that it is fully funded through 2030 to support its aggressive artificial intelligence infrastructure build-out. However, the company's remaining performance obligations highlight a notable gap between its capital expenditures and actual revenue.",
-    "importance": 5,
-    "classified": true
   },
   {
     "title": "You can talk to Muse on Meta’s AI smart glasses now",
@@ -1217,18 +1245,6 @@
     "classified": true
   },
   {
-    "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-    "link": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 15 Dec 2026 11:30:00 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png",
-    "summary": "Perpetuals has launched barrier options in Europe to address trading losses through mandatory stop-loss contracts. This release occurs as leveraged cryptocurrency trading faces heightened regulatory scrutiny.",
-    "importance": 4,
-    "classified": true
-  },
-  {
     "title": "Stablecoin Supply Lowest Level Since 2025",
     "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
     "pubDate": "Wed, 16 Dec 2026 16:45:04 +0000",
@@ -1273,18 +1289,6 @@
     "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
     "image": "",
     "summary": "This article introduces the concept of an AI clone economy, discussing an interview with a semi-retired doctor about his experiences with artificial intelligence clones. It explores the growing trend and unsettling nature of creating digital replicas of people. The piece originates from MIT Technology Review's weekly AI newsletter, The Algorithm.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "pubDate": "Tue, 15 Dec 2026 12:24:20 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-    "image": "",
-    "summary": "Anthropic has updated its Claude app to allow users to create custom mini-app widgets directly on iOS and Android devices. These widgets function without needing to be submitted to traditional app stores. This feature enhances accessibility and customization for mobile users interacting with the AI assistant.",
     "importance": 4,
     "classified": true
   },
@@ -1375,7 +1379,7 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Wed, 16 Dec 2026 13:44:09 +0000",
+    "pubDate": "Wed, 16 Dec 2026 22:18:37 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
