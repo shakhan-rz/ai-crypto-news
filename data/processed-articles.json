@@ -60,38 +60,26 @@
     "classified": true
   },
   {
-    "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-    "pubDate": "Thu, 17 Dec 2026 13:31:40 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Justin Drake said seven Ethereum Foundation researchers had identified a \"much more devastating attack\" on elliptic curve cryptography.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-908436480-scaled.jpg",
-    "summary": "Justin Drake announced that seven Ethereum Foundation researchers have discovered a significantly more devastating attack on elliptic curve cryptography. This finding poses potential security implications for blockchain networks and cryptographic systems that rely on elliptic curves.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
-    "link": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
-    "pubDate": "Thu, 17 Dec 2026 14:58:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nSEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws\nThe SEC’s Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no one can change what lenders earn.\nThis post SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/SEC-Staff-Says-Permissionless-Onchain-Lending-Pools-for-Bitcoin-Fall-Outside-Securities-Laws.jpg",
-    "summary": "The SEC's Division of Corporation Finance has stated that permissionless onchain lending pools for Bitcoin and non-security crypto assets do not constitute securities offerings under specific conditions. This determination applies when the yield earned by lenders cannot be altered by any central party. The guidance provides regulatory clarity for certain decentralized finance (DeFi) activities involving Bitcoin.",
-    "importance": 8,
-    "classified": true
-  },
-  {
     "title": "The shocking methane math of the data center boom",
     "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
     "pubDate": "Fri, 18 Dec 2026 10:00:00 +0000",
     "source": "MIT Technology Review",
     "category": "ai",
-    "content": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
+    "content": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
     "image": "",
     "summary": "Big tech companies racing to secure AI computing power are relying on engines for data centers that could significantly increase methane emissions. Developers planning to power facilities for major AI firms like Anthropic, Google, Meta, and OpenAI are adopting this controversial energy approach, raising severe environmental concerns.",
+    "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "image": "",
+    "summary": "OpenAI has introduced a live video chat feature for ChatGPT, allowing users to share their phone camera feed in real-time. This capability enables the AI to observe their surroundings and provide instant answers based on visual input.",
     "importance": 8,
     "classified": true
   },
@@ -288,6 +276,30 @@
     "classified": true
   },
   {
+    "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+    "pubDate": "Fri, 18 Dec 2026 16:53:55 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1037473808-scaled.jpg",
+    "summary": "Ethereum developers have removed 20 Hegota proposals from their agenda in order to prioritize the network's migration toward post-quantum security. This strategic shift reflects a growing focus on safeguarding blockchain infrastructure against future quantum computing threats.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+    "pubDate": "Fri, 18 Dec 2026 14:00:00 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Bittensor can restrict transfers using legacy signatures within minutes of a governance decision, its co-founder said.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/getty-images-_LIZ36OHGKk-unsplash-scaled.jpg",
+    "summary": "Bittensor has upgraded its validators to use post-quantum signatures to enhance network security. According to its co-founder, the platform can also activate an emergency switch to restrict transfers using legacy signatures in under five minutes following a governance decision.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
     "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
     "pubDate": "Fri, 18 Dec 2026 06:12:39 +0000",
@@ -348,14 +360,38 @@
     "classified": true
   },
   {
-    "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
-    "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-    "source": "The Block",
+    "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
+    "link": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
+    "pubDate": "Fri, 18 Dec 2026 16:30:00 +0000",
+    "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-502559362-scaled.jpg",
-    "summary": "Avalanche has introduced a new tool called Quill, designed to bring post-quantum security to existing multisig smart contract wallets. This development aims to protect blockchain assets against future threats posed by quantum computing by integrating quantum-resistant signatures.",
+    "content": "Bitcoin Magazine\n\nBitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire\nSeveral Bitcoin developers published Waystone, a revised proposal for upgrading Bitcoin’s cryptography.\nThis post Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg",
+    "summary": "Bitcoin developers have published Waystone, a revised proposal aimed at upgrading Bitcoin's cryptography while dropping the previously planned tripwire feature. This technical update represents a significant development in the ongoing evolution and security enhancement of the Bitcoin network.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": " Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
+    "link": "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
+    "pubDate": "Fri, 18 Dec 2026 15:45:00 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\n Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal\nBlock (XYZ) was charged with a willful violation of the Bank Secrecy Act at Cash App and agreed to a three-year deferred prosecution agreement with a $964.4 million penalty.\nThis post  Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Jack-Dorseys-Block-XYZ-Sets-Aside-764-Million-for-DOJ-Settlement-as-Bitcoin-Profit-Halves.jpg",
+    "summary": "Block (XYZ) has been charged with willfully violating the Bank Secrecy Act regarding its Cash App service. The company has agreed to a three-year deferred prosecution agreement and a substantial $964.4 million penalty to resolve the issue.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
+    "link": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
+    "pubDate": "Fri, 18 Dec 2026 13:54:50 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "both",
+    "content": "Bitcoin Magazine\n\nJPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target\nJPMorgan analysts said bitcoin positioning gauges reached record bearish levels amid quantum fears, before Reuters reported that CEO Jamie Dimon told bank CEOs the bank targets July 1, 2027, for post-quantum encryption.\nThis post JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/JPMorgan-Says-the-Real-Threat-to-Bitcoin-Isnt-Strategy-MSTR-—-Its-Private-Blockchains.jpg",
+    "summary": "JPMorgan analysts report that Bitcoin positioning gauges have reached record bearish levels driven by growing fears over quantum computing threats. Meanwhile, CEO Jamie Dimon has reportedly targeted July 1, 2027, for the bank to implement post-quantum encryption.",
     "importance": 7,
     "classified": true
   },
@@ -468,14 +504,14 @@
     "classified": true
   },
   {
-    "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "pubDate": "Wed, 16 Dec 2026 20:48:54 +0000",
-    "source": "TechCrunch AI",
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "pubDate": "2026-12-18T13:00:03.000Z",
+    "source": "The Verge AI",
     "category": "ai",
-    "content": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-    "image": "",
-    "summary": "Four state attorneys general are utilizing existing laws regarding negligence and public nuisance to regulate frontier AI development without waiting for new safety legislation. This approach signals a growing trend of state-level enforcement to address potential risks posed by advanced artificial intelligence.",
+    "content": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.\nIn a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of  …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "Anthropic reports that its Claude AI agents have generated tens of thousands of potential new biology discoveries by analyzing public genomics data. To validate these hypotheses in the real world, the company is offering up to $100 million in research grants to human scientists.",
     "importance": 7,
     "classified": true
   },
@@ -684,18 +720,6 @@
     "classified": true
   },
   {
-    "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-    "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Wed, 16 Dec 2026 18:54:11 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png",
-    "summary": "Gemini is seeking to raise $50 million through unsecured notes to fund margin lending and corporate purposes. The company's shares have dropped nearly 90% this year, and the filing also flags potential Bitcoin sales.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
     "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
     "pubDate": "Thu, 17 Dec 2026 20:22:00 +0000",
@@ -744,30 +768,6 @@
     "classified": true
   },
   {
-    "title": "Zcash launches quantum-resistant transparent addresses ahead of planned upgrade for shielded transactions",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903",
-    "pubDate": "Thu, 17 Dec 2026 11:08:57 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Zcash has added quantum-resistant signatures to transparent transactions, with shielded protection still in development.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/getty-images-ltpb_WinC3Y-unsplash-scaled.jpg",
-    "summary": "Zcash has introduced quantum-resistant signatures for its transparent transactions as part of preparations for a larger network upgrade. Meanwhile, the development of similar quantum-resistant protections for shielded transactions remains ongoing.",
-    "importance": 6,
-    "classified": true
-  },
-  {
-    "title": "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds",
-    "link": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
-    "pubDate": "Thu, 17 Dec 2026 14:25:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nBrazil Senate Passes Bill to Ring-Fence Crypto Customer Funds\nBrazil’s Senate approved PL 4.932/2023 on Tuesday, a bill that keeps customer cash and bitcoin at crypto firms apart from company assets and sends them back to customers if a firm fails.\nThis post Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Brazil-Senate-Passes-Bill-to-Ring-Fence-Crypto-Customer-Funds.jpg",
-    "summary": "The Brazilian Senate has approved a bill requiring cryptocurrency firms to separate customer funds and Bitcoin from their own corporate assets. This legislation ensures that if a crypto company fails, the held assets are returned directly to the customers rather than being treated as company property.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
     "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
     "pubDate": "Thu, 17 Dec 2026 13:10:00 +0000",
@@ -785,7 +785,7 @@
     "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
     "source": "TechCrunch AI",
     "category": "ai",
-    "content": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+    "content": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
     "image": "",
     "summary": "Thinking Machines has launched a limited preview of its real-time AI model, approximately seven months after its initial announcement. This release marks a positive development for the company following a turbulent year for leadership.",
     "importance": 6,
@@ -816,6 +816,30 @@
     "classified": true
   },
   {
+    "title": "Bitget secures Dubai license for spot and margin crypto trading",
+    "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Fri, 18 Dec 2026 14:35:31 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg",
+    "summary": "Cryptocurrency exchange Bitget has obtained a license in Dubai to offer spot and margin trading services to eligible UAE residents. The platform plans to provide margin trading with up to 5x leverage pending final operational approval.",
+    "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+    "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Fri, 18 Dec 2026 12:00:07 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XKB1FTQA2Y3RP924NCJ48P/round-table-negotiation-regulation-aave.jpg",
+    "summary": "DeFi lending protocol Aave is considering a $53 million treasury contribution to clear outstanding Kelp debt on Ethereum. While recent liquidation revenue helped close the funding gap on Ethereum, a significant $40 million shortfall still remains on the Arbitrum network.",
+    "importance": 5,
+    "classified": true
+  },
+  {
     "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
     "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Fri, 18 Dec 2026 01:45:14 +0000",
@@ -836,30 +860,6 @@
     "content": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111.jpeg",
     "summary": "Bitcoin and Ether exchange-traded funds (ETFs) experienced heavy capital withdrawals throughout 2026 due to shifting investor demand toward newer crypto products. Consequently, further product closures and an uncertain recovery path are anticipated for these funds in 2027.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-    "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Wed, 16 Dec 2026 20:20:56 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0396RYF4JV8SZZPG2VMSMC/crypto-winter-frozen-icy-freeze-cold2.png",
-    "summary": "The Drift Foundation announced that recovery efforts for millions in frozen or blocked cryptocurrency will continue despite the closure of Velocity. Meanwhile, redemptions from the recovery pool have quadrupled since Monday as the situation unfolds.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-    "link": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Wed, 16 Dec 2026 18:17:25 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png",
-    "summary": "The Dutch Senate has passed a tax reform that will subject direct cryptocurrency investors to taxes on unrealized gains starting in 2029. A potential shift to taxing only realized gains remains subject to future legislation.",
     "importance": 5,
     "classified": true
   },
@@ -908,6 +908,18 @@
     "content": "KuCoin Global plans to challenge an EU transaction ban and has advised affected users to withdraw funds before Jan. 7.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-936871094-scaled.jpg",
     "summary": "KuCoin Global is planning to challenge an EU transaction ban resulting from Russia sanctions and has urged affected users to withdraw their funds before January 7. The exchange is taking action against the restrictions while advising customers to secure their assets.",
+    "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
+    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
+    "pubDate": "Fri, 18 Dec 2026 14:03:57 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nBitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates\nThe bitcoin price fell to $43,773.67 at 8:36 a.m. ET Friday, its lowest level since Wednesday evening, as Micron shares dropped 6.7% in premarket trading after its results and Strategy and Strive shares slid more than 6%.\nThis post Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Bitcoin-Price-Down-Clarity-Act.jpg",
+    "summary": "Bitcoin's price dropped below $44,000, reaching $43,773.67 amid broader market pressures. The decline coincided with a 6.7% premarket share drop for Micron and declines in Strategy and Strive shares, alongside the Bank of Japan raising interest rates.",
     "importance": 5,
     "classified": true
   },
@@ -972,16 +984,26 @@
     "classified": true
   },
   {
-    "title": "Photoshop and Lightroom will let you disable generative AI",
-    "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-    "pubDate": "2026-12-16T15:45:27.000Z",
-    "source": "The Verge AI",
+    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+    "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+    "pubDate": "Fri, 18 Dec 2026 17:00:22 +0000",
+    "source": "Ars Technica AI",
     "category": "ai",
-    "content": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work.\nThe setting can be found as an \"Enable generative AI features\" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web).\nThis update  …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "Adobe is introducing a new setting in Photoshop and Lightroom that allows users to completely disable all generative AI features. This update comes in response to requests from creative professionals seeking greater control and transparency over how artificial intelligence is used in their work.",
-    "importance": 5,
-    "classified": true
+    "content": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+    "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+    "pubDate": "Fri, 18 Dec 2026 16:33:45 +0000",
+    "source": "Ars Technica AI",
+    "category": "ai",
+    "content": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+    "summary": "",
+    "importance": 5
   },
   {
     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
@@ -1053,6 +1075,18 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
     "summary": "Google has launched the Nano Banana 3 image model, bringing enhanced transparency and layer support to its Gemini ecosystem. The new model is rolling out to users starting today.",
     "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+    "link": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Fri, 18 Dec 2026 13:51:47 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4GT3NHMK2P5RPDHR6ERBSG/justin-sun-wlfi.jpg",
+    "summary": "World Liberty Financial has agreed to pay $36,500 in legal costs to Tron founder Justin Sun. The payment comes after the platform failed to disclose its ownership ties to the United Arab Emirates during legal proceedings.",
+    "importance": 4,
     "classified": true
   },
   {
@@ -1128,6 +1162,18 @@
     "classified": true
   },
   {
+    "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+    "link": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
+    "pubDate": "Fri, 18 Dec 2026 14:00:00 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-542761490-scaled.jpg",
+    "summary": "Standard Chartered's Geoffrey Kendrick maintains a bullish outlook on the Arbitrum cryptocurrency despite recently reducing his bitcoin price forecasts. The bank's continued confidence in Arbitrum highlights the distinct performance and sentiment surrounding specific layer-2 blockchain assets amidst broader market corrections.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
     "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
     "pubDate": "Fri, 18 Dec 2026 10:42:08 +0000",
@@ -1136,6 +1182,30 @@
     "content": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-958403854-scaled.jpg",
     "summary": "Four dormant Bitcoin addresses that received funds in 2011 and 2016 have recently moved nearly $92 million worth of BTC after more than a decade of inactivity. This movement of long-held 'whale' coins highlights ongoing activity among early Bitcoin investors.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
+    "link": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+    "pubDate": "Fri, 18 Dec 2026 16:55:00 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nUTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin\nUTXO Management said dropping the built-in Tripwire from Bitcoin’s revised cryptography proposal removed its most contentious piece and showed institutions that developers chose consensus over speed.\nThis post UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/04/UTXO-Management-Launches-Dual-Class-Digital-Credit-Income-Fund.jpg",
+    "summary": "UTXO Management believes that removing the built-in Tripwire from Bitcoin's revised cryptography proposal has eliminated a major point of contention. This change demonstrates to institutions that Bitcoin developers prioritize consensus over speed, making Waystone bullish for Bitcoin.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
+    "link": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
+    "pubDate": "Fri, 18 Dec 2026 14:49:21 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nVanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation\nVanEck’s ChainCheck read 1.01 million BTC of aged coins moving in 30 days as a shift to newer address types, and Matthew Sigel said a chart of whale accumulation was “Not accumulation.”\nThis post VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/12/Despite-a-Volatile-December-For-Bitcoin-Bullish-Signals-Are-Emerging-VanEck.jpg",
+    "summary": "VanEck's ChainCheck analysis indicates that recent large-scale movements of aged Bitcoin by whales represent address migrations to newer address types rather than actual accumulation. Matthew Sigel clarified that the charts showing heavy whale coin movement do not signal new buying activity.",
     "importance": 4,
     "classified": true
   },
@@ -1164,42 +1234,6 @@
     "classified": true
   },
   {
-    "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
-    "link": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
-    "pubDate": "Thu, 17 Dec 2026 16:55:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nEuropean Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin\nThe European Central Bank raised its deposit rate to 2.75% on Thursday as staff lifted their inflation forecasts, while the Bank of England held at 4% but said a further increase “as soon as February is possible.”\nThis post European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/European-Central-Bank-Raises-Rates-and-Bank-of-England-Holds-at-4-Adding-to-Pressure-on-Bitcoin.jpg",
-    "summary": "The European Central Bank raised its deposit rate to 2.75% while the Bank of England held its rate at 4% with potential for future increases. These central bank decisions are adding downward pressure on Bitcoin's market performance.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000",
-    "link": "https://bitcoinmagazine.com/news/us-jobless-claims-fall-to-181000",
-    "pubDate": "Thu, 17 Dec 2026 15:45:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nUS Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000\nInitial jobless claims fell by 14,000 to 181,000 last week, while November housing starts dropped 7.1% and the Philadelphia Fed’s factory index slid to 2.3, and the bitcoin price climbed above $46,000 after the stock market open.\nThis post US Jobless Claims Fall to 181,000 as Housing Starts Slide, Bitcoin Tops $46,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/US-Jobless-Claims-Fall-to-181000-as-Housing-Starts-Slide-Bitcoin-Tops-46000.jpg",
-    "summary": "US initial jobless claims fell to 181,000 while November housing starts dropped and factory indices slid. Concurrently, the price of Bitcoin climbed above $46,000 following the stock market opening.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally",
-    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
-    "pubDate": "Thu, 17 Dec 2026 14:00:50 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nBitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally\nThe bitcoin price climbed to $45,800 at 6:10 a.m. ET Thursday, its highest level since Tuesday afternoon, after bouncing about 7.9% from Wednesday’s low of $42,450 as a chip-led stock rally extended into a second day.\nThis post Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg",
-    "summary": "Bitcoin's price rebounded by approximately 7.9% to reach $45,800, recovering from a recent low of $42,450. This recovery coincided with a chip-led stock market rally extending into its second consecutive day.",
-    "importance": 4,
-    "classified": true
-  },
-  {
     "title": "Why is the world so worried about China’s control of rare earths?",
     "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
     "pubDate": "Thu, 17 Dec 2026 11:00:00 +0000",
@@ -1208,18 +1242,6 @@
     "content": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
     "image": "",
     "summary": "Leaders at the G20 summit discussed major global issues, including the governance of artificial intelligence and concerns over China's control of rare earth elements like dysprosium. These critical materials are essential for modern technology, prompting international worry about supply chain vulnerabilities.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Making data security an advantage in the AI era",
-    "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-    "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-    "image": "",
-    "summary": "As enterprises expand their use of artificial intelligence, they face the dual challenge of making more data accessible while protecting sensitive information. This security hurdle becomes even more complex with looming post-quantum cryptography mandates.",
     "importance": 4,
     "classified": true
   },
@@ -1320,30 +1342,6 @@
     "classified": true
   },
   {
-    "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-    "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-    "pubDate": "Tue, 08 Dec 2026 14:30:39 +0000",
-    "source": "Ars Technica AI",
-    "category": "ai",
-    "content": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-    "summary": "Alondra Nelson, who played a role in developing the AI Bill of Rights, is featured in an Ars Live talk discussing how to ensure artificial intelligence benefits society. The discussion focuses on the governance and societal impacts of AI technologies.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva",
-    "link": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
-    "pubDate": "Thu, 17 Dec 2026 18:35:29 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nBitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva\nBitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin community feels like it is in an existential crisis.\nThis post Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/Rx_RkcfdUjc/hqdefault.jpg",
-    "summary": "Bitcoin journalist Frank Corva discusses the current 'existential crisis' felt within the Bitcoin community. Despite this uncertainty, he argues that the situation presents a strategic buying opportunity for investors.",
-    "importance": 3,
-    "classified": true
-  },
-  {
     "title": "Modernizing enterprise infrastructure for AI",
     "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
     "pubDate": "Wed, 16 Dec 2026 13:30:00 +0000",
@@ -1376,18 +1374,6 @@
     "content": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
     "summary": "LG has announced a new software called AIbyME for its upcoming 2027 monitors, which designates a specific area on the screen for an AI chatbot. This feature acts as an integrated 'AI sidekick' to assist users directly on their display. The development highlights the ongoing hardware and software integration of artificial intelligence in consumer electronics.",
-    "importance": 3,
-    "classified": true
-  },
-  {
-    "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-    "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-    "pubDate": "Mon, 07 Dec 2026 19:02:43 +0000",
-    "source": "Ars Technica AI",
-    "category": "ai",
-    "content": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
-    "summary": "Iran has released photos and video showing a beached US Saronic Corsair drone boat that it claims to have captured near the Strait of Hormuz. The unmanned vessel had reportedly been involved in rescuing an F-16 pilot prior to its capture.",
     "importance": 3,
     "classified": true
   },
@@ -1430,12 +1416,24 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 18 Dec 2026 06:00:00 +0000",
+    "pubDate": "Fri, 18 Dec 2026 14:43:56 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
     "summary": "This article serves as a daily news roundup covering recent trends and events affecting Bitcoin, blockchain technology, DeFi, Web3, and cryptocurrency regulation. It provides a general overview of the day's developments in the digital asset sector.",
+    "importance": 1,
+    "classified": true
+  },
+  {
+    "title": "The Download: Changing Hollywood’s longevity narrative",
+    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+    "pubDate": "Fri, 18 Dec 2026 13:10:00 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2024/10/stack-169.jpg?w=840",
+    "summary": "This newsletter edition discusses the cultural narrative around aging and longevity in Hollywood, referencing themes from the film 'The Substance'. It explores how longevity seekers are typically portrayed as villains in media and features a couple attempting to change this script.",
     "importance": 1,
     "classified": true
   }
