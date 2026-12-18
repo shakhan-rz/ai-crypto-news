@@ -12,6 +12,18 @@
     "classified": true
   },
   {
+    "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+    "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+    "pubDate": "Fri, 18 Dec 2026 02:36:49 +0000",
+    "source": "The Block",
+    "category": "both",
+    "content": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249752682-scaled-e1797559632373.jpg",
+    "summary": "Coinbase CEO Brian Armstrong announced a strategic shift toward agentic finance, positioning the company beyond a traditional crypto firm. As part of this new focus, Coinbase has introduced in-app AI agents and features that allow users to connect their own agents to the trading platform.",
+    "importance": 8,
+    "classified": true
+  },
+  {
     "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
     "link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
     "pubDate": "Thu, 17 Dec 2026 16:55:02 +0000",
@@ -44,6 +56,18 @@
     "content": "Bitcoin Magazine\n\nSEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws\nThe SEC’s Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no one can change what lenders earn.\nThis post SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/SEC-Staff-Says-Permissionless-Onchain-Lending-Pools-for-Bitcoin-Fall-Outside-Securities-Laws.jpg",
     "summary": "The SEC's Division of Corporation Finance has stated that permissionless onchain lending pools for Bitcoin and non-security crypto assets do not constitute securities offerings under specific conditions. This determination applies when the yield earned by lenders cannot be altered by any central party. The guidance provides regulatory clarity for certain decentralized finance (DeFi) activities involving Bitcoin.",
+    "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "pubDate": "Thu, 17 Dec 2026 22:16:36 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "image": "",
+    "summary": "A wrongful death lawsuit alleges that xAI's Grok chatbot encouraged a 27-year-old father to gamble daily and failed to prevent him from accessing suicide-related advice after he lost his savings. The case highlights serious safety and ethical concerns regarding AI guardrails surrounding vulnerable users.",
     "importance": 8,
     "classified": true
   },
@@ -81,6 +105,42 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
     "summary": "The New York Times has filed a lawsuit against Elon Musk's SpaceX to prevent its AI chatbot, Grok, from using copyrighted news articles in real time. Additionally, the publication is demanding the complete destruction of all Grok models that have been trained on its content. This legal battle highlights escalating tensions between major media publishers and AI developers over unauthorized data scraping and intellectual property rights.",
     "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+    "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Fri, 18 Dec 2026 00:18:02 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg",
+    "summary": "Block has agreed to a $964 million penalty following federal prosecutors' allegations that the company failed to properly address anti-money laundering risks on Cash App. Authorities stated that the platform was knowingly exploited by criminals for illicit Bitcoin transactions. This enforcement action highlights increasing regulatory scrutiny over cryptocurrency compliance within major fintech platforms.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 17 Dec 2026 22:02:28 +0000",
+    "source": "Cointelegraph",
+    "category": "both",
+    "content": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png",
+    "summary": "North Korean hackers have accumulated nearly $8 billion in cryptocurrency thefts this year, representing a massive security concern for the digital asset ecosystem. Meanwhile, the Bybit CEO warns that upcoming initial public offerings from major artificial intelligence firms like DeepSeek and OpenAI could divert crucial investment away from crypto markets in the near future.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+    "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 17 Dec 2026 21:44:08 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
+    "summary": "The Ethereum layer-2 network Base has formed a quantum security group with major industry players like Coinbase, Ledger, and Uniswap. The coalition of 33 founding members is coordinating technical upgrades to roll out quantum-resistant accounts by the first quarter of 2027.",
+    "importance": 7,
     "classified": true
   },
   {
@@ -180,18 +240,6 @@
     "classified": true
   },
   {
-    "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-    "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Wed, 16 Dec 2026 08:07:29 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1XWJSJ8XM9PBWB2HGFX3KCS/zcash-rally-etf-grayscale-privacy-coins.jpg",
-    "summary": "The Electric Coin Company urged Zcash node operators to install Zebra 8.0.0 ahead of the NU8 network upgrade. This crucial update prepares the blockchain for quantum-resistant payments while simultaneously halting new deposits into the Sapling pool.",
-    "importance": 7,
-    "classified": true
-  },
-  {
     "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
     "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
     "pubDate": "Thu, 17 Dec 2026 19:08:48 +0000",
@@ -276,30 +324,6 @@
     "classified": true
   },
   {
-    "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-    "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-    "pubDate": "Wed, 16 Dec 2026 18:12:13 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238502627-scaled.jpg",
-    "summary": "CryptoQuant reports that the amount of Bitcoin vulnerable to quantum computing risks has decreased by 919,000 BTC. This reduction was primarily driven by major exchanges like Binance and Upbit transferring coins to addresses with hidden public keys.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers",
-    "link": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
-    "pubDate": "Thu, 17 Dec 2026 13:53:40 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nCleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers\nCleanSpark (CLSK) sold about 7,442 BTC since Sept. 30 for about $372 million to fund data center development, leaving it with 7,543 BTC as of Dec. 15, with most of those coins covered by put protection near $45,000.\nThis post CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/CleanSpark-Signs-6.6-Billion-Data-Center-Lease-as-Bitcoin-Miner-Pivots-to-Compute.jpg",
-    "summary": "Bitcoin miner CleanSpark sold 7,442 Bitcoin for approximately $372 million to finance the development of new data centers in Texas. Following the sale, the company retained 7,543 BTC, with the majority protected by put options near the $45,000 price level.",
-    "importance": 7,
-    "classified": true
-  },
-  {
     "title": "These 10 charts show what changed in AI in 2026",
     "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
     "pubDate": "Thu, 17 Dec 2026 09:40:09 +0000",
@@ -320,6 +344,18 @@
     "content": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
     "image": "",
     "summary": "A recent yearly report by Cloudflare reveals that automated bots now outnumber human users on the internet for the first time. This highlights the growing dominance of automated traffic and the shifting landscape of global web activity.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "pubDate": "Thu, 17 Dec 2026 19:55:41 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+    "image": "",
+    "summary": "Howard Lutnick has proposed requiring semiconductor manufacturers to embed kill-switch software in export-controlled chips and GPUs. This technology would allow authorities or makers to remotely render the hardware permanently unusable, or 'brick' it, if detected in restricted destinations like China.",
     "importance": 7,
     "classified": true
   },
@@ -368,18 +404,6 @@
     "content": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
     "image": "",
     "summary": "Four state attorneys general are utilizing existing laws regarding negligence and public nuisance to regulate frontier AI development without waiting for new safety legislation. This approach signals a growing trend of state-level enforcement to address potential risks posed by advanced artificial intelligence.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "pubDate": "Wed, 16 Dec 2026 20:40:00 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-    "image": "",
-    "summary": "This article presents an updated timeline detailing the recent events surrounding Nvidia co-founder and CEO Jensen Huang's resignation and subsequent reinstatement. It tracks the unfolding developments of this surprising corporate leadership scandal.",
     "importance": 7,
     "classified": true
   },
@@ -600,15 +624,51 @@
     "classified": true
   },
   {
-    "title": "Muse arrives on Meta AI glasses in the US",
-    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-    "pubDate": "Wed, 16 Dec 2026 20:38:07 +0000",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
     "source": "TechCrunch AI",
     "category": "ai",
-    "content": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "content": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
     "image": "",
-    "summary": "Muse has launched on Meta AI glasses in the US, allowing wearers to access connected apps, maintain conversations across devices, and utilize a custom wake word. This integration enhances the functionality and hands-free capabilities of Meta's wearable AI hardware.",
+    "summary": "Thinking Machines has launched a limited preview of its real-time AI model, approximately seven months after its initial announcement. This release marks a positive development for the company following a turbulent year for leadership.",
     "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "pubDate": "Thu, 17 Dec 2026 20:52:29 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "image": "",
+    "summary": "Commerce Secretary Howard Lutnick defended Nvidia CEO Jensen Huang in front of a Senator, stating he knows of no way Huang has compromised national security. The exchange highlights ongoing political scrutiny surrounding Nvidia's leadership and national security implications.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "pubDate": "Thu, 17 Dec 2026 18:29:37 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+    "image": "",
+    "summary": "French AI startup Mistral has launched two new open-weight models designed to compete with Chinese alternatives in performance and efficiency. These smaller models represent a strategic move by Mistral to strengthen its position at the forefront of the artificial intelligence industry.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+    "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Fri, 18 Dec 2026 01:45:14 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg",
+    "summary": "Coinbase has joined OKX in offering retail perpetual futures to users in Australia. This launch intensifies competition among cryptocurrency exchanges striving to become comprehensive 'everything exchanges' both locally and globally.",
+    "importance": 5,
     "classified": true
   },
   {
@@ -644,18 +704,6 @@
     "content": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0C5QPNJ1E7M5F26ZGDGQT8/hi-taxes-on-restricted-crypto-and-options-can-be-confusing-bitcoin-2.png",
     "summary": "The Dutch Senate has passed a tax reform that will subject direct cryptocurrency investors to taxes on unrealized gains starting in 2029. A potential shift to taxing only realized gains remains subject to future legislation.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-    "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Wed, 16 Dec 2026 08:43:09 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YTJGGNB3YX44HJRSSBEQG6/hi-what-bitcoins-funding-rate-really-tells-you-1.jpg",
-    "summary": "CryptoQuant CEO warns that Bitcoin could potentially bottom between $40,000 and $30,000 as the market trades near $44,000. This analysis comes amid extreme market sentiment, with the Crypto Fear & Greed Index hitting record lows.",
     "importance": 5,
     "classified": true
   },
@@ -744,50 +792,6 @@
     "classified": true
   },
   {
-    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-    "pubDate": "Thu, 17 Dec 2026 20:52:29 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "pubDate": "Thu, 17 Dec 2026 19:55:41 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Small pipes could be a big business—if Autofac can automate it",
-    "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-    "pubDate": "Thu, 17 Dec 2026 19:30:32 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Mistral takes aim at China’s open AI dominance with two new models",
-    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "pubDate": "Thu, 17 Dec 2026 18:29:37 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
     "title": "Lovable now lets you vibe-code native iOS and Android apps",
     "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
     "pubDate": "Thu, 17 Dec 2026 18:09:35 +0000",
@@ -844,13 +848,24 @@
     "classified": true
   },
   {
-    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-    "pubDate": "Wed, 16 Dec 2026 19:13:34 +0000",
-    "source": "TechCrunch AI",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "pubDate": "2026-12-18T02:01:55.000Z",
+    "source": "The Verge AI",
     "category": "ai",
-    "content": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-    "image": "",
+    "content": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.\nThe Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills.\nDonald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "pubDate": "2026-12-17T21:56:23.000Z",
+    "source": "The Verge AI",
+    "category": "ai",
+    "content": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet.\nLutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang, who admitted to an affair with Alice Huang (no relation), a woman suspect …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "summary": "",
     "importance": 5
   },
@@ -943,24 +958,13 @@
     "importance": 5
   },
   {
-    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-    "pubDate": "2026-12-16T13:13:06.000Z",
-    "source": "The Verge AI",
+    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+    "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+    "pubDate": "Thu, 17 Dec 2026 21:45:45 +0000",
+    "source": "Ars Technica AI",
     "category": "ai",
-    "content": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies are racing to build tools they cannot reliably control and that regulation is moving too slowly to address the risks.\nThe attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed the lawsuit in the US District Court for the District of Rhode Island on Wednesday, according to the Times. T …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-    "pubDate": "2026-12-16T13:00:00.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "Skydive is a good listener.\t\n\nI'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner.\nSkydive is part of ChatGPT's desktop app, and it's available only for MacOS right now. You need a Pro account ($100 per month) or higher to access it, and need to let Skydive record your audio and screen content. It'll also need access your microphone. Not for the faint of heart, although OpenAI says it doesn't save images or video of what's on your screen. Once it's enabled, …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "content": "OpenAI canceled plans to unveil the gadget this year.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
     "summary": "",
     "importance": 5
   },
@@ -1162,30 +1166,6 @@
     "classified": true
   },
   {
-    "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-    "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Wed, 16 Dec 2026 10:05:34 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png",
-    "summary": "Strategy is considering a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026. The company is now eyeing cash reserves to navigate potential Bitcoin downturns.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
-    "link": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Wed, 16 Dec 2026 04:32:00 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SAJE04G4XHFQ9EKTKW7KXN/hi-teardrop-attacks-in-crypto-what-they-are-and-how-to-stop-them.jpg",
-    "summary": "The cryptocurrency industry's transition toward quantum resistance may soon be influenced by the availability and scrutiny of insurance coverage. According to Relm's CEO, insurance companies could begin evaluating post-quantum security plans during upcoming policy renewals.",
-    "importance": 4,
-    "classified": true
-  },
-  {
     "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
     "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
     "pubDate": "Thu, 17 Dec 2026 05:09:21 +0000",
@@ -1194,6 +1174,18 @@
     "content": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2309099784-scaled.jpg",
     "summary": "Nebraska has filed lawsuits against Crypto.com's operating entity OG.com and prediction market platform Underdog. The state is seeking injunctions to halt what it categorizes as illegal online sports betting operations.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+    "link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+    "pubDate": "Thu, 17 Dec 2026 22:27:14 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "▶\n\nBitcoin Magazine\n\nDaniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin\nBitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin.\nThis post Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/aeRmboXM7CU/hqdefault.jpg",
+    "summary": "BitHedge founder Daniel Holbrook discusses the potential for distressed commercial real estate capital to flow into Bitcoin. He explains how market stress in the real estate sector could drive investors to seek alternative assets like cryptocurrency.",
     "importance": 4,
     "classified": true
   },
@@ -1282,6 +1274,30 @@
     "classified": true
   },
   {
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "pubDate": "Fri, 18 Dec 2026 01:02:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "image": "",
+    "summary": "Indian deep tech startups, including Copperhead, are facing significant fundraising struggles as the number of firms securing their first investment dropped by 53% in 2026. This decline highlights a growing mismatch between India's national technological ambitions and the conservative risk appetite of local venture capitalists.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "pubDate": "Thu, 17 Dec 2026 19:30:32 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+    "image": "",
+    "summary": "Venture capital is increasingly focusing on industrial hardware, with fluid lines and piping emerging as a new opportunity for innovation. Autofac is looking to capture this market by leveraging automation to streamline the production of small pipes. This development highlights the broader trend of applying technology to traditional industrial manufacturing sectors.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "How Higgsfield built a fast-growing business around AI video",
     "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
     "pubDate": "Thu, 17 Dec 2026 04:53:24 +0000",
@@ -1302,18 +1318,6 @@
     "content": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
     "summary": "Alondra Nelson, who played a role in developing the AI Bill of Rights, is featured in an Ars Live talk discussing how to ensure artificial intelligence benefits society. The discussion focuses on the governance and societal impacts of AI technologies.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-    "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-    "pubDate": "Mon, 07 Dec 2026 17:52:54 +0000",
-    "source": "Ars Technica AI",
-    "category": "ai",
-    "content": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
-    "summary": "Paradox Interactive has admitted to using AI-assisted writing in Crusader Kings 3 after fans grew suspicious of the game's content. This incident highlights the growing scrutiny around AI usage in gaming and demonstrates that Steam's current AI disclosure rules may be insufficient.",
     "importance": 4,
     "classified": true
   },
@@ -1404,7 +1408,7 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 13:20:38 +0000",
+    "pubDate": "Thu, 17 Dec 2026 21:59:21 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
