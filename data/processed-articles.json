@@ -48,18 +48,6 @@
     "classified": true
   },
   {
-    "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
-    "link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-    "pubDate": "Thu, 17 Dec 2026 16:55:02 +0000",
-    "source": "The Block",
-    "category": "both",
-    "content": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sreeram-kannan.jpg",
-    "summary": "Eigen Labs plans to end EIGEN token inflation and burn nearly 60 million tokens by February 1 as part of a strategy to scale back its crypto operations. The company intends to shift its primary focus toward artificial intelligence following these changes.",
-    "importance": 8,
-    "classified": true
-  },
-  {
     "title": "The shocking methane math of the data center boom",
     "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
     "pubDate": "Fri, 18 Dec 2026 10:00:00 +0000",
@@ -272,6 +260,18 @@
     "content": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg",
     "summary": "Zcash has activated a network upgrade that introduces quantum-resistant payments using hash-based signatures. This marks the beginning of the network phasing out its older privacy pool in favor of future-proof security.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+    "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+    "pubDate": "Sat, 19 Dec 2026 18:32:21 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg",
+    "summary": "A hacker exploited Gala Games for $4.5 million by draining funds from its Ethereum bridge, a breach that security researchers have linked to a recent attack on Fusionist. Gala attempted to halt the exploit by pausing the bridge, but the attacker managed to reactivate it and continue the theft.",
     "importance": 7,
     "classified": true
   },
@@ -528,18 +528,6 @@
     "classified": true
   },
   {
-    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-    "pubDate": "Thu, 17 Dec 2026 14:30:22 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-    "image": "",
-    "summary": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee regarding the delayed blacklisting of Megaspeed despite urgings from four agencies. Senators questioned him on transparency and timeline issues surrounding the Nvidia scandal.",
-    "importance": 7,
-    "classified": true
-  },
-  {
     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
     "pubDate": "2026-12-18T13:00:03.000Z",
@@ -768,6 +756,18 @@
     "classified": true
   },
   {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "pubDate": "Sat, 19 Dec 2026 20:05:57 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "image": "",
+    "summary": "Anthropic has implemented new research restrictions that it acknowledges will be unpopular, sparking debate over whether the move is genuinely aimed at safety or designed to hinder competitors. The company faces scrutiny regarding its motivations behind limiting certain AI research activities.",
+    "importance": 6,
+    "classified": true
+  },
+  {
     "title": "Thinking Machines launches its real-time AI model in limited preview",
     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
@@ -908,6 +908,18 @@
     "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818",
     "summary": "This newsletter edition discusses the growing dominance of bots on the internet, noting that automated traffic has significantly altered the online landscape. It also introduces a new feature focused on practical applications of artificial intelligence in the workplace.",
+    "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "image": "",
+    "summary": "An FAA whistleblower has raised concerns that the hasty integration of an artificial intelligence tool known as the SMART system is leaving air traffic controllers confused and frustrated. The internal criticism highlights potential operational challenges and user friction in deploying AI solutions within critical public infrastructure.",
     "importance": 5,
     "classified": true
   },
@@ -1092,6 +1104,18 @@
     "classified": true
   },
   {
+    "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+    "link": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+    "pubDate": "Sat, 19 Dec 2026 18:30:04 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "▶\n\nBitcoin Magazine\n\nAmerica’s Energy Bottleneck is Forcing a Race for the Arctic\nBitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland.\nThis post America’s Energy Bottleneck is Forcing a Race for the Arctic first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/2zOgSpP1Bfg/hqdefault.jpg",
+    "summary": "America's growing energy bottleneck is driving high-performance data center demand northward into Norway and Finland, according to Bitzero CEO Mohammed Bakhashwain. This Arctic shift highlights the massive power constraints facing modern digital infrastructure.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
     "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
     "pubDate": "Sat, 19 Dec 2026 16:00:11 +0000",
@@ -1152,18 +1176,6 @@
     "classified": true
   },
   {
-    "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
-    "link": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
-    "pubDate": "Thu, 17 Dec 2026 22:27:14 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nDaniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin\nBitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin.\nThis post Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/aeRmboXM7CU/hqdefault.jpg",
-    "summary": "BitHedge founder Daniel Holbrook discusses the potential for distressed commercial real estate capital to flow into Bitcoin. He explains how market stress in the real estate sector could drive investors to seek alternative assets like cryptocurrency.",
-    "importance": 4,
-    "classified": true
-  },
-  {
     "title": "Why is the world so worried about China’s control of rare earths?",
     "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
     "pubDate": "Thu, 17 Dec 2026 11:00:00 +0000",
@@ -1220,18 +1232,6 @@
     "content": "The same model powering Muse's voice interactions is now available to developers.",
     "image": "",
     "summary": "Meta has made the artificial intelligence model that powers Muse's voice interactions available to developers. This allows creators to integrate advanced voice capabilities into their own applications.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "How Higgsfield built a fast-growing business around AI video",
-    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "pubDate": "Thu, 17 Dec 2026 04:53:24 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-    "image": "",
-    "summary": "Higgsfield's co-founder discusses the drivers behind the AI video startup's rapid growth and its strategy to maintain a competitive edge. The article highlights how the company has successfully built a fast-growing business within the emerging AI video generation space.",
     "importance": 4,
     "classified": true
   },
