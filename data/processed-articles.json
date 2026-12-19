@@ -780,18 +780,6 @@
     "classified": true
   },
   {
-    "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-    "pubDate": "Thu, 17 Dec 2026 16:28:17 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2182159386-scaled.jpg",
-    "summary": "S&P Global has awarded Ethereum the highest blockchain risk rating in its latest report, placing it ahead of networks like Solana, Arbitrum, and Base. Conversely, Coinbase's layer-2 network Base received the lowest score in the evaluation.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
     "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
     "pubDate": "Thu, 17 Dec 2026 13:10:00 +0000",
@@ -1076,6 +1064,18 @@
     "content": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow",
     "summary": "Crypto advocacy groups in Washington are shifting their strategy as Democrats take control of Congress, moving away from sweeping legislation. Instead, they are focusing on lawmaker education, bipartisan engagement, and influencing federal rulemaking.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+    "pubDate": "Sat, 19 Dec 2026 05:30:00 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1072465152-1.jpg",
+    "summary": "Bitcoin developers have revised their quantum upgrade proposal, named 'Waystone', following pushback from the community by dropping Tripwire. Meanwhile, dormant Bitcoin addresses have transferred $92 million after lying inactive for over a decade.",
     "importance": 4,
     "classified": true
   },
