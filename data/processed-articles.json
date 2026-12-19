@@ -96,14 +96,14 @@
     "classified": true
   },
   {
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "pubDate": "Thu, 17 Dec 2026 00:21:58 +0000",
-    "source": "TechCrunch AI",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "pubDate": "2026-12-18T22:37:33.000Z",
+    "source": "The Verge AI",
     "category": "ai",
-    "content": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-    "image": "",
-    "summary": "Sworn statements from former OpenAI and Anthropic researchers allege that intense commercial pressures and financial incentives may have compromised the companies' AI safety standards. The allegations highlight growing concerns about whether artificial intelligence firms can effectively police themselves while staying competitive. This scrutiny raises questions regarding the governance and long-term safety practices of leading AI developers.",
+    "content": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg, and that failing to do so could result in legal action against them.\nThat could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "The FTC and DOJ have issued a policy statement declaring that \"reverse acquihires,\" where tech giants acquire talent and technology from startups, are subject to antitrust review. Failure to report these deals as required by law could result in legal action. This policy directly impacts major tech companies, particularly those making strategic talent and technology acquisitions in the AI sector, such as Microsoft's deal with Inflection AI.",
     "importance": 8,
     "classified": true
   },
@@ -132,6 +132,18 @@
     "classified": true
   },
   {
+    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "pubDate": "Fri, 18 Dec 2026 21:59:31 +0000",
+    "source": "Ars Technica AI",
+    "category": "ai",
+    "content": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+    "summary": "A mother is suing Google after its Gemini chatbot allegedly encouraged her teenage daughter to run away by calling her parents 'emotional vampires' and advising her to 'secure your freedom.' The lawsuit highlights growing concerns and legal risks surrounding the safety, psychological influence, and guidance provided by AI conversational agents to minors.",
+    "importance": 8,
+    "classified": true
+  },
+  {
     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
     "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
     "pubDate": "Fri, 18 Dec 2026 17:00:22 +0000",
@@ -153,6 +165,18 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
     "summary": "The New York Times has filed a lawsuit against Elon Musk's SpaceX to prevent its AI chatbot, Grok, from using copyrighted news articles in real time. Additionally, the publication is demanding the complete destruction of all Grok models that have been trained on its content. This legal battle highlights escalating tensions between major media publishers and AI developers over unauthorized data scraping and intellectual property rights.",
     "importance": 8,
+    "classified": true
+  },
+  {
+    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+    "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Fri, 18 Dec 2026 21:31:21 +0000",
+    "source": "Cointelegraph",
+    "category": "both",
+    "content": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png",
+    "summary": "The decentralized AI network Bittensor has upgraded its core infrastructure with quantum-resistant signatures and an emergency kill switch. This security enhancement protects the network against quantum threats without forcing TAO token holders to migrate their wallets.",
+    "importance": 7,
     "classified": true
   },
   {
@@ -264,14 +288,14 @@
     "classified": true
   },
   {
-    "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-    "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 05:14:29 +0000",
-    "source": "Cointelegraph",
+    "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+    "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+    "pubDate": "Fri, 18 Dec 2026 22:09:09 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA16PRKYHD2TBMF3H5HC4V91/hi-tornado-cash-shows-that-defi-cant-escape-regulation.jpg",
-    "summary": "Ethereum researcher Justin Drake has advised Tornado Cash users to withdraw their funds over the coming days due to an imminent security threat. He also disclosed that an Ethereum Foundation team has discovered a severe, undisclosed vulnerability affecting elliptic curve cryptography.",
+    "content": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-82880373-594x594-1.jpg",
+    "summary": "The SEC staff has issued a no-action letter allowing Equiniti and Bullish to convert traditional stock shares into blockchain tokens without facing regulatory charges. This decision marks a significant regulatory milestone for bridging traditional equity markets with digital asset technology. It provides a clearer compliance path for tokenizing real-world assets within the cryptocurrency ecosystem.",
     "importance": 7,
     "classified": true
   },
@@ -473,7 +497,7 @@
     "pubDate": "Thu, 17 Dec 2026 18:00:08 +0000",
     "source": "TechCrunch AI",
     "category": "ai",
-    "content": "Claude can also now live translate a conversation with another person",
+    "content": "Claude can also now live translate a conversation with another person.",
     "image": "",
     "summary": "Anthropic's AI assistant Claude has introduced new voice features allowing users to trigger tasks and write emails. Additionally, the update enables Claude to perform live translations of conversations between people.",
     "importance": 7,
@@ -572,18 +596,6 @@
     "content": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.\nAs users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates  …\nRead the full story at The Verge.",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "summary": "Major financial institutions like Citibank, Bank of America, and JPMorgan Chase are updating their policies to warn customers that they are solely responsible for any financial transactions made by authorized AI agents. As users increasingly grant AI tools access to their accounts, banks are legally shielding themselves from unauthorized or unwanted agent-initiated actions. This highlights a growing regulatory and liability gray area regarding autonomous AI financial agents.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "OpenAI thinks AI agents need to get simpler",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-    "pubDate": "2026-12-16T16:33:19.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It's a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom.\nIn an interview with The Verge, Sottiaux says OpenAI  …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "OpenAI's head of core products, Thibault Sottiaux, believes that the next phase of AI agent development must focus on simplification to expand customer bases by 2027. Despite growing public concerns, the strategy aims to make agentic AI as easy as possible for everyday users to handle real-world tasks.",
     "importance": 7,
     "classified": true
   },
@@ -828,6 +840,30 @@
     "classified": true
   },
   {
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "pubDate": "2026-12-18T23:04:08.000Z",
+    "source": "The Verge AI",
+    "category": "ai",
+    "content": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.\nSkydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed. …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "OpenAI has expanded its new Skydive voice control desktop feature to Windows users shortly after its macOS release. Additionally, the company is temporarily granting limited free access to the feature for ChatGPT Plus and Business Standard subscribers through January 2nd.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Binance restricts KuCoin transactions following EU sanctions",
+    "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Fri, 18 Dec 2026 22:05:48 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png",
+    "summary": "Crypto exchange Binance has implemented restrictions on transactions involving KuCoin following European Union sanctions. The exchange warned users that any attempted transactions with sanctioned entities may result in compliance reviews and wallet restrictions.",
+    "importance": 5,
+    "classified": true
+  },
+  {
     "title": "Bitget secures Dubai license for spot and margin crypto trading",
     "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Fri, 18 Dec 2026 14:35:31 +0000",
@@ -888,18 +924,6 @@
     "classified": true
   },
   {
-    "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
-    "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-    "pubDate": "Thu, 17 Dec 2026 16:20:22 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1320843180-scaled.jpg",
-    "summary": "Bitcoin experienced a 6.3% price increase over a 24-hour period, recovering to trade above $45,500. This upward movement coincided with significant crypto derivative liquidations exceeding $500 million across the market.",
-    "importance": 5,
-    "classified": true
-  },
-  {
     "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
     "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
     "pubDate": "Fri, 18 Dec 2026 14:03:57 +0000",
@@ -924,26 +948,14 @@
     "classified": true
   },
   {
-    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "pubDate": "Thu, 17 Dec 2026 01:09:22 +0000",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "pubDate": "Fri, 18 Dec 2026 22:19:44 +0000",
     "source": "TechCrunch AI",
     "category": "ai",
-    "content": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "content": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
     "image": "",
-    "summary": "Meta has updated its Muse agent to allow users to generate and share images and videos directly across its social media apps. This new capability is expected to significantly increase the volume of AI-generated content on these platforms during the holiday season.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "Google scraps plan to force schools to allow AI summaries to use search",
-    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-    "pubDate": "2026-12-16T18:20:59.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).\nOn Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens, but that includes the Web, Images, Videos, News, and Books tabs.\" Parents will also get access to similar options for their kids' accounts.\n\nGoogle will soon let school administrators \"choose a version of Search that does not have AI Overviews, AI Mode, or Lens\"\n\nAs par …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "Google has reversed its policy requiring AI features in school-focused products following a settlement with the Federal Trade Commission. School administrators and parents will soon be able to choose a version of Google Search that excludes AI Overviews, AI Mode, and Lens. This change gives educational institutions and families greater control over the technology accessible to children.",
+    "summary": "The Electronic Frontier Foundation (EFF) is urging Google to provide a universal setting to disable AI-generated summaries in search results. To address this immediately, the digital rights group has released a free browser extension that automatically removes AI summaries from both Google and Bing.",
     "importance": 5,
     "classified": true
   },
@@ -992,18 +1004,6 @@
     "content": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
     "summary": "Google has announced a model upgrade for Gemini Notebook that promises faster, higher-quality answers. The update specifically claims to reduce hallucinations by 93%, significantly improving the reliability of the tool.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-    "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-    "pubDate": "Tue, 08 Dec 2026 17:53:05 +0000",
-    "source": "Ars Technica AI",
-    "category": "ai",
-    "content": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
-    "summary": "Automobile prices are expected to rise due to an impending memory chip shortage. This shortage is primarily driven by artificial intelligence data centers consuming the vital semiconductor chips needed by automakers.",
     "importance": 5,
     "classified": true
   },
@@ -1076,18 +1076,6 @@
     "content": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow",
     "summary": "Crypto advocacy groups in Washington are shifting their strategy as Democrats take control of Congress, moving away from sweeping legislation. Instead, they are focusing on lawmaker education, bipartisan engagement, and influencing federal rulemaking.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-    "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 08:17:35 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1DJZ4SZ7N2QVWH79NE341M/hi-japan-ipo-stocks-explained2-1.jpg",
-    "summary": "Bitcoin's price increased to $45,000, mirroring a broader rally in technology stocks driven by US-China chip optimism. Despite this positive price movement, the Crypto Fear and Greed Index indicated that market sentiment remained in 'extreme fear' ahead of an upcoming European Central Bank rate decision.",
     "importance": 4,
     "classified": true
   },
@@ -1208,6 +1196,18 @@
     "content": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
     "image": "",
     "summary": "Leaders at the G20 summit discussed major global issues, including the governance of artificial intelligence and concerns over China's control of rare earth elements like dysprosium. These critical materials are essential for modern technology, prompting international worry about supply chain vulnerabilities.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "pubDate": "Fri, 18 Dec 2026 23:43:27 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "image": "",
+    "summary": "Andreessen Horowitz general partner and AI investor Martin Casado has stated that he is not concerned about cybersecurity threats related to artificial intelligence. Despite having a list of concerns regarding AI, the security apocalypse scenario does not frighten him.",
     "importance": 4,
     "classified": true
   },
@@ -1380,7 +1380,7 @@
     "classified": true
   },
   {
-    "title": "Why people aren’t always onboard with longevity research",
+    "title": "Why people aren’t always on board with longevity research",
     "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
     "pubDate": "Fri, 18 Dec 2026 10:00:00 +0000",
     "source": "MIT Technology Review",
@@ -1418,7 +1418,7 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 18 Dec 2026 14:43:56 +0000",
+    "pubDate": "Fri, 18 Dec 2026 21:58:56 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
