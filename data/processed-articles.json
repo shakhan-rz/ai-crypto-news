@@ -264,6 +264,18 @@
     "classified": true
   },
   {
+    "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+    "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+    "pubDate": "Sat, 19 Dec 2026 21:47:34 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sasun-bughdaryan-KdCJ1nIkgOU-unsplash-scaled.jpg",
+    "summary": "Decentralized finance protocols Panoptic and EVAA suffered losses exceeding $1.5 million in separate exploits despite having undergone security audits. The incidents highlight the ongoing limitations of audits in detecting novel vulnerabilities within commonly used DeFi platforms.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
     "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
     "pubDate": "Sat, 19 Dec 2026 18:32:21 +0000",
@@ -368,18 +380,6 @@
     "content": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg",
     "summary": "Binance has announced a post-quantum security plan featuring infrastructure upgrades, cold-wallet migrations, and $10 million in funding, with deadlines set for early 2027. This initiative aims to protect the exchange's assets and users against future threats posed by quantum computing.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-    "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated for a framework […]",
-    "image": "",
-    "summary": "The SEC's Division of Trading and Markets director has outlined a two-year regulatory plan focusing on tokenized securities. This development comes as the broader crypto market experiences price volatility while the tokenized assets sector continues to see significant growth. The initiative aims to establish clear frameworks for digital market infrastructure.",
     "importance": 7,
     "classified": true
   },
@@ -732,18 +732,6 @@
     "classified": true
   },
   {
-    "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-    "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-    "pubDate": "Thu, 17 Dec 2026 18:05:02 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/tyler-prahm-lmV3gJSAgbo-unsplash-scaled.jpg",
-    "summary": "Ondo Perps has integrated Chainlink Data Streams to accurately price 16 perpetual markets covering prominent U.S. stocks and ETFs, such as Apple, Coinbase, and Tesla. This implementation provides users with reliable 24/5 market coverage for these financial instruments. The adoption highlights the ongoing integration of traditional financial assets into decentralized finance infrastructure using robust oracle solutions.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
     "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
     "pubDate": "Thu, 17 Dec 2026 13:10:00 +0000",
@@ -1052,6 +1040,18 @@
     "content": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow",
     "summary": "Crypto advocacy groups in Washington are shifting their strategy as Democrats take control of Congress, moving away from sweeping legislation. Instead, they are focusing on lawmaker education, bipartisan engagement, and influencing federal rulemaking.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+    "pubDate": "Sat, 19 Dec 2026 23:08:53 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Canton-post-quantum-header-scaled.jpg",
+    "summary": "The Canton Network has activated post-quantum signatures following a fast-tracked rollout. However, users are not yet protected and must manually transfer their assets to a compatible wallet to benefit from the new security feature.",
     "importance": 4,
     "classified": true
   },
