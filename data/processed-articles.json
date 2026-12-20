@@ -144,6 +144,18 @@
     "classified": true
   },
   {
+    "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+    "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Sun, 20 Dec 2026 09:05:00 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Developers have scheduled two upgrades for the Hegótá fork next year",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg",
+    "summary": "Ethereum developers have scheduled two upgrades for the upcoming Hegótá fork next year to make wallets quantum-safe without requiring users to move their funds. This proactive security measure aims to protect the network against future quantum computing threats.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
     "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Fri, 18 Dec 2026 21:31:21 +0000",
@@ -248,18 +260,6 @@
     "content": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg",
     "summary": "Solana's co-founder is targeting the first quarter of 2027 to implement quantum-resistant block finality. The proposed upgrade will allow validators to utilize quantum-resistant signatures to secure block finality while keeping user transaction signing methods unchanged.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-    "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 09:26:02 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QD479E84FW5KWH0FVCRS42/hi-how-zcash-went-from-low-profile-token-to-the-most-searched-asset-in-november-2.jpg",
-    "summary": "Zcash has activated a network upgrade that introduces quantum-resistant payments using hash-based signatures. This marks the beginning of the network phasing out its older privacy pool in favor of future-proof security.",
     "importance": 7,
     "classified": true
   },
@@ -708,18 +708,6 @@
     "classified": true
   },
   {
-    "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
-    "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 10:51:54 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The European Union has expanded its Russia sanctions to target crypto payment networks linked to A7 and ban transactions with platforms in Kyrgyzstan.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1S61STASSJKJJNBSYS4A9P/hi-crypto-offers-russia-no-way-out-from-western-sanctions.jpg",
-    "summary": "The European Union has adopted its 22nd Russia sanctions package, expanding restrictions to target crypto payment networks linked to A7 and banning transactions with platforms in Kyrgyzstan. This move aims to curb the evasion of economic sanctions through digital asset infrastructure.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
     "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
     "pubDate": "Thu, 17 Dec 2026 20:22:00 +0000",
@@ -969,6 +957,18 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
     "summary": "Google has announced a model upgrade for Gemini Notebook that promises faster, higher-quality answers. The update specifically claims to reduce hallucinations by 93%, significantly improving the reliability of the tool.",
     "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+    "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Sun, 20 Dec 2026 07:43:00 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg",
+    "summary": "A recent report reveals that South Korean cryptocurrency investors aged 40 and above account for approximately 80 percent of the nation's crypto holdings. This demographic concentration raises retirement security concerns, often referred to as 'quantum anxiety,' as older investors navigate the volatility of digital assets. The trend highlights a generational shift in how near-retirees approach wealth accumulation and risk in modern financial markets.",
+    "importance": 4,
     "classified": true
   },
   {
