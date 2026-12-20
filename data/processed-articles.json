@@ -12,6 +12,18 @@
     "classified": true
   },
   {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "pubDate": "2026-12-20T11:59:15.000Z",
+    "source": "The Verge AI",
+    "category": "ai",
+    "content": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\t\n\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.\nIn a casually worded X post, OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results, claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture, one of mathematics' prestigious Millennium Prize problems. If verified, this achievement marks another major milestone for AI in advancing complex mathematical research.",
+    "importance": 9,
+    "classified": true
+  },
+  {
     "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
     "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Fri, 18 Dec 2026 09:54:19 +0000",
@@ -144,6 +156,18 @@
     "classified": true
   },
   {
+    "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+    "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Sun, 20 Dec 2026 11:53:00 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg",
+    "summary": "Microsoft has announced it is accelerating its transition to hybrid post-quantum cryptography, moving its target completion date up from 2029 to the end of 2027. This proactive shift is designed to enhance security against future threats posed by quantum computing.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
     "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Sun, 20 Dec 2026 09:05:00 +0000",
@@ -240,26 +264,14 @@
     "classified": true
   },
   {
-    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-    "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 12:30:46 +0000",
-    "source": "Cointelegraph",
-    "category": "both",
-    "content": "Fireblocks detected AI-powered attack tools in more than half of the API key compromise incidents it investigated since September.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA1XX3XTX54JWVMQ8H83YQVF/hi-dollar-pegged-stablecoin-the-ultimate-growth-driver-for-crypto-lending-fireblocks.jpg",
-    "summary": "Fireblocks has revealed that its security tool successfully prevented $500M in potential crypto theft by detecting AI-powered attack tools in over half of the API key compromise incidents investigated since September. This highlights the growing intersection of artificial intelligence and cybersecurity threats within the cryptocurrency industry.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-    "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 11:39:11 +0000",
-    "source": "Cointelegraph",
+    "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+    "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+    "pubDate": "Sun, 20 Dec 2026 14:53:50 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2J0C2PCAGZC7WZDC6R7BJFX/hi-solana-ecosystem-expands-institutional-push-with-europe-focused-research-arm-1.jpg",
-    "summary": "Solana's co-founder is targeting the first quarter of 2027 to implement quantum-resistant block finality. The proposed upgrade will allow validators to utilize quantum-resistant signatures to secure block finality while keeping user transaction signing methods unchanged.",
+    "content": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211986639-scaled.jpg",
+    "summary": "The full Senate has confirmed President Trump's commissioner picks for the SEC and CFTC. This leadership change comes as oversight of the cryptocurrency industry and prediction markets is expected to loom large. The appointments mark a significant step for federal regulation of digital assets.",
     "importance": 7,
     "classified": true
   },
@@ -368,18 +380,6 @@
     "content": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/michael-fortsch-JjI1w2okMhQ-unsplash-scaled.jpg",
     "summary": "Bitcoin developers have released a revised 'Waystone' quantum upgrade proposal after facing community pushback. The updated proposal notably removes the controversial Tripwire feature and its expected disabling mechanism.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
-    "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-    "pubDate": "Thu, 17 Dec 2026 19:08:48 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/GettyImages-2302659435-scaled.jpg",
-    "summary": "Binance has announced a post-quantum security plan featuring infrastructure upgrades, cold-wallet migrations, and $10 million in funding, with deadlines set for early 2027. This initiative aims to protect the exchange's assets and users against future threats posed by quantum computing.",
     "importance": 7,
     "classified": true
   },
@@ -512,18 +512,6 @@
     "content": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
     "image": "",
     "summary": "Pocket has sold 600,000 devices and reached an annualized run-rate revenue of $200 million, with software accounting for 30% to 40% of its earnings. The company is currently preparing to launch a new AI agent designed for work automation.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-    "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-    "pubDate": "Thu, 17 Dec 2026 15:21:16 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-    "image": "",
-    "summary": "AI safety researchers state that frontier labs are not providing enough access to chatbots to properly test them for user mental health and safety. Consequently, experts argue they cannot accurately determine if these AI systems are safe for the public.",
     "importance": 7,
     "classified": true
   },
@@ -960,6 +948,18 @@
     "classified": true
   },
   {
+    "title": "How the fight against financial crime is helping criminals",
+    "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Sun, 20 Dec 2026 14:00:00 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg",
+    "summary": "A leaked Bitcoin balance and cryptocurrency address can expose individuals to the risk of violent crime. UK tax officials are being urged to explain how they plan to address this growing physical security threat.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
     "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Sun, 20 Dec 2026 07:43:00 +0000",
@@ -1188,6 +1188,18 @@
     "classified": true
   },
   {
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "pubDate": "Sun, 20 Dec 2026 16:10:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "image": "",
+    "summary": "Andreessen Horowitz general partner Martin Casado is heavily investing in artificial intelligence personally, creating a persistent virtual world inspired by Westworld and integrating AI systems like Grokbot into his home. This reflects a deep, hands-on engagement with emerging AI technologies beyond traditional venture capital investing.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
     "pubDate": "Fri, 18 Dec 2026 23:43:27 +0000",
@@ -1256,18 +1268,6 @@
     "content": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativity. Yet those working in the realm of AI seem to think that the technology is capable of re-creating it with little human input, despite no evidence to  …\nRead the full story at The Verge.",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "summary": "The article highlights the human creativity, ingenuity, and careful design behind Grand Theft Auto VI, the largest video game launch in US history. It criticizes AI proponents who unrealistically believe the technology can replicate such a complex, detail-oriented cultural achievement with minimal human input.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "You can use Claude to dictate text in other apps and websites now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-    "pubDate": "2026-12-17T18:12:25.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you instead of dictating each word yourself. Anthropic says quick write works in \"almost any\" other app or website, except for terminals or password fields …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "Anthropic has introduced a \"quick write\" beta feature in the Claude desktop app for Windows, Mac, and Linux. This tool allows users to dictate text or generate drafts directly into almost any external app or website using keyboard shortcuts. It streamlines the writing process by eliminating the need to copy and paste text from the Claude interface.",
     "importance": 4,
     "classified": true
   },
@@ -1418,7 +1418,7 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 18 Dec 2026 21:58:56 +0000",
+    "pubDate": "Sun, 20 Dec 2026 12:15:00 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
