@@ -1,17 +1,5 @@
 [
   {
-    "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
-    "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-    "source": "Cointelegraph",
-    "category": "both",
-    "content": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA080GQPFBA2ZHBX2AD5TW57/hi-north-korea-hack-ai.png",
-    "summary": "According to a Chainalysis report, crypto theft reached a record $10 billion in 2026, driven significantly by suspected North Korean hackers stealing nearly $8 billion. The surge in code-related crypto exploits coincided with the release of new AI models that are reshaping security threats.",
-    "importance": 9,
-    "classified": true
-  },
-  {
     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
     "pubDate": "2026-12-20T11:59:15.000Z",
@@ -32,18 +20,6 @@
     "content": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA45KR86PNQAVG2ZKHRH5RBC/who-is-satoshi-again-quantum-computer.jpg",
     "summary": "Bitcoin developers have introduced a revised proposal called 'Waystone' to give users greater control in protecting their funds against future quantum computing attacks. This proactive security measure addresses potential cryptographic vulnerabilities posed by advancements in quantum technology.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
-    "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
-    "pubDate": "Fri, 18 Dec 2026 09:19:56 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1159161650-scaled.jpg",
-    "summary": "The FBI has revealed that the North Korean hacker group TraderTraitor targeted cryptocurrency firms using fake recruitment drives and malicious coding tests. This activity coincides with total North Korean cryptocurrency thefts approaching $8 billion.",
     "importance": 8,
     "classified": true
   },
@@ -120,15 +96,39 @@
     "classified": true
   },
   {
-    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-    "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-    "pubDate": "Tue, 08 Dec 2026 19:22:29 +0000",
-    "source": "Ars Technica AI",
-    "category": "ai",
-    "content": "NYT wants all Grok models trained on its articles destroyed.",
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
-    "summary": "The New York Times has filed a lawsuit against Elon Musk's SpaceX to prevent its AI chatbot, Grok, from using copyrighted news articles in real time. Additionally, the publication is demanding the complete destruction of all Grok models that have been trained on its content. This legal battle highlights escalating tensions between major media publishers and AI developers over unauthorized data scraping and intellectual property rights.",
-    "importance": 8,
+    "title": "Aptos community approves post-quantum signatures with 100% support",
+    "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 21 Dec 2026 13:51:00 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg",
+    "summary": "The Aptos community has unanimously approved AIP-137, a proposal introducing hash-based post-quantum signatures. This feature enables users to opt into quantum-safe account authentication while keeping their current wallet addresses.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+    "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 21 Dec 2026 12:53:55 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg",
+    "summary": "Hong Kong has mandated that crypto brokers halt client withdrawals unless specific security safeguards are met. This regulatory action comes in response to multiple recent cyberattacks that resulted in client asset losses at licensed platforms.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+    "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 21 Dec 2026 12:14:52 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png",
+    "summary": "Coinbase and South Korean fintech firm Kakao Pay have partnered to explore the development of a won-backed stablecoin. The collaboration also aims to expand the stablecoin's reach into global markets.",
+    "importance": 7,
     "classified": true
   },
   {
@@ -216,38 +216,26 @@
     "classified": true
   },
   {
-    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-    "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 18 Dec 2026 00:18:02 +0000",
-    "source": "Cointelegraph",
+    "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+    "link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+    "pubDate": "Mon, 21 Dec 2026 14:00:00 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg",
-    "summary": "Block has agreed to a $964 million penalty following federal prosecutors' allegations that the company failed to properly address anti-money laundering risks on Cash App. Authorities stated that the platform was knowingly exploited by criminals for illicit Bitcoin transactions. This enforcement action highlights increasing regulatory scrutiny over cryptocurrency compliance within major fintech platforms.",
+    "content": "MoonPay is launching a service that will let businesses offer their customers Visa debit cards linked to stablecoins.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-459395167-scaled.jpg",
+    "summary": "MoonPay is set to launch a new service in January that enables businesses to offer their customers Visa debit cards funded by stablecoins. To support this initiative, the company has hired former executives from Kulipa.",
     "importance": 7,
     "classified": true
   },
   {
-    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-    "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 22:02:28 +0000",
-    "source": "Cointelegraph",
-    "category": "both",
-    "content": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png",
-    "summary": "North Korean hackers have accumulated nearly $8 billion in cryptocurrency thefts this year, representing a massive security concern for the digital asset ecosystem. Meanwhile, the Bybit CEO warns that upcoming initial public offerings from major artificial intelligence firms like DeepSeek and OpenAI could divert crucial investment away from crypto markets in the near future.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-    "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 21:44:08 +0000",
-    "source": "Cointelegraph",
+    "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
+    "link": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+    "pubDate": "Mon, 21 Dec 2026 06:59:40 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
-    "summary": "The Ethereum layer-2 network Base has formed a quantum security group with major industry players like Coinbase, Ledger, and Uniswap. The coalition of 33 founding members is coordinating technical upgrades to roll out quantum-resistant accounts by the first quarter of 2027.",
+    "content": "The two companies plan to collaborate on strategic initiatives and examine ways to expand the stablecoin's global market access.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2267630817-scaled.jpg",
+    "summary": "South Korea’s Kakao Pay has partnered with Coinbase to collaborate on strategic initiatives, specifically focusing on a won stablecoin push. The two companies plan to examine ways to expand the stablecoin's access to the global market.",
     "importance": 7,
     "classified": true
   },
@@ -360,30 +348,6 @@
     "classified": true
   },
   {
-    "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
-    "link": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
-    "pubDate": "Fri, 18 Dec 2026 06:12:39 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321753374-scaled.jpg",
-    "summary": "Jack Dorsey's Block has agreed to pay $964 million to settle Department of Justice anti-money laundering charges. In exchange, the DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the agreement's terms.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-    "pubDate": "Fri, 18 Dec 2026 05:40:00 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-473006008-scaled.jpg",
-    "summary": "JPMorgan reports that Bitcoin traders have turned extremely bearish due to growing concerns over quantum computing threats. Additionally, Ethereum researcher Justin Drake has warned the community about an even more devastating cryptographic attack.",
-    "importance": 7,
-    "classified": true
-  },
-  {
     "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
     "link": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
     "pubDate": "Fri, 18 Dec 2026 16:30:00 +0000",
@@ -408,18 +372,6 @@
     "classified": true
   },
   {
-    "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-    "link": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
-    "pubDate": "Fri, 18 Dec 2026 13:54:50 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "both",
-    "content": "Bitcoin Magazine\n\nJPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target\nJPMorgan analysts said bitcoin positioning gauges reached record bearish levels amid quantum fears, before Reuters reported that CEO Jamie Dimon told bank CEOs the bank targets July 1, 2027, for post-quantum encryption.\nThis post JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/JPMorgan-Says-the-Real-Threat-to-Bitcoin-Isnt-Strategy-MSTR-—-Its-Private-Blockchains.jpg",
-    "summary": "JPMorgan analysts report that Bitcoin positioning gauges have reached record bearish levels driven by growing fears over quantum computing threats. Meanwhile, CEO Jamie Dimon has reportedly targeted July 1, 2027, for the bank to implement post-quantum encryption.",
-    "importance": 7,
-    "classified": true
-  },
-  {
     "title": "These 10 charts show what changed in AI in 2026",
     "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
     "pubDate": "Thu, 17 Dec 2026 09:40:09 +0000",
@@ -428,18 +380,6 @@
     "content": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
     "image": "",
     "summary": "A year-in-review analysis highlights significant developments in artificial intelligence during 2026, including its use in major cyberattacks, breakthroughs in solving complex mathematical problems, and self-improvement capabilities. Additionally, the report notes that the ongoing AI boom continues to concentrate global power among a select few countries and corporations, with China rapidly advancing.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Bots have taken over the internet. The data confirms it",
-    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-    "image": "",
-    "summary": "A recent yearly report by Cloudflare reveals that automated bots now outnumber human users on the internet for the first time. This highlights the growing dominance of automated traffic and the shifting landscape of global web activity.",
     "importance": 7,
     "classified": true
   },
@@ -500,30 +440,6 @@
     "content": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.\nIn a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of  …\nRead the full story at The Verge.",
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "summary": "Anthropic reports that its Claude AI agents have generated tens of thousands of potential new biology discoveries by analyzing public genomics data. To validate these hypotheses in the real world, the company is offering up to $100 million in research grants to human scientists.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "pubDate": "2026-12-18T02:01:55.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.\nThe Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills.\nDonald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "Meta's planned AI data center in Louisiana requires the construction of seven new gas-fired power plants to meet its massive energy demands. The local utility's proposal was approved by regulators, immediately testing new federal permitting rules designed to protect residents from rising electricity bills caused by data centers.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Congress found a guy they’re madder at than Jensen Huang",
-    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "pubDate": "2026-12-17T21:56:23.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet.\nLutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang, who admitted to an affair with Alice Huang (no relation), a woman suspect …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "Commerce Secretary Howard Lutnick faced intense questioning from a bipartisan Senate panel over the suspected smuggling of advanced Nvidia chips into China. The tense hearing also touched upon a massive security scandal involving Nvidia CEO Jensen Huang.",
     "importance": 7,
     "classified": true
   },
@@ -648,26 +564,26 @@
     "classified": true
   },
   {
-    "title": "Japan’s megabanks near stablecoin trading approval: Report",
-    "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 20:55:43 +0000",
-    "source": "Cointelegraph",
+    "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+    "pubDate": "Mon, 21 Dec 2026 13:01:10 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2QN2A35212W0B0EV78Y6DC/skjapan.png",
-    "summary": "Japan's three megabanks are nearing regulatory approval to trade stablecoins, marking a historic first for the country's banking sector. The institutions plan to launch commercial transactions using a joint stablecoin by March 2027.",
+    "content": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-2026-12-21T104006.547.jpg",
+    "summary": "MicroStrategy chairman Michael Saylor stated that cracking Bitcoin private keys would take four quadrillion years, downplaying immediate quantum threats. He also argued that Bitcoin can adapt to future quantum advances without requiring users to forcefully migrate their coins.",
     "importance": 6,
     "classified": true
   },
   {
-    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-    "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 20:05:06 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2NP3V7QEBPMSYNS0591QJF/super-ethereum-1.jpg",
-    "summary": "S&P Global Ratings has evaluated four major blockchains for DeFi lending, ranking Ethereum as the lowest risk. The assessment took into account critical factors such as network security, reliability, and the degree of centralization amidst market pressures.",
+    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+    "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+    "pubDate": "Mon, 21 Dec 2026 13:10:00 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
+    "summary": "This newsletter edition discusses the hidden environmental impact of the artificial intelligence boom, specifically focusing on the surprising methane emissions associated with data center engines. It also highlights an ongoing search for young technology innovators.",
     "importance": 6,
     "classified": true
   },
@@ -753,6 +669,53 @@
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "summary": "OpenAI has expanded its new Skydive voice control desktop feature to Windows users shortly after its macOS release. Additionally, the company is temporarily granting limited free access to the feature for ChatGPT Plus and Business Standard subscribers through January 2nd.",
     "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+    "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 21 Dec 2026 13:28:07 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg",
+    "summary": "Strategy has tripled its weekly Bitcoin purchases to 1,500 BTC after raising $630 million through stock sales. This significant accumulation highlights the firm's continued aggressive expansion of its cryptocurrency treasury.",
+    "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "US Senate confirms four new SEC, CFTC commissioners",
+    "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 21 Dec 2026 10:32:11 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg",
+    "summary": "The US Senate has confirmed four new commissioners to the SEC and CFTC, ending a period where the CFTC operated with only one sitting commissioner. This leadership expansion brings much-needed governance to key financial regulatory bodies.",
+    "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+    "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 21 Dec 2026 10:08:20 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+    "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 21 Dec 2026 09:00:00 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg",
+    "summary": "Crypto exchange Bitget has obtained regulatory approval in Austria to operate under MiCA guidelines. The company plans to expand its cryptocurrency trading services throughout the entire European Economic Area via regulatory passporting.",
+    "importance": 5,
     "classified": true
   },
   {
@@ -864,6 +827,39 @@
     "classified": true
   },
   {
+    "title": "Instinct is the first AI agent given access to Amazon listings",
+    "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "pubDate": "2026-12-21T14:00:00.000Z",
+    "source": "The Verge AI",
+    "category": "ai",
+    "content": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse.\nIt's a significant achievement for Instinct, which launched its own app earlier this month and is a relative underdog in the growing market for personalized AI agents. While Amazon has pushed back on other AI assistant integrations over privacy and security concerns, Instinct appears to have circumvented some of thos …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "When we look at AI all we see is ourselves",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "pubDate": "2026-12-21T12:00:00.000Z",
+    "source": "The Verge AI",
+    "category": "ai",
+    "content": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips to China is good, actually; why Elon Musk thinks the solution to AI is data centers in space; why Alex Karp at various times represents his company as \"anti-woke\" and \"progressive,\" depending on who happens to be occupying the halls of power.\nIt's not just the rich and famous guys. A friend - a programmer -  had used  …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+    "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+    "pubDate": "Mon, 21 Dec 2026 12:00:51 +0000",
+    "source": "Ars Technica AI",
+    "category": "ai",
+    "content": "Big AI questions loom for 2027 after Americans beat back data centers.",
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
     "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
     "pubDate": "Thu, 17 Dec 2026 21:45:45 +0000",
@@ -909,6 +905,30 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
     "summary": "Google has announced a model upgrade for Gemini Notebook that promises faster, higher-quality answers. The update specifically claims to reduce hallucinations by 93%, significantly improving the reliability of the tool.",
     "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+    "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 21 Dec 2026 10:22:30 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg",
+    "summary": "A Delaware court has upheld Kathleen Allman's appointment of herself as CEO of Ondo Finance following the death of the late founder. However, Ian De Bode will remain as acting CEO under a previous court order as the legal battle for control continues.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+    "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 21 Dec 2026 03:52:03 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg",
+    "summary": "MicroStrategy co-founder Michael Saylor believes there is no reason to force Bitcoin holders to migrate to new addresses to counter potential quantum threats. He stated that a quantum attack is sufficiently distant in the future, allowing Bitcoin users ample time to transition their funds voluntarily.",
+    "importance": 4,
     "classified": true
   },
   {
@@ -972,38 +992,14 @@
     "classified": true
   },
   {
-    "title": "Russia, Brazil move to close gaps in crypto regulation",
-    "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 18:45:33 +0000",
-    "source": "Cointelegraph",
+    "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+    "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+    "pubDate": "Mon, 21 Dec 2026 08:26:17 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png",
-    "summary": "Russia and Brazil have advanced their respective cryptocurrency regulations, with Russian lawmakers approving a stablecoin tax exemption and the Brazilian Senate passing a bill to protect customer assets from corporate creditors. These legislative moves highlight ongoing efforts in both nations to formalize and secure their crypto markets.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-    "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 17:35:38 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KCZXGV1C50ET53JWS4RJ0V/hi-can-bitcoins-hard-cap-be-changed-3.jpg",
-    "summary": "Bitcoin climbed nearly 5% to hold above $45,000 on Thursday, showing resilience despite the European Central Bank raising interest rates. The cryptocurrency rallied alongside tech stocks even as it faced over $1 billion in ETF outflows over five trading sessions.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
-    "link": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 17 Dec 2026 17:12:06 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow",
-    "summary": "Crypto advocacy groups in Washington are shifting their strategy as Democrats take control of Congress, moving away from sweeping legislation. Instead, they are focusing on lawmaker education, bipartisan engagement, and influencing federal rulemaking.",
+    "content": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/eth-getty.png",
+    "summary": "An early Ethereum investor has moved 100,000 ETH, valued at approximately $151.7 million, across 20 newly created addresses after remaining dormant for six years. On-chain data tracking firm Lookonchain reported the large-scale transfer.",
     "importance": 4,
     "classified": true
   },
@@ -1068,14 +1064,14 @@
     "classified": true
   },
   {
-    "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
-    "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
-    "pubDate": "Fri, 18 Dec 2026 10:42:08 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-958403854-scaled.jpg",
-    "summary": "Four dormant Bitcoin addresses that received funds in 2011 and 2016 have recently moved nearly $92 million worth of BTC after more than a decade of inactivity. This movement of long-held 'whale' coins highlights ongoing activity among early Bitcoin investors.",
+    "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
+    "link": "https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught",
+    "pubDate": "Sun, 20 Dec 2026 16:00:13 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "both",
+    "content": "▶\n\nBitcoin Magazine\n\nAriel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught\nHydra Host co-founder and CEO Ariel Deschapell warns that every bank you've ever heard of will eventually be hacked as AI finds new holes.\nThis post Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught first appeared on Bitcoin Magazine and is written by Mark Mason.",
+    "image": "https://img.youtube.com/vi/h9JMRnkdMD4/hqdefault.jpg",
+    "summary": "Hydra Host CEO Ariel Deschapell warns that traditional banks will inevitably be hacked as artificial intelligence discovers new security vulnerabilities. In contrast, he argues that Bitcoin stands apart from these systemic risks facing the traditional financial sector.",
     "importance": 4,
     "classified": true
   },
@@ -1308,18 +1304,6 @@
     "classified": true
   },
   {
-    "title": "Modernizing enterprise infrastructure for AI",
-    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "pubDate": "Wed, 16 Dec 2026 13:30:00 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840",
-    "summary": "Enterprise IT strategies are shifting away from a strict cloud-first approach as leaders look to keep business-critical systems closer to home. Gartner has identified hybrid computing as the top trend currently reshaping enterprise infrastructure.",
-    "importance": 3,
-    "classified": true
-  },
-  {
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
     "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "pubDate": "Mon, 21 Dec 2026 01:00:00 +0000",
@@ -1365,6 +1349,18 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
     "summary": "LG has announced a new software called AIbyME for its upcoming 2027 monitors, which designates a specific area on the screen for an AI chatbot. This feature acts as an integrated 'AI sidekick' to assist users directly on their display. The development highlights the ongoing hardware and software integration of artificial intelligence in consumer electronics.",
     "importance": 3,
+    "classified": true
+  },
+  {
+    "title": "The six worst technologies of 2026",
+    "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+    "pubDate": "Mon, 21 Dec 2026 10:00:00 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
+    "summary": "MIT Technology Review presents its annual satirical list highlighting the most worrisome technological misfires, mistakes, and menaces of 2026. The article aims to entertain and inform readers by critiquing concerning technological deployments of the year.",
+    "importance": 2,
     "classified": true
   },
   {
@@ -1418,7 +1414,7 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Sun, 20 Dec 2026 12:15:00 +0000",
+    "pubDate": "Mon, 21 Dec 2026 06:00:00 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
