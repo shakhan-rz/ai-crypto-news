@@ -12,6 +12,18 @@
     "classified": true
   },
   {
+    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+    "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 21 Dec 2026 23:08:15 +0000",
+    "source": "Cointelegraph",
+    "category": "ai",
+    "content": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png",
+    "summary": "A European Central Bank official warned that advancements in artificial intelligence are making cyberattacks more sophisticated, coinciding with a doubling of bank cyber incidents in Europe. The official called for the establishment of a dedicated EU cybersecurity authority to address these escalating risks.",
+    "importance": 8,
+    "classified": true
+  },
+  {
     "title": "The shocking methane math of the data center boom",
     "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
     "pubDate": "Fri, 18 Dec 2026 10:00:00 +0000",
@@ -192,18 +204,6 @@
     "classified": true
   },
   {
-    "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-    "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 18 Dec 2026 20:42:03 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png",
-    "summary": "The SEC staff has granted regulatory relief for tokenized securities involving Bullish and Equiniti, marking the second such decision of the week following a similar move by WisdomTree. This development signals increasing regulatory accommodation for blockchain-based asset tokenization within traditional financial markets.",
-    "importance": 7,
-    "classified": true
-  },
-  {
     "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
     "link": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
     "pubDate": "Mon, 21 Dec 2026 14:00:00 +0000",
@@ -288,14 +288,26 @@
     "classified": true
   },
   {
-    "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
-    "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
-    "pubDate": "Fri, 18 Dec 2026 22:09:09 +0000",
-    "source": "The Block",
+    "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
+    "link": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
+    "pubDate": "Mon, 21 Dec 2026 17:51:41 +0000",
+    "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-82880373-594x594-1.jpg",
-    "summary": "The SEC staff has issued a no-action letter allowing Equiniti and Bullish to convert traditional stock shares into blockchain tokens without facing regulatory charges. This decision marks a significant regulatory milestone for bridging traditional equity markets with digital asset technology. It provides a clearer compliance path for tokenizing real-world assets within the cryptocurrency ecosystem.",
+    "content": "Bitcoin Magazine\n\nBitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin\nBitGo said it plans automated migration in the first quarter of 2027 to help clients move bitcoin away from addresses with exposed public keys, and aims for 100% coverage.\nThis post BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/BitGo-Adds-Quantum-Risk-Controls-to-Bitcoin-Custody.jpg",
+    "summary": "BitGo has published a post-quantum roadmap with plans for an automated migration in the first quarter of 2027. The initiative aims to help clients move Bitcoin away from addresses with exposed public keys, targeting 100% coverage of custodied assets.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Why biologists sense an AI reckoning ahead",
+    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "pubDate": "Mon, 21 Dec 2026 19:26:41 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+    "image": "",
+    "summary": "Anthropic recently released over 250 scientific conjectures generated by its AI model Claude, which analyzed genomic data to propose unproven hypotheses on topics ranging from shark genes to autoimmune diseases. This development signals a growing intersection between artificial intelligence and biological research, pointing toward significant upcoming shifts in the field. Such AI-driven scientific exploration highlights the increasing capability of language models to assist in complex scientific discovery.",
     "importance": 7,
     "classified": true
   },
@@ -308,6 +320,78 @@
     "content": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
     "image": "",
     "summary": "A year-in-review analysis highlights significant developments in artificial intelligence during 2026, including its use in major cyberattacks, breakthroughs in solving complex mathematical problems, and self-improvement capabilities. Additionally, the report notes that the ongoing AI boom continues to concentrate global power among a select few countries and corporations, with China rapidly advancing.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "image": "",
+    "summary": "Microsoft CEO Satya Nadella criticized leading AI labs in a blog post for creating a cybersecurity crisis and then profiting off the solutions to those same problems. He argued that the industry needs greater accountability regarding the security risks associated with rapid artificial intelligence development.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "image": "",
+    "summary": "OpenAI is relaxing restrictions on its models to provide cybersecurity professionals with a new tool aimed at helping defenders patch systems more quickly. This update is a response to enterprise complaints regarding overly restrictive safety guardrails.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "pubDate": "Mon, 21 Dec 2026 20:14:47 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "image": "",
+    "summary": "Google removed a Google Cloud blog post that discussed how AI search features may lead to website traffic declines. The company attributed the deletion to an 'editorial lapse,' stating the post was framed too broadly and did not reflect official Search team guidance.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "pubDate": "Mon, 21 Dec 2026 19:30:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Pricing will remain the same for both models.",
+    "image": "",
+    "summary": "Anthropic has released new Sonnet and Opus models featuring enhanced 3D skills while keeping pricing the same. These upgraded models aim to provide better performance for spatial and three-dimensional tasks.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "pubDate": "Mon, 21 Dec 2026 18:13:37 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "image": "",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda has resigned due to concerns regarding the rapid advancement of frontier AI. He is calling for government intervention to slow down development, warning that current safety mechanisms risk becoming obsolete.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "pubDate": "Mon, 21 Dec 2026 18:05:35 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "image": "",
+    "summary": "OpenAI is currently seeking external partners to test an unreleased, powerful artificial intelligence model named GPT-Ada. The solicitation for collaborators suggests the company is preparing for a new phase of evaluation and deployment for this advanced technology.",
     "importance": 7,
     "classified": true
   },
@@ -408,30 +492,6 @@
     "classified": true
   },
   {
-    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-    "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 18 Dec 2026 20:49:01 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg",
-    "summary": "The French Parliament passed the 2027 budget without including a controversial stablecoin swap tax. However, a separate bill is being considered that would tax gains on swaps into certain stablecoins and mandate wallet reporting for self-custodied holdings exceeding 50,000 euros.",
-    "importance": 6,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-    "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 18 Dec 2026 17:40:44 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg",
-    "summary": "Bitcoin has recovered to trade above $45,000 following a notable financial shift in Japan, where interest rates were raised to a 31-year high. This market movement highlights the ongoing interplay between global macroeconomic policy and cryptocurrency valuations.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
     "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
     "pubDate": "Mon, 21 Dec 2026 21:46:39 +0000",
@@ -452,6 +512,18 @@
     "content": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2282619473.jpg",
     "summary": "Arch Network has acquired crypto quant trading firm Velox for $35 million in a deal that values Arch at $200 million. Following the acquisition, Arch plans to launch its own token and expand its operations into options and foreign exchange trading.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+    "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+    "pubDate": "Mon, 21 Dec 2026 15:57:35 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total holdings to 855,000 BTC acquired for approximately $64.42 billion at an average price of $75,340. The company also sold […]",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-dRgxo-ujT2U-unsplash-scaled.jpg",
+    "summary": "Strategy purchased an additional 1,500 Bitcoin for $68.3 million, bringing its total treasury holdings to 855,000 BTC. Meanwhile, Strive also added 40 more bitcoin to its holdings as major corporate treasuries continued buying ahead of the holiday trading weeks.",
     "importance": 6,
     "classified": true
   },
@@ -516,18 +588,6 @@
     "classified": true
   },
   {
-    "title": "ChatGPT’s Skydive voice control is now on Windows",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "pubDate": "2026-12-18T23:04:08.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week.\nSkydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed. …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "OpenAI has expanded its new Skydive voice control desktop feature to Windows users shortly after its macOS release. Additionally, the company is temporarily granting limited free access to the feature for ChatGPT Plus and Business Standard subscribers through January 2nd.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
     "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Mon, 21 Dec 2026 19:25:26 +0000",
@@ -588,14 +648,14 @@
     "classified": true
   },
   {
-    "title": "Bitget secures Dubai license for spot and margin crypto trading",
-    "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Fri, 18 Dec 2026 14:35:31 +0000",
-    "source": "Cointelegraph",
+    "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+    "pubDate": "Tue, 22 Dec 2026 04:45:00 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1.jpg",
-    "summary": "Cryptocurrency exchange Bitget has obtained a license in Dubai to offer spot and margin trading services to eligible UAE residents. The platform plans to provide margin trading with up to 5x leverage pending final operational approval.",
+    "content": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Michael_Saylor_54559703245-scaled.jpg",
+    "summary": "MicroStrategy's Michael Saylor claims that cracking Bitcoin's cryptographic keys using quantum computing would take an implausible four quadrillion years, advising against a rushed upgrade. Meanwhile, an early Ethereum investor transferred $152 million worth of ETH after six years of inactivity.",
     "importance": 5,
     "classified": true
   },
@@ -612,17 +672,6 @@
     "classified": true
   },
   {
-    "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-    "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-    "pubDate": "Mon, 21 Dec 2026 15:57:35 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total holdings to 855,000 BTC acquired for approximately $64.42 billion at an average price of $75,340. The company also sold […]",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-dRgxo-ujT2U-unsplash-scaled.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
     "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
     "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
     "pubDate": "Mon, 21 Dec 2026 14:40:32 +0000",
@@ -634,37 +683,28 @@
     "importance": 5
   },
   {
+    "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
+    "link": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
+    "pubDate": "Tue, 22 Dec 2026 00:45:45 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nCoinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’\nCoinbase CEO Brian Armstrong wrote on X on Sunday that most crypto tokens were noise and speculation, naming Bitcoin first among what he said works, and drew praise and criticism.\nThis post Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Coinbase-CEO-Brian-Armstrong-Says-Bitcoin-Has-Probably-Bottomed.jpg",
+    "summary": "Coinbase CEO Brian Armstrong stated on social media that Bitcoin is one of the few things in the cryptocurrency space that actually works. He dismissed the majority of other crypto tokens as mere noise and speculation, sparking a mix of praise and criticism.",
+    "importance": 5,
+    "classified": true
+  },
+  {
     "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
     "link": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
     "pubDate": "Mon, 21 Dec 2026 21:00:24 +0000",
     "source": "Bitcoin Magazine",
-    "category": "crypto",
+    "category": "both",
     "content": "▶\n\nBitcoin Magazine\n\nCoinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff\nCoinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying the industry is not broken and people are panicking more than they should.\nThis post Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff first appeared on Bitcoin Magazine and is written by Patrick Green.",
     "image": "https://img.youtube.com/vi/JRBzpgd3yBY/hqdefault.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
-    "link": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
-    "pubDate": "Mon, 21 Dec 2026 20:18:06 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nDavid Zell: Anthropic’s Dangerous Power Games Risk the World\nDavid Zell, president of the Finney Foundation, warns Anthropic's new policy shows how much power a few AI companies hold over the tools people rely on.\nThis post David Zell: Anthropic’s Dangerous Power Games Risk the World first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/LAHggOQy5I8/hqdefault.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
-    "link": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
-    "pubDate": "Mon, 21 Dec 2026 17:51:41 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nBitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin\nBitGo said it plans automated migration in the first quarter of 2027 to help clients move bitcoin away from addresses with exposed public keys, and aims for 100% coverage.\nThis post BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/BitGo-Adds-Quantum-Risk-Controls-to-Bitcoin-Custody.jpg",
-    "summary": "",
-    "importance": 5
+    "summary": "Coinbase CTO Rob Witoff addressed concerns regarding potential artificial intelligence and quantum computing threats to Bitcoin. He reassured the community that the industry remains robust and that current fears are largely exaggerated.",
+    "importance": 5,
+    "classified": true
   },
   {
     "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
@@ -674,19 +714,9 @@
     "category": "crypto",
     "content": "Bitcoin Magazine\n\nBitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%\nBitwise said Polymarket odds of a quantum-resistant Bitcoin upgrade by the end of 2027 reached a record 60% as of Sunday, up from about one in three the week before.\nThis post Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60% first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/10/Bitwise-Raises-Bitcoin-Target-to-1.6-Million-as-Institutions-Keep-Buying.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
-    "link": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million",
-    "pubDate": "Mon, 21 Dec 2026 14:55:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nStrive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC\nStrive bought 40 bitcoin for $1.8 million at an average of $45,541 per coin between Dec. 12 and Dec. 18, lifting its holdings to 44,350 BTC, which it valued at $2.04 billion.\nThis post Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/04/Strive-Expands-Bitcoin-Treasury-With-61.4-Million-Purchase-Holdings-Reach-14557-BTC.jpg",
-    "summary": "",
-    "importance": 5
+    "summary": "Bitwise reports that Polymarket odds for a quantum-resistant Bitcoin upgrade by the end of 2027 have risen to a record 60%. This surge reflects growing attention to potential quantum computing threats within the cryptocurrency community.",
+    "importance": 5,
+    "classified": true
   },
   {
     "title": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades",
@@ -696,94 +726,6 @@
     "category": "crypto",
     "content": "Bitcoin Magazine\n\nBitcoin Price Falls Below $45,000 as Weekend Rally Fades\nThe bitcoin price fell to $44,823.88 at 9:12 a.m. ET on Monday, down 5.5% from a weekend high of $47,437.54 reached at 3:17 a.m. ET Saturday, as a rally that began Friday gave way to selling through Sunday night and Monday morning. Bitcoin price traded near $45,100 at 9:23 a.m. ET, down about 2.7% from […]\nThis post Bitcoin Price Falls Below $45,000 as Weekend Rally Fades first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/09/Pics-17.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase",
-    "link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
-    "pubDate": "Mon, 21 Dec 2026 14:29:54 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nStrategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase\nStrategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a Form 8-K filed Monday, tripling the 500 BTC it bought in each of the prior two weeks while spending $328.3 million to buy back shares of its STRC preferred stock. The […]\nThis post Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/01/MSCI-Will-Not-Exclude-Bitcoin-Treasury-Companies-Like-Michael-Saylors-Strategy-From-Global-Indexes.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Why biologists sense an AI reckoning ahead",
-    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "pubDate": "Mon, 21 Dec 2026 19:26:41 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
-    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "pubDate": "Mon, 21 Dec 2026 20:14:47 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-    "pubDate": "Mon, 21 Dec 2026 19:30:00 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Pricing will remain the same for both models.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Another AI employee leaves Google over frontier pacing concerns",
-    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "pubDate": "Mon, 21 Dec 2026 18:13:37 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "pubDate": "Mon, 21 Dec 2026 18:05:35 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-    "image": "",
     "summary": "",
     "importance": 5
   },
@@ -804,7 +746,7 @@
     "pubDate": "Mon, 21 Dec 2026 17:00:00 +0000",
     "source": "TechCrunch AI",
     "category": "ai",
-    "content": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "content": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
     "image": "",
     "summary": "",
     "importance": 5
@@ -865,6 +807,17 @@
     "summary": "The Electronic Frontier Foundation (EFF) is urging Google to provide a universal setting to disable AI-generated summaries in search results. To address this immediately, the digital rights group has released a free browser extension that automatically removes AI summaries from both Google and Bing.",
     "importance": 5,
     "classified": true
+  },
+  {
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "pubDate": "2026-12-21T23:05:26.000Z",
+    "source": "The Verge AI",
+    "category": "ai",
+    "content": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\nThe House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to.\nCollectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to mak …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "",
+    "importance": 5
   },
   {
     "title": "Anthropic debuts new models with controversial restrictions on AI research",
@@ -1003,6 +956,18 @@
     "classified": true
   },
   {
+    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+    "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Tue, 22 Dec 2026 00:25:54 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADJ24K29YG064ZFWMHPBFDJ/hi-irs-letter-on-crypto-reporting-is-wakeup-call-even-if-you-dont-receive-one.jpg",
+    "summary": "Bitcoin wallet provider Casa has suffered a customer data breach, resulting in the exposure of email addresses and subscription details. The company has warned its users to remain vigilant against potential phishing attacks following the incident.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "US Congress passes bill to ban prediction market bets on war, death",
     "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Mon, 21 Dec 2026 21:40:33 +0000",
@@ -1135,38 +1100,62 @@
     "classified": true
   },
   {
-    "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
-    "link": "https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught",
-    "pubDate": "Sun, 20 Dec 2026 16:00:13 +0000",
+    "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+    "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+    "pubDate": "Mon, 21 Dec 2026 23:46:24 +0000",
     "source": "Bitcoin Magazine",
-    "category": "both",
-    "content": "▶\n\nBitcoin Magazine\n\nAriel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught\nHydra Host co-founder and CEO Ariel Deschapell warns that every bank you've ever heard of will eventually be hacked as AI finds new holes.\nThis post Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught first appeared on Bitcoin Magazine and is written by Mark Mason.",
-    "image": "https://img.youtube.com/vi/h9JMRnkdMD4/hqdefault.jpg",
-    "summary": "Hydra Host CEO Ariel Deschapell warns that traditional banks will inevitably be hacked as artificial intelligence discovers new security vulnerabilities. In contrast, he argues that Bitcoin stands apart from these systemic risks facing the traditional financial sector.",
+    "category": "crypto",
+    "content": "▶\n\nBitcoin Magazine\n\nFormer Bitcoin Core Dev Responds to Google’s Cryptography Warning\nFormer Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome.\nThis post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/A1vGIHFyCcQ/hqdefault.jpg",
+    "summary": "Former Bitcoin Core developer Carl Dong responded to Google's decision to phase out trust in 256-bit elliptic curves within the Chrome browser. Dong, currently the CEO of Obscura VPN, addressed the implications of this cryptographic shift for the broader tech ecosystem.",
     "importance": 4,
     "classified": true
   },
   {
-    "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
-    "link": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
-    "pubDate": "Sat, 19 Dec 2026 18:30:04 +0000",
+    "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+    "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
+    "pubDate": "Mon, 21 Dec 2026 22:00:12 +0000",
     "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nAmerica’s Energy Bottleneck is Forcing a Race for the Arctic\nBitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland.\nThis post America’s Energy Bottleneck is Forcing a Race for the Arctic first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/2zOgSpP1Bfg/hqdefault.jpg",
-    "summary": "America's growing energy bottleneck is driving high-performance data center demand northward into Norway and Finland, according to Bitzero CEO Mohammed Bakhashwain. This Arctic shift highlights the massive power constraints facing modern digital infrastructure.",
+    "content": "▶\n\nBitcoin Magazine\n\nFormer Bitcoin Core Dev Responds to Google’s Cryptography Warning\nFormer Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome.\nThis post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/ALN5SV4DjUE/hqdefault.jpg",
+    "summary": "Former Bitcoin Core developer and Obscura VPN founder Carl Dong has responded to Google's decision to phase out trust in 256-bit elliptic curves within the Chrome browser. The discussion highlights ongoing cryptographic security shifts affecting the broader tech and blockchain landscape.",
     "importance": 4,
     "classified": true
   },
   {
-    "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
-    "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-    "pubDate": "Sat, 19 Dec 2026 16:00:11 +0000",
+    "title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
+    "link": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
+    "pubDate": "Mon, 21 Dec 2026 20:18:06 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "ai",
+    "content": "▶\n\nBitcoin Magazine\n\nDavid Zell: Anthropic’s Dangerous Power Games Risk the World\nDavid Zell, president of the Finney Foundation, warns Anthropic's new policy shows how much power a few AI companies hold over the tools people rely on.\nThis post David Zell: Anthropic’s Dangerous Power Games Risk the World first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/LAHggOQy5I8/hqdefault.jpg",
+    "summary": "David Zell, president of the Finney Foundation, warns that Anthropic's new policies highlight the excessive control a small number of AI companies hold over critical tools used by the public. He argues that these concentrated power dynamics pose significant risks to the world. The commentary was published by Bitcoin Magazine.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
+    "link": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million",
+    "pubDate": "Mon, 21 Dec 2026 14:55:00 +0000",
     "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nPlaying the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum\nReal estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates.\nThis post Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/0AGERAchdtE/hqdefault.jpg",
-    "summary": "Real estate developer and author Leon Wankum explains why Bitcoin is positioned to outperform traditional real estate once the Federal Reserve pivots to lower interest rates. He details the economic dynamics of the upcoming Fed pivot and how it benefits digital assets over physical property markets.",
+    "content": "Bitcoin Magazine\n\nStrive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC\nStrive bought 40 bitcoin for $1.8 million at an average of $45,541 per coin between Dec. 12 and Dec. 18, lifting its holdings to 44,350 BTC, which it valued at $2.04 billion.\nThis post Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/04/Strive-Expands-Bitcoin-Treasury-With-61.4-Million-Purchase-Holdings-Reach-14557-BTC.jpg",
+    "summary": "Strive (ASST) has purchased an additional 40 Bitcoin for $1.8 million, bringing its total holdings to 44,350 BTC valued at approximately $2.04 billion. The acquisitions were made at an average price of $45,541 per coin between December 12 and December 18.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase",
+    "link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
+    "pubDate": "Mon, 21 Dec 2026 14:29:54 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nStrategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase\nStrategy (MSTR) bought 1,500 bitcoin for $68.3 million between Dec. 14 and Dec. 20 at an average of $45,551 per coin, the company said in a Form 8-K filed Monday, tripling the 500 BTC it bought in each of the prior two weeks while spending $328.3 million to buy back shares of its STRC preferred stock. The […]\nThis post Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/01/MSCI-Will-Not-Exclude-Bitcoin-Treasury-Companies-Like-Michael-Saylors-Strategy-From-Global-Indexes.jpg",
+    "summary": "MicroStrategy has purchased an additional 1,500 Bitcoin for $68.3 million at an average price of $45,551 per coin. This acquisition triples the volume of Bitcoin bought in each of the two preceding weeks.",
     "importance": 4,
     "classified": true
   },
@@ -1291,6 +1280,30 @@
     "classified": true
   },
   {
+    "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+    "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Tue, 22 Dec 2026 03:36:21 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg",
+    "summary": "A Delaware judge ruled in favor of BitGo in a $100 million legal dispute against Galaxy Digital arising from a failed merger. The court rejected Galaxy's claims that BitGo's financial statements did not comply with SEC accounting guidance.",
+    "importance": 3,
+    "classified": true
+  },
+  {
+    "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+    "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Mon, 21 Dec 2026 23:56:36 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg",
+    "summary": "Banks in Bangladesh have begun restoring their online services after temporarily suspending digital banking as a precaution against feared cyberattacks. The central bank confirmed that no major cyberattacks or financial losses actually occurred during this period of restriction.",
+    "importance": 3,
+    "classified": true
+  },
+  {
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
     "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "pubDate": "Mon, 21 Dec 2026 01:00:00 +0000",
@@ -1377,7 +1390,7 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Mon, 21 Dec 2026 14:08:40 +0000",
+    "pubDate": "Mon, 21 Dec 2026 22:20:25 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
