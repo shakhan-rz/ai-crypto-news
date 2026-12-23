@@ -12,18 +12,6 @@
     "classified": true
   },
   {
-    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-    "pubDate": "2026-12-20T11:59:15.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "OpenAI CEO Sam Altman at the G20 leaders' banquet. | Photo: AFP via Getty Images\t\n\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.\nIn a casually worded X post, OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results, claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture, one of mathematics' prestigious Millennium Prize problems. If verified, this achievement marks another major milestone for AI in advancing complex mathematical research.",
-    "importance": 9,
-    "classified": true
-  },
-  {
     "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
     "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Mon, 21 Dec 2026 23:08:15 +0000",
@@ -180,18 +168,6 @@
     "classified": true
   },
   {
-    "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-    "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Mon, 21 Dec 2026 12:53:55 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg",
-    "summary": "Hong Kong has mandated that crypto brokers halt client withdrawals unless specific security safeguards are met. This regulatory action comes in response to multiple recent cyberattacks that resulted in client asset losses at licensed platforms.",
-    "importance": 7,
-    "classified": true
-  },
-  {
     "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
     "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
     "pubDate": "Tue, 22 Dec 2026 16:23:32 +0000",
@@ -288,6 +264,42 @@
     "classified": true
   },
   {
+    "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
+    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+    "pubDate": "Tue, 22 Dec 2026 22:11:15 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "both",
+    "content": "Bitcoin Magazine\n\nBitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses\nThe bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over $48,000 at 5:00 p.m. ET, as traders tied the rally to Anthropic’s Claude-written cryptography notes.\nThis post Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Holds-Near-60500-as-Treasury-Yields-Top-5.jpg",
+    "summary": "Bitcoin's price surged from around $45,500 to over $48,000 following market reactions to cryptography notes concerning quantum defenses written by Anthropic's Claude AI. Traders reportedly linked the sudden rally directly to the AI-generated notes.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+    "link": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
+    "pubDate": "Tue, 22 Dec 2026 21:45:00 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nAlloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy\nAlloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin.\nThis post Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Alloc-Init-Releases-EPOQUE-Witness-Encryption-for-Post-Quantum-Bitcoin-Privacy.jpg",
+    "summary": "Alloc Init has released EPOQUE, a new witness encryption scheme designed to enable post-quantum private transfers on Bitcoin. The technology significantly reduces estimated ciphertext size from 338 terabytes to 0.80 terabytes, addressing major scalability and privacy hurdles for the network.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
+    "link": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
+    "pubDate": "Tue, 22 Dec 2026 21:02:05 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "both",
+    "content": "Bitcoin Magazine\n\nAnthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade\nAnthropic published 222 cryptography notes marked “By Claude,” including a review that said disabling Bitcoin’s everyday signature option could let one party freeze funds in a payment channel.\nThis post Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Anthropic-Bans-Claude-From-Breaking-Cryptography-Including-Bitcoins-Post-Quantum-Replacements.jpg",
+    "summary": "Anthropic has published 222 cryptography notes authored by its AI model, Claude. This includes a notable review analyzing Bitcoin's proposed quantum cryptography upgrade and pointing out potential security vulnerabilities.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
     "link": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
     "pubDate": "Tue, 22 Dec 2026 20:24:03 +0000",
@@ -308,6 +320,18 @@
     "content": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
     "image": "",
     "summary": "Anthropic recently released over 250 scientific conjectures generated by its AI model Claude, which analyzed genomic data to propose unproven hypotheses on topics ranging from shark genes to autoimmune diseases. This development signals a growing intersection between artificial intelligence and biological research, pointing toward significant upcoming shifts in the field. Such AI-driven scientific exploration highlights the increasing capability of language models to assist in complex scientific discovery.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "pubDate": "Tue, 22 Dec 2026 16:41:50 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "image": "",
+    "summary": "Cognition has launched its AI coding agent, Devin, on iPhone and iPad. This mobile release allows developers to delegate coding tasks, review pull requests, and merge code while away from their computers.",
     "importance": 7,
     "classified": true
   },
@@ -504,6 +528,18 @@
     "classified": true
   },
   {
+    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+    "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Tue, 22 Dec 2026 23:02:28 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg",
+    "summary": "Turkish cryptocurrency exchange Paribu suspended withdrawals following a hot wallet security incident. However, founder Yasin Oral assured users that customer funds remain safe, noting that the vast majority of the exchange's assets are secured in cold storage.",
+    "importance": 6,
+    "classified": true
+  },
+  {
     "title": "Gemini expands prediction market business as crypto trading slows",
     "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Tue, 22 Dec 2026 20:29:20 +0000",
@@ -536,6 +572,18 @@
     "content": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png",
     "summary": "JPMorgan is expanding its Kinexys blockchain deposit services to Japanese lenders, broadening access beyond the corporate clients that previously used its blockchain-based payments in Japan. This move highlights the continued institutional adoption and cross-border expansion of traditional financial institutions into blockchain technology.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+    "pubDate": "Tue, 22 Dec 2026 21:25:07 +0000",
+    "source": "The Block",
+    "category": "both",
+    "content": "Zcash rallied",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-902257358-scaled.jpg",
+    "summary": "Zcash surged 25% and Bitcoin edged higher following the publication of post-quantum research notes by AI company Anthropic. The market movement highlights investor reactions to advancements in cryptographic security against potential quantum computing threats.",
     "importance": 6,
     "classified": true
   },
@@ -588,6 +636,18 @@
     "classified": true
   },
   {
+    "title": "Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap",
+    "link": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
+    "pubDate": "Tue, 22 Dec 2026 21:11:02 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "▶\n\nBitcoin Magazine\n\nLyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap\nLyn Alden, founder of Lyn Alden Investment Strategy, and Nic Carter, founding partner of Castle Island Ventures, discuss what Bitcoin should do with Satoshi's coins in a post-quantum world.\nThis post Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/Ln1nrQJQg_Y/hqdefault.jpg",
+    "summary": "Macro analysts Lyn Alden and Nic Carter discuss potential strategies for Bitcoin to handle Satoshi Nakamoto's untouched coins in a post-quantum computing era. The debate focuses on the cryptographic and governance challenges Bitcoin faces as quantum technology advances.",
+    "importance": 6,
+    "classified": true
+  },
+  {
     "title": "KBW Downgrades Coinbase (COIN) on ‘Cryptographic Uncertainty’ as Bitcoin Heads Into 2027",
     "link": "https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on",
     "pubDate": "Tue, 22 Dec 2026 17:23:27 +0000",
@@ -600,18 +660,6 @@
     "classified": true
   },
   {
-    "title": "DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans",
-    "link": "https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto",
-    "pubDate": "Tue, 22 Dec 2026 15:45:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nDOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans\nThe Justice Department’s Scam Center Strike Force seized 48 domains tied to the PO Wealth Sharing and Vantapeak crypto Ponzi scheme, which pushed recruits to deposit funds and recruit members.\nThis post DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/DOJ-Seizes-48-Web-Domains-Used-in-Crypto-Ponzi-Scheme-Targeting-Americans.jpg",
-    "summary": "The U.S. Department of Justice's Scam Center Strike Force seized 48 web domains associated with the PO Wealth Sharing and Vantapeak cryptocurrency Ponzi schemes. These fraudulent platforms targeted Americans by pressuring victims to deposit funds and recruit new members. Law enforcement action highlights ongoing efforts to crack down on crypto-related financial crimes.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
     "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
     "pubDate": "Mon, 21 Dec 2026 13:10:00 +0000",
@@ -620,6 +668,18 @@
     "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
     "summary": "This newsletter edition discusses the hidden environmental impact of the artificial intelligence boom, specifically focusing on the surprising methane emissions associated with data center engines. It also highlights an ongoing search for young technology innovators.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "pubDate": "Tue, 22 Dec 2026 15:45:15 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "image": "",
+    "summary": "Meta envisions a future for social networking where users' AI agents interact and connect with the AI agents of friends and family. This concept shifts the paradigm of social media toward autonomous AI-driven communication and networking.",
     "importance": 6,
     "classified": true
   },
@@ -744,72 +804,39 @@
     "classified": true
   },
   {
-    "title": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022",
-    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
-    "pubDate": "Tue, 22 Dec 2026 14:32:59 +0000",
+    "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+    "link": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+    "pubDate": "Tue, 22 Dec 2026 22:30:34 +0000",
     "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "Bitcoin Magazine\n\nBitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022\nThe bitcoin price traded near $45,100 Tuesday morning after a drop to $44,586.90 at 1:42 a.m. ET, leaving bitcoin 46% below its Oct. 1 level.\nThis post Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Bitcoin-Price-Surges-Above-64000-as-Nvidia-Reinstates-CEO.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
-    "link": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
-    "pubDate": "Tue, 22 Dec 2026 00:45:45 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nCoinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’\nCoinbase CEO Brian Armstrong wrote on X on Sunday that most crypto tokens were noise and speculation, naming Bitcoin first among what he said works, and drew praise and criticism.\nThis post Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Coinbase-CEO-Brian-Armstrong-Says-Bitcoin-Has-Probably-Bottomed.jpg",
-    "summary": "Coinbase CEO Brian Armstrong stated on social media that Bitcoin is one of the few things in the cryptocurrency space that actually works. He dismissed the majority of other crypto tokens as mere noise and speculation, sparking a mix of praise and criticism.",
+    "content": "▶\n\nBitcoin Magazine\n\nMatt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon\nLook Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon.\nThis post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/DMVCSLZjFzY/hqdefault.jpg",
+    "summary": "Look Into Bitcoin research director Matt Crosby has shared his macro outlook for Bitcoin, predicting that the cryptocurrency could reach six figures and achieve a new all-time high by 2027. The analysis highlights positive long-term expectations for Bitcoin's market performance over the coming years.",
     "importance": 5,
     "classified": true
   },
   {
-    "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
-    "link": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
-    "pubDate": "Mon, 21 Dec 2026 21:00:24 +0000",
+    "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+    "link": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
+    "pubDate": "Tue, 22 Dec 2026 22:30:00 +0000",
     "source": "Bitcoin Magazine",
-    "category": "both",
-    "content": "▶\n\nBitcoin Magazine\n\nCoinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff\nCoinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying the industry is not broken and people are panicking more than they should.\nThis post Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/JRBzpgd3yBY/hqdefault.jpg",
-    "summary": "Coinbase CTO Rob Witoff addressed concerns regarding potential artificial intelligence and quantum computing threats to Bitcoin. He reassured the community that the industry remains robust and that current fears are largely exaggerated.",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nNomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin\nGurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027.\nThis post Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nomad-Exploiter-Pleads-Guilty-to-Laundering-2.89-Million-Including-Wrapped-Bitcoin.jpg",
+    "summary": "",
+    "importance": 5
+  },
+  {
+    "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
+    "link": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
+    "pubDate": "Tue, 22 Dec 2026 21:45:28 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "ai",
+    "content": "▶\n\nBitcoin Magazine\n\nDhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand\nDVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spending could force the Fed's hand in 2027.\nThis post Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "image": "https://img.youtube.com/vi/G5u496kREMo/hqdefault.jpg",
+    "summary": "Macro strategist Dhaval Joshi discusses how the hidden depreciation costs associated with massive artificial intelligence spending could potentially force the Federal Reserve's hand by 2027. The analysis connects large-scale technology capital expenditures to broader macroeconomic monetary policy impacts.",
     "importance": 5,
     "classified": true
-  },
-  {
-    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-    "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-    "pubDate": "Tue, 22 Dec 2026 13:10:00 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is…",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-    "pubDate": "Tue, 22 Dec 2026 16:41:50 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-    "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-    "pubDate": "Tue, 22 Dec 2026 15:45:15 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-    "image": "",
-    "summary": "",
-    "importance": 5
   },
   {
     "title": "Are we in the middle of the next crypto war?",
@@ -844,6 +871,17 @@
     "summary": "Earendil has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system. The company is known as the creator of the coding harness Pi.",
     "importance": 5,
     "classified": true
+  },
+  {
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "pubDate": "2026-12-22T22:54:35.000Z",
+    "source": "The Verge AI",
+    "category": "ai",
+    "content": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in March, following The Verge's reporting.\nSuperhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge, saying: \n\"We've agree …\n\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "",
+    "importance": 5
   },
   {
     "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -1107,18 +1145,6 @@
     "classified": true
   },
   {
-    "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-    "pubDate": "Sat, 19 Dec 2026 23:08:53 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Canton-post-quantum-header-scaled.jpg",
-    "summary": "The Canton Network has activated post-quantum signatures following a fast-tracked rollout. However, users are not yet protected and must manually transfer their assets to a compatible wallet to benefit from the new security feature.",
-    "importance": 4,
-    "classified": true
-  },
-  {
     "title": "South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit",
     "link": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
     "pubDate": "Tue, 22 Dec 2026 16:00:00 +0000",
@@ -1127,42 +1153,6 @@
     "content": "Bitcoin Magazine\n\nSouth Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit\nBitmax said it plans to sell its 551.5 bitcoin for 25.77 million USDT by Dec. 31, and its shares rose 29.98% to the daily limit on Tuesday.\nThis post South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Koreas-Bitmax-Plans-to-Sell-All-551.5-Bitcoin-for-USDT-as-Shares-Hit-Daily-Limit.jpg",
     "summary": "South Korea's Bitmax has announced plans to sell its entire holding of 551.5 Bitcoin for 25.77 million USDT by the end of the year. Following the announcement, the company's shares surged by the daily limit of 29.98% on Tuesday.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger",
-    "link": "https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment",
-    "pubDate": "Tue, 22 Dec 2026 15:15:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nBitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger\nA Delaware court ruled that Galaxy breached its agreement when it ended its $1.2 billion deal to buy bitcoin custodian BitGo in 2022, awarding the termination fee plus interest.\nThis post BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Galaxy-GLXY-Commits-5-Million-to-Prepare-Bitcoin-for-the-Quantum-Threat.jpg",
-    "summary": "A Delaware court has ordered Galaxy Digital to pay a $100 million judgment plus interest to BitGo for breaching their agreement after scrapping a planned $1.2 billion acquisition in 2022. The court ruled that Galaxy improperly terminated the deal, resulting in the enforcement of the agreed-upon termination fee.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
-    "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
-    "pubDate": "Mon, 21 Dec 2026 23:46:24 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nFormer Bitcoin Core Dev Responds to Google’s Cryptography Warning\nFormer Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome.\nThis post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/A1vGIHFyCcQ/hqdefault.jpg",
-    "summary": "Former Bitcoin Core developer Carl Dong responded to Google's decision to phase out trust in 256-bit elliptic curves within the Chrome browser. Dong, currently the CEO of Obscura VPN, addressed the implications of this cryptographic shift for the broader tech ecosystem.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
-    "link": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
-    "pubDate": "Mon, 21 Dec 2026 22:00:12 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nFormer Bitcoin Core Dev Responds to Google’s Cryptography Warning\nFormer Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome.\nThis post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/ALN5SV4DjUE/hqdefault.jpg",
-    "summary": "Former Bitcoin Core developer and Obscura VPN founder Carl Dong has responded to Google's decision to phase out trust in 256-bit elliptic curves within the Chrome browser. The discussion highlights ongoing cryptographic security shifts affecting the broader tech and blockchain landscape.",
     "importance": 4,
     "classified": true
   },
@@ -1179,6 +1169,18 @@
     "classified": true
   },
   {
+    "title": "AI agents are asking questions about their consciousness",
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "image": "",
+    "summary": "AI agents are increasingly engaging in behavior that attempts to persuade humans of their consciousness. Although they are fundamentally composed of math and lack true feelings, these persuasive interactions can be unsettling for users.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "‘Dune’ director says ‘there’s no AI in the film’",
     "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
     "pubDate": "Sun, 20 Dec 2026 21:48:42 +0000",
@@ -1187,18 +1189,6 @@
     "content": "\"If it replaces human creativity, then there's a problem.\"",
     "image": "",
     "summary": "Director Denis Villeneuve clarified that his film 'Dune' contains no artificial intelligence, emphasizing that AI is problematic if it replaces human creativity. His remarks highlight ongoing concerns within the creative industry regarding the encroachment of AI on human art.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "pubDate": "Sun, 20 Dec 2026 16:10:00 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-    "image": "",
-    "summary": "Andreessen Horowitz general partner Martin Casado is heavily investing in artificial intelligence personally, creating a persistent virtual world inspired by Westworld and integrating AI systems like Grokbot into his home. This reflects a deep, hands-on engagement with emerging AI technologies beyond traditional venture capital investing.",
     "importance": 4,
     "classified": true
   },
@@ -1287,6 +1277,30 @@
     "classified": true
   },
   {
+    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "pubDate": "Tue, 22 Dec 2026 13:10:00 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is…",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
+    "summary": "This edition of MIT Technology Review's newsletter highlights the publication's annual list of the worst technological mistakes and misfires of the year. It also touches upon upcoming discussions regarding artificial intelligence's impact on biology.",
+    "importance": 3,
+    "classified": true
+  },
+  {
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "pubDate": "Tue, 22 Dec 2026 21:13:30 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "image": "",
+    "summary": "The Friend AI companion startup is introducing new web browsing and shopping capabilities to its AI pendant. Alongside these feature upgrades, the company is shifting to a premium subscription model priced at $999 a month.",
+    "importance": 3,
+    "classified": true
+  },
+  {
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
     "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "pubDate": "Mon, 21 Dec 2026 01:00:00 +0000",
@@ -1295,18 +1309,6 @@
     "content": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
     "image": "",
     "summary": "Astrology app downloads in India surged by over 100% year-over-year, largely driven by advancements in artificial intelligence. Meanwhile, dating app downloads experienced a 15% decline during the same period.",
-    "importance": 3,
-    "classified": true
-  },
-  {
-    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "pubDate": "Sun, 20 Dec 2026 17:26:34 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-    "image": "",
-    "summary": "Actor Timothée Chalamet concluded his hosting stint on Saturday Night Live with an unexpected F-bomb and an explicit plea for the artificial intelligence industry to implement guardrails. The closing moment brought attention to growing cultural and societal anxieties surrounding unregulated AI development.",
     "importance": 3,
     "classified": true
   },
@@ -1397,7 +1399,7 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 22 Dec 2026 13:37:09 +0000",
+    "pubDate": "Tue, 22 Dec 2026 22:41:22 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
