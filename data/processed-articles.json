@@ -96,6 +96,18 @@
     "classified": true
   },
   {
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Fri, 25 Dec 2026 21:50:46 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
+    "summary": "Lido operator Launchnodes is exiting its Ethereum validators after a security breach that caused validators holding $289 million in Ether to halt operations. Onchain analysis revealed the disruption occurred two days before Lido officially disclosed the incident.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
     "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Fri, 25 Dec 2026 16:04:58 +0000",
@@ -204,14 +216,14 @@
     "classified": true
   },
   {
-    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-    "link": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Wed, 23 Dec 2026 00:55:18 +0000",
-    "source": "Cointelegraph",
-    "category": "both",
-    "content": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAG685ETZ89BY9NRK3X4JZG0/hi-banks-and-blockchain-1.jpg",
-    "summary": "US lawmakers have sent a bipartisan letter to 48 financial and crypto organizations urging them to transition to post-quantum cryptography. The warning comes amid escalating concerns that artificial intelligence could soon be used to break current encryption standards. This initiative highlights the urgent need for the financial sector to secure its infrastructure against future quantum and AI threats.",
+    "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+    "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+    "pubDate": "Fri, 25 Dec 2026 19:01:02 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2306838520-scaled-e1795776928117.jpg",
+    "summary": "A retrospective look at the 12 defining events of the crypto industry in 2026 highlights major developments, including Bitcoin's bear market, significant tokenized stock movements, and a massive $6.3 billion Binance hack. These milestones mark a turbulent yet pivotal year for the digital asset sector.",
     "importance": 7,
     "classified": true
   },
@@ -320,6 +332,18 @@
     "content": "Bitcoin Magazine\n\nChina Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs\nChina’s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as mining, with comments due by Jan. 21, 2027.\nThis post China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/China-Proposes-Wider-Definition-of-Crypto-Mining-That-Covers-Rig-Production-Sales-and-Repairs.jpg",
     "summary": "China's top planning agency has released a draft proposal that significantly broadens the definition of crypto mining to include the import, production, sale, storage, and repair of mining rigs. Public comments on this stringent regulatory measure are open until January 2027.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "image": "",
+    "summary": "AI researchers are increasingly 'pace-quitting' their jobs due to concerns that rapid development is bypassing safety measures. This trend is fueling a greater push for regulation that could significantly impact the race toward superintelligence.",
     "importance": 7,
     "classified": true
   },
@@ -696,18 +720,6 @@
     "classified": true
   },
   {
-    "title": "Proton takes on Google Translate with a privacy-focused translation service",
-    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-    "pubDate": "Mon, 21 Dec 2026 17:42:29 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-    "image": "",
-    "summary": "Proton has launched a privacy-focused, AI-powered translation service that supports text, images, and documents across 75 languages. The tool ensures user data is not retained or used to train AI models, positioning it as a secure alternative to Google Translate.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "US AI regulations, from principles to (a lack of) actions",
     "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
     "pubDate": "Wed, 23 Dec 2026 16:01:07 +0000",
@@ -764,18 +776,6 @@
     "content": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2183389436-scaled.jpg",
     "summary": "According to TRM Labs, cryptocurrency inflows to sanctioned entities dropped by 32% to nearly $60 billion in 2026. This decline occurred alongside record levels of crypto sanctions as illicit financial networks began to overlap.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-    "pubDate": "Tue, 22 Dec 2026 04:45:00 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Michael_Saylor_54559703245-scaled.jpg",
-    "summary": "MicroStrategy's Michael Saylor claims that cracking Bitcoin's cryptographic keys using quantum computing would take an implausible four quadrillion years, advising against a rushed upgrade. Meanwhile, an early Ethereum investor transferred $152 million worth of ETH after six years of inactivity.",
     "importance": 5,
     "classified": true
   },
