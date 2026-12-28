@@ -240,6 +240,18 @@
     "classified": true
   },
   {
+    "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+    "pubDate": "Sun, 27 Dec 2026 21:20:35 +0000",
+    "source": "The Block",
+    "category": "both",
+    "content": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1371375507-scaled.jpg",
+    "summary": "Bitcoin mining difficulty experienced a 5.9% drop, setting up 2026 to potentially be the first down year in its history. This decline coincides with record-low miner revenues as an increasing number of Bitcoin miners pivot their operations toward artificial intelligence.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
     "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
     "pubDate": "Sat, 26 Dec 2026 18:12:39 +0000",
@@ -300,18 +312,6 @@
     "classified": true
   },
   {
-    "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-    "pubDate": "Wed, 23 Dec 2026 06:00:00 +0000",
-    "source": "The Block",
-    "category": "both",
-    "content": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2305894110-scaled.jpg",
-    "summary": "Anthropic's recent publication of cryptography research has caused a significant price surge for Zcash and Bitcoin. Meanwhile, stablecoin issuer Circle has made a major $300 million investment in onchain derivatives platform Variational.",
-    "importance": 7,
-    "classified": true
-  },
-  {
     "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
     "link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
     "pubDate": "Wed, 23 Dec 2026 22:15:30 +0000",
@@ -344,6 +344,18 @@
     "content": "Bitcoin Magazine\n\nChina Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs\nChina’s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as mining, with comments due by Jan. 21, 2027.\nThis post China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/China-Proposes-Wider-Definition-of-Crypto-Mining-That-Covers-Rig-Production-Sales-and-Repairs.jpg",
     "summary": "China's top planning agency has released a draft proposal that significantly broadens the definition of crypto mining to include the import, production, sale, storage, and repair of mining rigs. Public comments on this stringent regulatory measure are open until January 2027.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "pubDate": "Sun, 27 Dec 2026 22:15:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+    "image": "",
+    "summary": "President Donald Trump reportedly warned congressional Republicans that new chip export controls could make an attack on Taiwan inevitable and lead to World War III. The message highlights high geopolitical stakes surrounding semiconductor manufacturing and trade policies.",
     "importance": 7,
     "classified": true
   },
@@ -440,30 +452,6 @@
     "content": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
     "image": "",
     "summary": "Microsoft CEO Satya Nadella criticized leading AI labs in a blog post for creating a cybersecurity crisis and then profiting off the solutions to those same problems. He argued that the industry needs greater accountability regarding the security risks associated with rapid artificial intelligence development.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "image": "",
-    "summary": "OpenAI is relaxing restrictions on its models to provide cybersecurity professionals with a new tool aimed at helping defenders patch systems more quickly. This update is a response to enterprise complaints regarding overly restrictive safety guardrails.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "pubDate": "Mon, 21 Dec 2026 20:14:47 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "image": "",
-    "summary": "Google removed a Google Cloud blog post that discussed how AI search features may lead to website traffic declines. The company attributed the deletion to an 'editorial lapse,' stating the post was framed too broadly and did not reflect official Search team guidance.",
     "importance": 7,
     "classified": true
   },
@@ -1076,6 +1064,18 @@
     "content": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
     "summary": "The article explores the integration of artificial intelligence in scientific research, tracing its evolution from early autonomous systems like 'Adam' in the mid-2000s to modern AI tools. It addresses key existential questions regarding the role of AI in driving scientific discovery. Overall, the piece highlights how autonomous AI systems are increasingly capable of conducting independent scientific research.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "pubDate": "Sun, 27 Dec 2026 19:32:22 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "image": "",
+    "summary": "Google is implementing new guardrails for its Gemini AI model to prevent it from weakening cryptography. This move addresses the safety risks associated with restricting or altering AI capabilities in sensitive security domains.",
     "importance": 4,
     "classified": true
   },
