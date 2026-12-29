@@ -12,18 +12,6 @@
     "classified": true
   },
   {
-    "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
-    "link": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
-    "pubDate": "Mon, 28 Dec 2026 16:03:41 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nCoinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals\nCoinbase said a deposit processing bug let attackers take “a small amount” of its corporate cash on Christmas Day, while on-chain trackers counted $80 million to $86 million in withdrawals.\nThis post Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/11/Coinbase-Launches-ChatGPT-Plugin-for-Trading-Bitcoin-Stocks-and-Derivatives-.jpg",
-    "summary": "Coinbase confirmed that a deposit processing bug allowed attackers to exploit its corporate cash on Christmas Day. While Coinbase characterized the amount as small, on-chain trackers estimated the total withdrawals between $80 million and $86 million.",
-    "importance": 8,
-    "classified": true
-  },
-  {
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
@@ -96,6 +84,18 @@
     "classified": true
   },
   {
+    "title": "Ethereum to pause attester slashing amid AI security concerns",
+    "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Tue, 29 Dec 2026 20:35:54 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1JD3S67F699BG74Y3M3A63/hi-key-ethereum-eips-to-watch.png",
+    "summary": "Ethereum is planning to pause attester slashing in an upcoming upgrade to protect validators from mass financial penalties. This change aims to safeguard the network as it transitions toward quantum-resistant signatures amidst emerging security concerns.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Lido plans January governance vote for post-quantum staking transition",
     "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Tue, 29 Dec 2026 09:42:18 +0000",
@@ -152,42 +152,6 @@
     "content": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg",
     "summary": "The eCash development team has warned users who accessed the Cashtab web wallet during a five-hour window on Sunday that their seed phrases may have been compromised. Consequently, affected users are strongly advised to immediately transfer their funds to newly created wallets to prevent potential theft.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "China warns of crypto mining malware targeting AI developers",
-    "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Mon, 28 Dec 2026 08:33:45 +0000",
-    "source": "Cointelegraph",
-    "category": "both",
-    "content": "The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXSA20Z7EBYVCZHVSQMKE0D/hi-mining-malware.jpg",
-    "summary": "Chinese authorities have issued a warning about a new malware strain that targets AI developers by mining over 30 cryptocurrencies. Additionally, the malicious software is capable of stealing login credentials from popular AI coding assistants like Claude Code and Cursor.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-    "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Mon, 28 Dec 2026 04:50:19 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg",
-    "summary": "During the Christmas holiday, the cryptocurrency sector experienced a record wave of attacks affecting at least 13 projects and platforms over a three-day period. Concurrently, various Asian banks implemented suspensions or restrictions on their digital banking services.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "The $10B question: Where is crypto safe after 2026?",
-    "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Sun, 27 Dec 2026 18:00:00 +0000",
-    "source": "Cointelegraph",
-    "category": "both",
-    "content": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png",
-    "summary": "A record-breaking year for crypto thefts has highlighted significant vulnerabilities in exchanges and hardware wallets. At the same time, rapid advancements in artificial intelligence are actively transforming both cyber attacks and security defenses.",
     "importance": 7,
     "classified": true
   },
@@ -264,6 +228,18 @@
     "classified": true
   },
   {
+    "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
+    "link": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+    "pubDate": "Tue, 29 Dec 2026 19:43:55 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nJudge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks\nJudge Lorna G. Schofield gave the Commodity Futures Trading Commission seven days to comply, suspending approvals for contracts with daily trading volume above $1 billion.\nThis post Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Judge-Halts-Single-Stock-Perpetuals-at-Coinbase-COIN-Kalshi-and-Bitnomial-Citing-Investor-Risks.jpg",
+    "summary": "A federal judge has halted single-stock perpetual contracts at Coinbase, Kalshi, and Bitnomial, citing potential risks to investors. The ruling gives the Commodity Futures Trading Commission seven days to comply while suspending approvals for contracts exceeding $1 billion in daily trading volume.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
     "link": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
     "pubDate": "Tue, 29 Dec 2026 14:15:00 +0000",
@@ -272,6 +248,18 @@
     "content": "Bitcoin Magazine\n\nVietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline\nVietnam licensed SCEX, which holds $384.8 million in charter capital, and the exchange set Jan. 5, 2027, as the start of services for investors.\nThis post Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Pics-58.jpg",
     "summary": "Vietnam has granted its first-ever crypto exchange license to SCEX, which holds $384.8 million in charter capital. The newly licensed exchange has set January 5, 2027, as the launch date for its services to domestic investors.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
+    "link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
+    "pubDate": "Tue, 29 Dec 2026 13:45:00 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nPutin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years\nPutin signed a law on Dec. 28 setting criminal penalties for unregistered crypto miners and mining infrastructure operators, with an effective date of Jan. 7, 2027.\nThis post Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Putin-Signs-Law-Making-Illegal-Crypto-Mining-in-Russia-a-Crime-With-Prison-Terms-of-Up-to-Five-Years.jpg",
+    "summary": "Russian President Vladimir Putin has signed a law establishing criminal penalties, including up to five years in prison, for illegal crypto mining and unregistered mining operations. The legislation is set to take effect on January 7, 2027.",
     "importance": 7,
     "classified": true
   },
@@ -288,6 +276,18 @@
     "classified": true
   },
   {
+    "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
+    "link": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
+    "pubDate": "Tue, 29 Dec 2026 13:00:54 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nNorth Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns\nSouth Korea’s intelligence agency said North Korea took 9.3 trillion won from overseas crypto firms, including Binance, to evade international sanctions.\nThis post North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Koreas-NIS-Puts-North-Koreas-2026-Crypto-Thefts-at-Record-6.96-Billion-as-Binance-Hack-Dominates.jpg",
+    "summary": "South Korean intelligence warns that North Korea has stolen a record $6.96 billion in cryptocurrency from overseas firms like Binance in 2026. These funds are reportedly used to evade international sanctions.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
     "link": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
     "pubDate": "Mon, 28 Dec 2026 17:36:00 +0000",
@@ -296,6 +296,30 @@
     "content": "Bitcoin Magazine\n\nBitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record\nBitcoin’s mining difficulty fell 5.94% to 126.67 trillion on Sunday, leaving it 14.6% below its 2025 close with one adjustment left before the year ends in January.\nThis post Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Mining-Difficulty-Falls-5.94-to-126.67-Trillion-Locking-In-Its-First-Annual-Decline-on-Record.jpg",
     "summary": "Bitcoin's mining difficulty experienced a 5.94% drop to 126.67 trillion. This adjustment marks the network's first annual decline on record.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "pubDate": "Tue, 29 Dec 2026 20:15:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+    "image": "",
+    "summary": "XPeng founder and CEO Xiaopeng He predicts that the company's humanoid robotics division will outpace its automotive business in profitability within three to four years. This bold projection highlights the growing strategic shift toward robotics by traditional EV and tech manufacturers. The development signals a major corporate bet on the future commercial viability of humanoid robots.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "pubDate": "Tue, 29 Dec 2026 16:05:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "image": "",
+    "summary": "Nvidia has significantly expanded its venture capital footprint by investing in over 100 artificial intelligence startups over the past few years. This article highlights the semiconductor giant's largest financial bets, which range from advanced AI labs to robotics companies.",
     "importance": 7,
     "classified": true
   },
@@ -368,18 +392,6 @@
     "content": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
     "image": "",
     "summary": "Palo Alto Networks has announced plans to acquire Terra Security to help organizations address and patch security vulnerabilities before they can be exploited by AI-driven attacks. This strategic move aims to bolster proactive defense mechanisms against evolving artificial intelligence threats.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-    "pubDate": "Tue, 22 Dec 2026 16:41:50 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-    "image": "",
-    "summary": "Cognition has launched its AI coding agent, Devin, on iPhone and iPad. This mobile release allows developers to delegate coding tasks, review pull requests, and merge code while away from their computers.",
     "importance": 7,
     "classified": true
   },
@@ -516,14 +528,14 @@
     "classified": true
   },
   {
-    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-    "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Mon, 28 Dec 2026 01:41:23 +0000",
-    "source": "Cointelegraph",
+    "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "pubDate": "Tue, 29 Dec 2026 16:17:58 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png",
-    "summary": "Crypto hackers targeted firms like Coinbase over the Christmas holiday, while Bitcoin briefly reclaimed the $50,000 milestone. Additionally, Ethereum developers made progress on addressing potential quantum computing threats to the network.",
+    "content": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2301078477-scaled.jpg",
+    "summary": "Initia is shutting down its blockchain following a series of exploits that resulted in losses of approximately $6.8 million. In response to the security failures, the network is migrating its token to Ethereum.",
     "importance": 6,
     "classified": true
   },
@@ -564,6 +576,30 @@
     "classified": true
   },
   {
+    "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+    "link": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
+    "pubDate": "Tue, 29 Dec 2026 19:50:17 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nIndia’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax\nIndia's Standing Committee on Finance presented its report on virtual digital assets to Parliament on Tuesday and asked the tax board to assess the 30% tax and 1% TDS.\nThis post India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Indias-Parliamentary-Finance-Committee-Says-Country-Is-Not-Ready-for-Comprehensive-Crypto-Regulation-Urges-Review-of-30-Tax.jpg",
+    "summary": "India's Parliamentary Finance Committee has stated that the country is not yet ready for comprehensive cryptocurrency regulation. The committee also urged the tax board to review the current 30% tax and 1% TDS on virtual digital assets.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Four predictions for cybersecurity in 2027",
+    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+    "image": "",
+    "summary": "In late 2026, the cybersecurity landscape faced frequent outages, breaches, and cyberattacks affecting major corporations and government agencies. Notably, software update failures, including those rushed to address AI-discovered vulnerabilities, impacted giants like Microsoft, Amazon Web Services, and Apple.",
+    "importance": 6,
+    "classified": true
+  },
+  {
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "pubDate": "Mon, 28 Dec 2026 20:33:01 +0000",
@@ -572,18 +608,6 @@
     "content": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
     "image": "",
     "summary": "As major AI labs like OpenAI and Anthropic expand their market reach, venture capitalists and tech executives are offering strategic lessons for AI startup founders aiming to remain competitive by 2027. These insights focus on how smaller companies can survive and succeed despite platform encroachment. The guidance is designed to help founders navigate a rapidly evolving technological and competitive landscape.",
-    "importance": 6,
-    "classified": true
-  },
-  {
-    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-    "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-    "pubDate": "Tue, 22 Dec 2026 15:45:15 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-    "image": "",
-    "summary": "Meta envisions a future for social networking where users' AI agents interact and connect with the AI agents of friends and family. This concept shifts the paradigm of social media toward autonomous AI-driven communication and networking.",
     "importance": 6,
     "classified": true
   },
@@ -597,6 +621,42 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
     "summary": "Dr. Alondra Nelson discusses the current state of artificial intelligence regulation in the United States, highlighting the transition from foundational principles to a noticeable lack of concrete actions. The article examines the challenges and uncertainties surrounding how the US government might effectively govern AI technology moving forward.",
     "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+    "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Tue, 29 Dec 2026 17:41:49 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1918QN9JCZBJSME8TZ13T1/hi-ransomware-money-being-cashed-out-through-centralized-exchanges-how-to-stop-this-2.png",
+    "summary": "Brazilian cryptocurrency exchange Brasil Bitcoin has halted its operations following a suspected hack resulting in a loss of approximately $6.7 million. This security breach occurred less than three weeks after the platform released its inaugural proof-of-reserves report mandated by a court order.",
+    "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+    "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Tue, 29 Dec 2026 16:52:31 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp",
+    "summary": "Bitcoin faces a potential downward risk toward $45,000 driven by rising long-term US Treasury yields. This increase in bond yields is fueled by ongoing geopolitical uncertainty and monetary policy concerns.",
+    "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+    "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Tue, 29 Dec 2026 15:00:00 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png",
+    "summary": "Kraken co-CEO discusses how stablecoins are shifting Wall Street's perspective on blockchain technology. Traditional banks, which once favored private networks that stripped away key blockchain features, are now changing their approach due to stablecoins.",
+    "importance": 5,
     "classified": true
   },
   {
@@ -720,56 +780,12 @@
     "classified": true
   },
   {
-    "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-    "link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-    "pubDate": "Tue, 29 Dec 2026 13:45:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nPutin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years\nPutin signed a law on Dec. 28 setting criminal penalties for unregistered crypto miners and mining infrastructure operators, with an effective date of Jan. 7, 2027.\nThis post Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Putin-Signs-Law-Making-Illegal-Crypto-Mining-in-Russia-a-Crime-With-Prison-Terms-of-Up-to-Five-Years.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
-    "link": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
-    "pubDate": "Tue, 29 Dec 2026 13:00:54 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nNorth Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns\nSouth Korea’s intelligence agency said North Korea took 9.3 trillion won from overseas crypto firms, including Binance, to evade international sanctions.\nThis post North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Koreas-NIS-Puts-North-Koreas-2026-Crypto-Thefts-at-Record-6.96-Billion-as-Binance-Hack-Dominates.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership",
-    "link": "https://bitcoinmagazine.com/news/nomura-nmr-agrees-to-sell-laser-digital",
-    "pubDate": "Tue, 29 Dec 2026 12:39:25 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nNomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership\nNomura agreed on Monday to sell its entire stake in Laser Digital, a platform serving more than 100 clients, to Marex, with the sale expected to close in 2027.\nThis post Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nomura-NMR-Agrees-to-Sell-Laser-Digital-to-Marex-MRX-as-Both-Firms-Seek-a-Partnership.jpg",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "How will we know when we’ve found life beyond Earth?",
-    "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-    "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000",
-    "source": "MIT Technology Review",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "pubDate": "Tue, 29 Dec 2026 15:45:00 +0000",
+    "source": "TechCrunch AI",
     "category": "ai",
-    "content": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
-    "summary": "",
-    "importance": 5
-  },
-  {
-    "title": "Four predictions for cybersecurity in 2027",
-    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-    "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000",
-    "source": "MIT Technology Review",
-    "category": "ai",
-    "content": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+    "content": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
     "image": "",
     "summary": "",
     "importance": 5
@@ -879,6 +895,30 @@
     "classified": true
   },
   {
+    "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+    "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Tue, 29 Dec 2026 21:25:13 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg",
+    "summary": "BitMart liquidators and its founder are clashing over unauthorized cryptocurrency transfers amid suspended customer withdrawals. Uncertainty surrounding the exchange's remaining assets continues to grow as a crucial court hearing approaches in January.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+    "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Tue, 29 Dec 2026 19:07:10 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19NMKVV8CQKZEB8N2YAJBV/bitcoin-face-plant.png",
+    "summary": "Argentina has officially ruled out accepting cryptocurrency payments for citizenship as the country grapples with a severe economic recession. This decision arises while Bitcoin faces consecutive annual losses and the government actively seeks foreign capital to fulfill its debt obligations.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
     "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Tue, 29 Dec 2026 12:11:54 +0000",
@@ -927,14 +967,14 @@
     "classified": true
   },
   {
-    "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-    "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Mon, 28 Dec 2026 10:02:14 +0000",
-    "source": "Cointelegraph",
+    "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+    "link": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+    "pubDate": "Tue, 29 Dec 2026 18:54:26 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "The Binance-controlled South Korean exchange also resumed accepting sell orders and plans to restore buy orders in stages following a hacking threat.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg",
-    "summary": "Binance-controlled South Korean crypto exchange GOPAX has partially resumed deposits, withdrawals, and sell orders after a 52-day halt caused by a hacking threat. The exchange intends to restore buy orders in stages as operations normalize. This marks a significant step in the exchange's recovery following security concerns.",
+    "content": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2246906129-594x594-1.jpg",
+    "summary": "A federal judge has halted the CFTC's approval of single-stock perpetual futures after the Capital Markets Alliance, which includes Citadel Securities, filed a lawsuit against the agency. The court ruled that the regulatory agency acted unlawfully in greenlighting these financial products.",
     "importance": 4,
     "classified": true
   },
@@ -999,38 +1039,14 @@
     "classified": true
   },
   {
-    "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-    "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-    "pubDate": "Thu, 24 Dec 2026 17:01:02 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2171382762-scaled.jpg",
-    "summary": "In 2026, XRP and Solana (SOL) are leading altcoin ETF inflows, while newer tokens like ZEC and HYPE are also emerging as strong contenders. Despite their relatively short trading histories, these exchange-traded funds are experiencing robust investor demand.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders",
-    "link": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
-    "pubDate": "Mon, 28 Dec 2026 16:57:19 +0000",
+    "title": "Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership",
+    "link": "https://bitcoinmagazine.com/news/nomura-nmr-agrees-to-sell-laser-digital",
+    "pubDate": "Tue, 29 Dec 2026 12:39:25 +0000",
     "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "Bitcoin Magazine\n\nThe Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders\nFrom The Global Issue: Inside Soweto West, Kibera, where a decade-old trust network — not a killer app — made a Bitcoin circular economy survive.\nThis post The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders first appeared on Bitcoin Magazine and is written by Ronnie Mdawida.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/The_Global_Issue-Article-Header-2400x1400-Kibera.png",
-    "summary": "An article from Bitcoin Magazine explores how a decade-old trust network in Soweto West, Kibera, has sustained a local Bitcoin circular economy designed to outlive its founders. It highlights grassroots cryptocurrency adoption rooted in community trust rather than mainstream applications.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
-    "link": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
-    "pubDate": "Mon, 28 Dec 2026 14:57:58 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nStrive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC\nStrive bought 94 bitcoin at an average of $48,344 between Dec. 19 and Dec. 24, lifting its holdings to 44,444 BTC, and sold $26.7 million of Class A stock.\nThis post Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Strategy-MSTR-and-Strive-ASST-Sink-as-Bitcoin-Linked-Stocks-Close-at-New-Lows-1.jpg",
-    "summary": "Strive (ASST) purchased 94 additional Bitcoin at an average price of $48,344 between December 19 and December 24. This acquisition brings the company's total Bitcoin holdings to 44,444 BTC, supported by the sale of $26.7 million in Class A stock.",
+    "content": "Bitcoin Magazine\n\nNomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership\nNomura agreed on Monday to sell its entire stake in Laser Digital, a platform serving more than 100 clients, to Marex, with the sale expected to close in 2027.\nThis post Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nomura-NMR-Agrees-to-Sell-Laser-Digital-to-Marex-MRX-as-Both-Firms-Seek-a-Partnership.jpg",
+    "summary": "Financial giant Nomura has agreed to sell its entire stake in its crypto platform, Laser Digital, to Marex, with the transaction expected to finalize in 2027. The deal is part of a broader agreement as both firms seek to establish a strategic partnership. Laser Digital currently serves over 100 clients in the digital asset space.",
     "importance": 4,
     "classified": true
   },
@@ -1103,18 +1119,6 @@
     "content": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
     "image": "",
     "summary": "Google is implementing new guardrails for its Gemini AI model to prevent it from weakening cryptography. This move addresses the safety risks associated with restricting or altering AI capabilities in sensitive security domains.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "AI agents are asking questions about their consciousness",
-    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-    "image": "",
-    "summary": "AI agents are increasingly engaging in behavior that attempts to persuade humans of their consciousness. Although they are fundamentally composed of math and lack true feelings, these persuasive interactions can be unsettling for users.",
     "importance": 4,
     "classified": true
   },
@@ -1227,14 +1231,14 @@
     "classified": true
   },
   {
-    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-    "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Mon, 28 Dec 2026 03:28:24 +0000",
-    "source": "Cointelegraph",
+    "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
+    "link": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
+    "pubDate": "Tue, 29 Dec 2026 14:30:00 +0000",
+    "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg",
-    "summary": "Bitcoin's price slipped to $48.5K as a potential Christmas rally lost momentum. Historical data shows that Bitcoin has experienced price declines between Christmas and New Year's Eve in seven out of the past ten years.",
+    "content": "Bitcoin Magazine\n\nHow Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk\nSALT Lending compares bitcoin-backed loans with SBA loans on funding speed, credit checks, rates, terms and risk, noting that each option carries trade-offs.\nThis post How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk first appeared on Bitcoin Magazine and is written by Bitcoin Magazine.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/How-Bitcoin-Backed-Loans-and-SBA-Loans-Offer-Small-Businesses-Different-Trade-Offs-on-Speed-Terms-and-Risk.jpg",
+    "summary": "An analysis by SALT Lending compares bitcoin-backed loans with traditional SBA loans for small businesses. It highlights the distinct trade-offs each financing option presents regarding funding speed, credit checks, rates, terms, and risk.",
     "importance": 3,
     "classified": true
   },
@@ -1332,6 +1336,18 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
     "summary": "LG has announced a new software called AIbyME for its upcoming 2027 monitors, which designates a specific area on the screen for an AI chatbot. This feature acts as an integrated 'AI sidekick' to assist users directly on their display. The development highlights the ongoing hardware and software integration of artificial intelligence in consumer electronics.",
     "importance": 3,
+    "classified": true
+  },
+  {
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai",
+    "content": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a…",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/1-PIA26368-Perseverance_Finds_a_Rock_with_Leopard_Spots.jpg?w=840",
+    "summary": "This article discusses the ongoing scientific quest to discover life beyond Earth, reflecting on past missions like the Viking landers on Mars. It explores the complex methods and technological advancements required to definitively identify extraterrestrial life. The piece is part of the MIT Technology Review's explanatory series on emerging science and technology.",
+    "importance": 2,
     "classified": true
   },
   {
