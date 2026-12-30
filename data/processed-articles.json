@@ -1,5 +1,17 @@
 [
   {
+    "title": "Bittensor co-founder pledges to repay users after $39M hack",
+    "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 30 Dec 2026 18:25:50 +0000",
+    "source": "Cointelegraph",
+    "category": "both",
+    "content": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3W0MM2ZD86BSRWAWC45320/red-version.jpeg",
+    "summary": "The co-founder of the decentralized AI network Bittensor has pledged to fully repay users following a major $39 million hack. While $14 million in stolen TAO tokens has already been recovered, the network has delayed resuming its operations as security measures are addressed.",
+    "importance": 8,
+    "classified": true
+  },
+  {
     "title": "Bittensor stops producing blocks amid suspected crypto exploit",
     "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Wed, 30 Dec 2026 10:01:06 +0000",
@@ -32,18 +44,6 @@
     "content": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/wesley-tingey-iR-Han1OJ7c-unsplash-scaled-e1796987113636.jpg",
     "summary": "Crypto hack losses reached a record $9 billion in 2026, more than tripling the totals from 2025 according to DefiLlama. The majority of these massive losses were caused by failures in infrastructure, processes, and key management rather than isolated smart-contract bugs.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-    "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-    "pubDate": "Sat, 26 Dec 2026 19:09:56 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2271276700-scaled.jpg",
-    "summary": "North Korean hackers breached the computers of two Binance executives and accessed sensitive data from various crypto industry figures and companies like Tether. This security breach preceded a separate group stealing $6.3 billion, highlighting severe vulnerabilities in the cryptocurrency sector.",
     "importance": 8,
     "classified": true
   },
@@ -120,6 +120,42 @@
     "classified": true
   },
   {
+    "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+    "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 30 Dec 2026 19:38:27 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB42T3PJ9BH36EEQKZFSBAQ5/hi-how-to-buy-usd-coin-usdc-in-united-states-2.png",
+    "summary": "New York has overhauled its regulatory framework for stablecoins as the state seeks federal certification to continue supervising issuers. This update comes ahead of the upcoming rollout of the GENIUS Act.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+    "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 30 Dec 2026 19:09:45 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3VAPX3HA5BQFN72SC8YN9E/hi-what-is-brain-chip.png",
+    "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers. Although this advance could theoretically weaken crypto wallet security, Bitcoin and Ethereum face no immediate threat.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+    "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 30 Dec 2026 13:48:57 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6ZCTV693BR2130FJ37YTBT0/hi-bounties-and-do-they-work-zcash-2.jpg",
+    "summary": "Zcash co-founder Zooko Wilcox-O'Hearn has proposed the Hinoki upgrade to make the cryptocurrency's privacy proofs quantum-resistant within weeks. The update aims to replace the cryptographic proofs in Zcash's Ironwood shielded pool with quantum-secure alternatives to future-proof the network.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
     "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Wed, 30 Dec 2026 13:07:52 +0000",
@@ -180,26 +216,50 @@
     "classified": true
   },
   {
-    "title": "Lido plans January governance vote for post-quantum staking transition",
-    "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 09:42:18 +0000",
-    "source": "Cointelegraph",
+    "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+    "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+    "pubDate": "Wed, 30 Dec 2026 19:13:50 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0E6Y5N8PN4VBTQF2CDPZ8C/hi-without-quantum-security-our-blockchain-future-is-uncertain2.jpg",
-    "summary": "Lido is planning a January governance vote on a migration proposal that requires node operators to register quantum-resistant keys. Operators who fail to comply risk forfeiting approximately 73 days of staking rewards as part of the post-quantum transition.",
+    "content": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2311580215-594x594-1.jpg",
+    "summary": "President Trump has signed the DEATH BETS Act, which bans prediction market bets on war and assassination. Sponsored by Senator Adam Schiff, it marks the first piece of legislation regulating prediction markets to pass in the current Congress.",
     "importance": 7,
     "classified": true
   },
   {
-    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-    "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 04:57:30 +0000",
-    "source": "Cointelegraph",
+    "title": "The Trillion-Dollar Haircut",
+    "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+    "pubDate": "Wed, 30 Dec 2026 17:35:00 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg",
-    "summary": "Blockchain analytics firm BitOK estimates that a hacker stole $87.6 million from Coinbase using only $409,000 in stablecoins, following a 19-month period of probing crypto exchanges. This significant security breach highlights vulnerabilities within cryptocurrency platforms.",
+    "content": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowest since January 2024, while its market cap briefly dropped under $1T, also a first since 2024. Centralized exchange (CEX) activity also declined alongside price, with […]",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2182159386-scaled.jpg",
+    "summary": "The total cryptocurrency market capitalization has plummeted 58% from its 2025 peak to $1.8 trillion, with Bitcoin falling below $41,000 in December 2026. This significant market downturn has also led to a corresponding decline in centralized exchange activity.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+    "link": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+    "pubDate": "Wed, 30 Dec 2026 17:22:18 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1333624652-594x594-1.jpg",
+    "summary": "New York's top financial regulator is aligning its stablecoin regulations with the GENIUS Act ahead of a January rollout. This synchronization aims to create a more consistent regulatory framework for stablecoins in the state.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+    "pubDate": "Wed, 30 Dec 2026 15:40:48 +0000",
+    "source": "The Block",
+    "category": "both",
+    "content": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165786-scaled.jpg",
+    "summary": "Ethereum researcher Antonio Sanso announced that his team has developed an AI-assisted cryptanalysis method that outperforms standard attacks on the P-521 elliptic curve, while work on the P-256 curve continues. However, the researchers are currently withholding the specific implementation details for security reasons.",
     "importance": 7,
     "classified": true
   },
@@ -252,26 +312,26 @@
     "classified": true
   },
   {
-    "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
-    "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-    "pubDate": "Sat, 26 Dec 2026 18:12:39 +0000",
-    "source": "The Block",
+    "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+    "link": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+    "pubDate": "Wed, 30 Dec 2026 16:16:26 +0000",
+    "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2261262425-scaled.jpg",
-    "summary": "Coinbase suffered an $86 million loss due to a Christmas Day hack, according to onchain data revealing a peculiar and potentially rehearsed withdrawal pattern. This loss exceeds the company's operating income from the previous quarter.",
+    "content": "Bitcoin Magazine\n\nCoinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing\nCoinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method since May 2025.\nThis post Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Coinbase-Gives-1-Million-to-Localhost-Research-for-Quantum-Resistant-Bitcoin-Signatures.jpg",
+    "summary": "Coinbase disclosed that an attacker exploited a flaw in its Solana deposit processing system, resulting in an $87.5 million loss. However, the company's security chief confirmed that no customer funds were lost in the incident.",
     "importance": 7,
     "classified": true
   },
   {
-    "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-    "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-    "pubDate": "Fri, 25 Dec 2026 19:01:02 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2306838520-scaled-e1795776928117.jpg",
-    "summary": "A retrospective look at the 12 defining events of the crypto industry in 2026 highlights major developments, including Bitcoin's bear market, significant tokenized stock movements, and a massive $6.3 billion Binance hack. These milestones mark a turbulent yet pivotal year for the digital asset sector.",
+    "title": "South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
+    "link": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
+    "pubDate": "Wed, 30 Dec 2026 14:25:00 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "both",
+    "content": "Bitcoin Magazine\n\nSouth Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks\nSouth Korea's Fair Trade Commission rejected an examiner’s recommendation for conditional approval, warning that combining Naver’s payment business with Upbit could give one group control of the won stablecoin market.\nThis post South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Koreas-Fair-Trade-Commission-Blocks-Navers-11.4-Billion-Takeover-of-Dunamu-Citing-Competition-Risks.jpg",
+    "summary": "South Korea's Fair Trade Commission has blocked Naver's $11.4 billion acquisition of crypto exchange Dunamu's operator. The rejection is driven by concerns that merging Naver's payment services with Upbit would create a monopoly over the domestic won stablecoin market.",
     "importance": 7,
     "classified": true
   },
@@ -320,30 +380,6 @@
     "content": "Bitcoin Magazine\n\nKazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve\nKazakhstan's Deputy Prime Minister Zhaslan Madiyev announced the project on Tuesday, five months after the government approved rules trading capped electricity prices for mined coins.\nThis post Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Kazakhstan-Moves-to-Build-a-National-Crypto-Reserve-Funded-by-Bitcoin-Miners.jpg",
     "summary": "Kazakhstan has launched its first strategic Bitcoin mining project, announced by Deputy Prime Minister Zhaslan Madiyev. The initiative follows new government rules allowing capped electricity prices to be traded for mined coins, aimed at feeding a $700 million state crypto reserve.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
-    "link": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
-    "pubDate": "Tue, 29 Dec 2026 13:00:54 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nNorth Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns\nSouth Korea’s intelligence agency said North Korea took 9.3 trillion won from overseas crypto firms, including Binance, to evade international sanctions.\nThis post North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/South-Koreas-NIS-Puts-North-Koreas-2026-Crypto-Thefts-at-Record-6.96-Billion-as-Binance-Hack-Dominates.jpg",
-    "summary": "South Korean intelligence warns that North Korea has stolen a record $6.96 billion in cryptocurrency from overseas firms like Binance in 2026. These funds are reportedly used to evade international sanctions.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
-    "link": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
-    "pubDate": "Mon, 28 Dec 2026 17:36:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nBitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record\nBitcoin’s mining difficulty fell 5.94% to 126.67 trillion on Sunday, leaving it 14.6% below its 2025 close with one adjustment left before the year ends in January.\nThis post Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Mining-Difficulty-Falls-5.94-to-126.67-Trillion-Locking-In-Its-First-Annual-Decline-on-Record.jpg",
-    "summary": "Bitcoin's mining difficulty experienced a 5.94% drop to 126.67 trillion. This adjustment marks the network's first annual decline on record.",
     "importance": 7,
     "classified": true
   },
@@ -456,18 +492,6 @@
     "classified": true
   },
   {
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "image": "",
-    "summary": "Palo Alto Networks has announced plans to acquire Terra Security to help organizations address and patch security vulnerabilities before they can be exploited by AI-driven attacks. This strategic move aims to bolster proactive defense mechanisms against evolving artificial intelligence threats.",
-    "importance": 7,
-    "classified": true
-  },
-  {
     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
     "pubDate": "2026-12-30T13:00:00.000Z",
@@ -576,6 +600,18 @@
     "classified": true
   },
   {
+    "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+    "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 30 Dec 2026 16:21:32 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg",
+    "summary": "A potential legal challenge from the CME could require Coinbase to find a new clearing partner for its leveraged Bitcoin perpetuals operations in the United States. This regulatory hurdle highlights the complex legal landscape surrounding crypto derivatives trading platforms.",
+    "importance": 6,
+    "classified": true
+  },
+  {
     "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
     "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Wed, 30 Dec 2026 11:44:23 +0000",
@@ -612,18 +648,6 @@
     "classified": true
   },
   {
-    "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-    "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 11:00:20 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0NHRRS8H1C1MQMN372S87A/article-covers-245599-bitcoin-bear-market-almost-over-btc-price-metric-outpaces-2022-bottom-960x640.webp",
-    "summary": "Bitcoin experienced record capital outflows and a 6.6% drop in its realized cap despite a 25% rebound from its December low. Investors continued to realize losses as previously acquired coins were traded at lower prices.",
-    "importance": 6,
-    "classified": true
-  },
-  {
     "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
     "pubDate": "Tue, 29 Dec 2026 16:17:58 +0000",
@@ -648,14 +672,14 @@
     "classified": true
   },
   {
-    "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
-    "link": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
-    "pubDate": "Sat, 26 Dec 2026 21:23:08 +0000",
-    "source": "The Block",
+    "title": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
+    "link": "https://bitcoinmagazine.com/news/cftc-chairman-michael-selig-vows-to-appeal",
+    "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000",
+    "source": "Bitcoin Magazine",
     "category": "crypto",
-    "content": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264962939-scaled.jpg",
-    "summary": "A UAE royal known as the 'spy sheikh' has reportedly surrendered his 49% stakes in the Trump-backed crypto project World Liberty Financial and its proposed bank. Democratic Senator Richard Blumenthal dismissed the initial involvement as a public relations stunt.",
+    "content": "Bitcoin Magazine\n\nCFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline\nSelig said the Commodity Futures Trading Commission was disappointed with Judge Lorna G. Schofield’s decision to suspend contract approvals covering a market with daily volume above $1 billion.\nThis post CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/CFTC-Chairman-Michael-Selig-Vows-to-Appeal-Stock-Perpetuals-Halt-as-Agency-Faces-Jan.-5-Deadline.jpg",
+    "summary": "CFTC Chairman Michael Selig has announced plans to appeal a judicial decision suspending contract approvals for stock perpetuals. The legal battle comes as the agency faces an upcoming January 5 deadline.",
     "importance": 6,
     "classified": true
   },
@@ -792,30 +816,6 @@
     "classified": true
   },
   {
-    "title": "Crypto’s biggest market winners and losers of 2026",
-    "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JF8CDKRW7NHR08C7HVYBBC/hi-5-market-patterns-that-repeat-every-december.jpg",
-    "summary": "In 2026, privacy-focused and buyback-driven crypto projects such as Hyperliquid, Pump.fun, Zcash, and Monero emerged as the market's biggest winners. Meanwhile, major assets like Bitcoin, XRP, and the Trump-associated WLFI token faced ongoing struggles and underperformed throughout the year.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-    "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 10:35:56 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0GWVB92B03YMAK699BZYW6/putin2-1.jpg",
-    "summary": "Russian President Vladimir Putin has signed a law requiring cryptocurrency exchanges and intermediaries to withhold investor taxes starting in 2028. This follows the introduction of progressive tax rates ranging from 13% to 22% for crypto transactions in the country.",
-    "importance": 5,
-    "classified": true
-  },
-  {
     "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
     "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
     "pubDate": "Tue, 29 Dec 2026 08:12:31 +0000",
@@ -840,6 +840,29 @@
     "classified": true
   },
   {
+    "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
+    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
+    "pubDate": "Wed, 30 Dec 2026 13:57:01 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nBitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom\nThe bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by cryptography fears.\nThis post Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2025/12/Bitcoin-Price-Fights-For-90000-Despite-Fed-Rate-Cuts.jpg",
+    "summary": "Bitcoin's price traded near $48,600 following an overnight bounce, heading toward its worst annual performance since 2022. The cryptocurrency faces a significant downturn, sitting 44.5% lower for the year following a December sell-off driven by cryptography fears. Meanwhile, the market awaits upcoming Federal Reserve minutes.",
+    "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "pubDate": "Wed, 30 Dec 2026 15:27:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "image": "",
+    "summary": "",
+    "importance": 5
+  },
+  {
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
@@ -850,6 +873,17 @@
     "summary": "The popular to-do list application Things has integrated support for AI assistants ChatGPT and Claude. Users can now utilize these AI tools to generate tasks, organize projects, and manage their daily schedules directly within the app.",
     "importance": 5,
     "classified": true
+  },
+  {
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "pubDate": "2026-12-30T14:28:47.000Z",
+    "source": "The Verge AI",
+    "category": "ai",
+    "content": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.\nIn the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would  …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "",
+    "importance": 5
   },
   {
     "title": "When AI can outthink us, what still makes humans special?",
@@ -897,6 +931,30 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
     "summary": "The Wikimedia Foundation is facing significantly higher operational costs due to rising hardware demands and increased server strain. This surge in resource utilization is largely driven by the heavy scraping of Wikipedia data by artificial intelligence companies. Consequently, the foundation must pay much more to maintain and operate its 2,500 dedicated servers.",
     "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+    "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 30 Dec 2026 20:04:25 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M668WKWWM9YJGJA1PV483QEA/zcash-proposal-grant-allocation.jpg",
+    "summary": "Zcash's native token ZEC has risen over 80% this year, approaching the $1,000 mark and heading toward consecutive annual gains despite a broader crypto downturn. This growth is driven by more than $260 million in ETF inflows and ongoing efforts by developers to enhance network security.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+    "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 30 Dec 2026 15:59:01 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp",
+    "summary": "Bitcoin's price recently tested the $49,000 mark as market participants prepared for the upcoming Federal Reserve minutes. Investors are currently weighing the future outlook of monetary tightening expected in early 2027.",
+    "importance": 4,
     "classified": true
   },
   {
@@ -960,26 +1018,14 @@
     "classified": true
   },
   {
-    "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-    "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 12:11:54 +0000",
-    "source": "Cointelegraph",
+    "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
+    "pubDate": "Wed, 30 Dec 2026 14:46:11 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0QD8Y76ZGEHG2B3JMF8A4M/coins-damba-waterfall-kazakhstan-1.jpg",
-    "summary": "Kazakhstan has announced that it is adding Bitcoin generated from its first strategic mining project to its national crypto reserve. The exact size of the country's overall cryptocurrency reserve currently remains undisclosed.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-    "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 08:29:09 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0AQE1Q3M3CHEP2VRQQW2RC/canada-skating-hokey-ice-winter-playing-bitcoin.jpg",
-    "summary": "US spot Bitcoin ETFs recorded $449 million in inflows over a three-day period, extending their Christmas recovery. CoinShares noted that the year's withdrawals represent only 13% of the net inflows attracted during their first two years.",
+    "content": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1341874101-scaled.jpg",
+    "summary": "A Coinbase director has published new findings regarding Satoshi Nakamoto's early Bitcoin mining activity, estimating that the anonymous creator's fortune exceeds public trackers by $1 billion. The executive has opened the underlying data for independent scrutiny and verification.",
     "importance": 4,
     "classified": true
   },
@@ -1052,30 +1098,6 @@
     "content": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-965243508-scaled.jpg",
     "summary": "Bitcoin and Ethereum exchange-traded funds experienced modest inflows totaling $282 million on Christmas Eve, marking a positive market rebound. Meanwhile, Grayscale's Zcash ETF emerged as the top-performing cryptocurrency fund of the previous trading week.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
-    "pubDate": "Fri, 25 Dec 2026 15:01:03 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809387-scaled.jpg",
-    "summary": "In 2026, public companies continued expanding their cryptocurrency holdings despite a market selloff that diminished the value of these assets. This trend highlights a significant ongoing commitment to digital asset treasuries (DATs) amid challenging market conditions. Consequently, firms are facing a period of reckoning regarding their evolving business models.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership",
-    "link": "https://bitcoinmagazine.com/news/nomura-nmr-agrees-to-sell-laser-digital",
-    "pubDate": "Tue, 29 Dec 2026 12:39:25 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nNomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership\nNomura agreed on Monday to sell its entire stake in Laser Digital, a platform serving more than 100 clients, to Marex, with the sale expected to close in 2027.\nThis post Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Nomura-NMR-Agrees-to-Sell-Laser-Digital-to-Marex-MRX-as-Both-Firms-Seek-a-Partnership.jpg",
-    "summary": "Financial giant Nomura has agreed to sell its entire stake in its crypto platform, Laser Digital, to Marex, with the transaction expected to finalize in 2027. The deal is part of a broader agreement as both firms seek to establish a strategic partnership. Laser Digital currently serves over 100 clients in the digital asset space.",
     "importance": 4,
     "classified": true
   },
@@ -1164,18 +1186,6 @@
     "classified": true
   },
   {
-    "title": "I’m ready to hand my inbox over to AI",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-    "pubDate": "2026-12-28T13:00:00.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge\t\n\nI never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near when we don't have to engage with an email platform directly. It can't come soon enough.\nThis summer, I noticed the AI agents I was testing were flagging a couple of interesting emails. They were things that would have slipped through the cracks had the agents not brought them to my attention. \"Huh,\" I thought. \"That's nice.\" I'm not alone: Joanna Stern gave Chat …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "The author expresses extreme fatigue with managing a traditional email inbox and looks forward to a future where AI agents completely take over the chore. They note that AI tools they tested this summer successfully flagged important emails that would have otherwise been missed.",
-    "importance": 4,
-    "classified": true
-  },
-  {
     "title": "2026 was the year that AI changed security forever",
     "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
     "pubDate": "Mon, 28 Dec 2026 13:00:38 +0000",
@@ -1244,18 +1254,6 @@
     "content": "Bitcoin Magazine\n\nHow Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk\nSALT Lending compares bitcoin-backed loans with SBA loans on funding speed, credit checks, rates, terms and risk, noting that each option carries trade-offs.\nThis post How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk first appeared on Bitcoin Magazine and is written by Bitcoin Magazine.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/How-Bitcoin-Backed-Loans-and-SBA-Loans-Offer-Small-Businesses-Different-Trade-Offs-on-Speed-Terms-and-Risk.jpg",
     "summary": "An analysis by SALT Lending compares bitcoin-backed loans with traditional SBA loans for small businesses. It highlights the distinct trade-offs each financing option presents regarding funding speed, credit checks, rates, terms, and risk.",
-    "importance": 3,
-    "classified": true
-  },
-  {
-    "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
-    "link": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
-    "pubDate": "Mon, 28 Dec 2026 17:30:23 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "▶\n\nBitcoin Magazine\n\nTodd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin\nHyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discredit Bitcoin, an innovation the government can't control.\nThis post Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green.",
-    "image": "https://img.youtube.com/vi/k5_hAUFc36s/hqdefault.jpg",
-    "summary": "Hyperscale Data founder Todd Ault claims that recent concerns regarding quantum computing threats to Bitcoin are a deliberate \"hit job\" intended to discredit the decentralized cryptocurrency. He argues that this fear is manufactured by a government that cannot control the digital asset.",
     "importance": 3,
     "classified": true
   },
