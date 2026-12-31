@@ -120,6 +120,18 @@
     "classified": true
   },
   {
+    "title": "NSA names cryptographic algorithms at risk from AI advances",
+    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 30 Dec 2026 23:26:58 +0000",
+    "source": "Cointelegraph",
+    "category": "both",
+    "content": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg",
+    "summary": "The NSA has issued a warning regarding cryptographic algorithms that are vulnerable to advances in artificial intelligence. This development highlights the urgent need for blockchain platforms like Ethereum to transition to quantum-resistant security measures.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
     "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Wed, 30 Dec 2026 19:38:27 +0000",
@@ -216,6 +228,18 @@
     "classified": true
   },
   {
+    "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+    "pubDate": "Wed, 30 Dec 2026 22:00:42 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/jonathan-borba-7omTiFYwZyY-unsplash-scaled.jpg",
+    "summary": "Ethereum developers have launched a second test network for the forthcoming Hegota upgrade, which was recently split into two parts. Meanwhile, co-founder Vitalik Buterin has outlined plans for transitioning Ethereum wallets to quantum-safe encryption to protect against future cryptographic threats. The developments highlight ongoing technical upgrades aimed at securing and scaling the blockchain network.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
     "link": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
     "pubDate": "Wed, 30 Dec 2026 19:13:50 +0000",
@@ -300,14 +324,38 @@
     "classified": true
   },
   {
-    "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-    "pubDate": "Sun, 27 Dec 2026 21:20:35 +0000",
-    "source": "The Block",
-    "category": "both",
-    "content": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1371375507-scaled.jpg",
-    "summary": "Bitcoin mining difficulty experienced a 5.9% drop, setting up 2026 to potentially be the first down year in its history. This decline coincides with record-low miner revenues as an increasing number of Bitcoin miners pivot their operations toward artificial intelligence.",
+    "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+    "pubDate": "Wed, 30 Dec 2026 22:36:25 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nBitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally\nThe bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower.\nThis post Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Price-Soars-Above-46000-as-Strategy-MSTR-and-Strive-ASST-Jump-10.jpg",
+    "summary": "Bitcoin experienced a sudden late-day rally on Wednesday, surging 3.8% to reach $49,946.35. This price increase occurred despite Federal Reserve minutes signaling potential future rate hikes and overall declines in crypto stocks.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+    "link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+    "pubDate": "Wed, 30 Dec 2026 22:34:33 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nWaystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade\nWaystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum upgrade remains a set of draft BIPs with no activation details.\nThis post Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Bitcoin-Developers-Publish-Waystone-Proposal-to-Upgrade-Bitcoins-Cryptography-Dropping-Tripwire.jpg",
+    "summary": "Bitcoin developers have moved closer to a post-quantum upgrade after the Waystone and Hashstone proposal teams agreed on a shared basic approach for a new bitcoin output type. Although the upgrade remains in the draft BIP stage without specific activation details, this compromise marks a notable step forward in addressing future quantum computing threats to Bitcoin.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+    "link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+    "pubDate": "Wed, 30 Dec 2026 22:32:39 +0000",
+    "source": "Bitcoin Magazine",
+    "category": "crypto",
+    "content": "Bitcoin Magazine\n\nNSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s\nThe NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin's signatures.\nThis post NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/NSA-Urges-Faster-Migration-to-Post-Quantum-Cryptography-After-AI-Discoveries.jpg",
+    "summary": "The NSA and other U.S. government offices have urged companies to accelerate their transition to post-quantum cryptography. The warning specifically flags categories that include the elliptic curve cryptography utilized by Bitcoin's digital signatures.",
     "importance": 7,
     "classified": true
   },
@@ -344,42 +392,6 @@
     "content": "Bitcoin Magazine\n\nJudge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks\nJudge Lorna G. Schofield gave the Commodity Futures Trading Commission seven days to comply, suspending approvals for contracts with daily trading volume above $1 billion.\nThis post Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
     "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Judge-Halts-Single-Stock-Perpetuals-at-Coinbase-COIN-Kalshi-and-Bitnomial-Citing-Investor-Risks.jpg",
     "summary": "A federal judge has halted single-stock perpetual contracts at Coinbase, Kalshi, and Bitnomial, citing potential risks to investors. The ruling gives the Commodity Futures Trading Commission seven days to comply while suspending approvals for contracts exceeding $1 billion in daily trading volume.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
-    "link": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
-    "pubDate": "Tue, 29 Dec 2026 14:15:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nVietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline\nVietnam licensed SCEX, which holds $384.8 million in charter capital, and the exchange set Jan. 5, 2027, as the start of services for investors.\nThis post Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Pics-58.jpg",
-    "summary": "Vietnam has granted its first-ever crypto exchange license to SCEX, which holds $384.8 million in charter capital. The newly licensed exchange has set January 5, 2027, as the launch date for its services to domestic investors.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
-    "link": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
-    "pubDate": "Tue, 29 Dec 2026 13:45:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nPutin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years\nPutin signed a law on Dec. 28 setting criminal penalties for unregistered crypto miners and mining infrastructure operators, with an effective date of Jan. 7, 2027.\nThis post Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/12/Putin-Signs-Law-Making-Illegal-Crypto-Mining-in-Russia-a-Crime-With-Prison-Terms-of-Up-to-Five-Years.jpg",
-    "summary": "Russian President Vladimir Putin has signed a law establishing criminal penalties, including up to five years in prison, for illegal crypto mining and unregistered mining operations. The legislation is set to take effect on January 7, 2027.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
-    "link": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
-    "pubDate": "Tue, 29 Dec 2026 13:15:00 +0000",
-    "source": "Bitcoin Magazine",
-    "category": "crypto",
-    "content": "Bitcoin Magazine\n\nKazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve\nKazakhstan's Deputy Prime Minister Zhaslan Madiyev announced the project on Tuesday, five months after the government approved rules trading capped electricity prices for mined coins.\nThis post Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
-    "image": "https://bitcoinmagazine.com/wp-content/uploads/2026/07/Kazakhstan-Moves-to-Build-a-National-Crypto-Reserve-Funded-by-Bitcoin-Miners.jpg",
-    "summary": "Kazakhstan has launched its first strategic Bitcoin mining project, announced by Deputy Prime Minister Zhaslan Madiyev. The initiative follows new government rules allowing capped electricity prices to be traded for mined coins, aimed at feeding a $700 million state crypto reserve.",
     "importance": 7,
     "classified": true
   },
@@ -492,6 +504,18 @@
     "classified": true
   },
   {
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "pubDate": "2026-12-30T14:28:47.000Z",
+    "source": "The Verge AI",
+    "category": "ai",
+    "content": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.\nIn the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would  …\nRead the full story at The Verge.",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "The FBI is investigating a cyberattack against Google that resulted in the theft of source code from two Gemini AI models. While the full extent of the data breach remains unconfirmed, speculation has arisen regarding the potential theft of valuable AI model weights.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
     "pubDate": "2026-12-30T13:00:00.000Z",
@@ -600,6 +624,30 @@
     "classified": true
   },
   {
+    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+    "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 31 Dec 2026 02:14:05 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg",
+    "summary": "Bitcoin briefly surpassed $51,000 as $350 million in short positions were liquidated during an early Thursday rally. The upward price movement coincided with recent quantum-security developments and hawkish minutes from the Federal Reserve.",
+    "importance": 6,
+    "classified": true
+  },
+  {
+    "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+    "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 30 Dec 2026 22:11:27 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4DPAJVYCVY0BVKETX92X9X/trump-signing-papers-1.jpg",
+    "summary": "A new law signed by Donald Trump bans war and death bets on US prediction markets, though recent lucrative wagers on Polymarket regarding military strikes highlight ongoing regulatory challenges. These events have renewed insider trading concerns and exposed the limitations of the legislation's reach.",
+    "importance": 6,
+    "classified": true
+  },
+  {
     "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
     "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Wed, 30 Dec 2026 16:21:32 +0000",
@@ -632,18 +680,6 @@
     "content": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1WQ172V19CVE7MP2GGEG5E/hi-polygon-blockchain-explaine-1.jpg",
     "summary": "In 2026, Polygon processed a record 2.4 billion transactions by expanding its payments business in emerging markets to drive new revenue. This growth highlights the blockchain network's successful strategic shift toward global digital payments.",
-    "importance": 6,
-    "classified": true
-  },
-  {
-    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-    "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 12:51:46 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M597BM0AMWQ1YPAXSBBRRVZN/south-korea-1.jpg",
-    "summary": "South Korea's FTC has endorsed a proposal allowing cryptocurrency exchanges to hire market makers. The initiative aims to reduce the liquidity disparity between smaller and larger platforms and minimize price volatility for newly listed tokens.",
     "importance": 6,
     "classified": true
   },
@@ -780,42 +816,6 @@
     "classified": true
   },
   {
-    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-    "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 16:52:31 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp",
-    "summary": "Bitcoin faces a potential downward risk toward $45,000 driven by rising long-term US Treasury yields. This increase in bond yields is fueled by ongoing geopolitical uncertainty and monetary policy concerns.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-    "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 15:00:00 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYHEZWZC7PRSES9MKZJN404/cointelegraph-trade-secrets-dave-ripley-kraken.png",
-    "summary": "Kraken co-CEO discusses how stablecoins are shifting Wall Street's perspective on blockchain technology. Traditional banks, which once favored private networks that stripped away key blockchain features, are now changing their approach due to stablecoins.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-    "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 13:46:45 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22VM784R14VGQAGK2E33BPY/hi-metaplanet-vs-strategy-key-differences-in-their-approach-to-bitcoin-holdings-2.jpg",
-    "summary": "Japanese investment firm Metaplanet has invested in fintech startup Nudge to develop a credit card that rewards everyday spending with Bitcoin. Additionally, the planned card will enable users to settle their credit balances using the yen-pegged stablecoin JPYC.",
-    "importance": 5,
-    "classified": true
-  },
-  {
     "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
     "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
     "pubDate": "Tue, 29 Dec 2026 08:12:31 +0000",
@@ -852,17 +852,6 @@
     "classified": true
   },
   {
-    "title": "How to get the AI pop-ups in your Google Docs to go away",
-    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-    "pubDate": "Wed, 30 Dec 2026 15:27:00 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-    "image": "",
-    "summary": "",
-    "importance": 5
-  },
-  {
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
     "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
@@ -873,17 +862,6 @@
     "summary": "The popular to-do list application Things has integrated support for AI assistants ChatGPT and Claude. Users can now utilize these AI tools to generate tasks, organize projects, and manage their daily schedules directly within the app.",
     "importance": 5,
     "classified": true
-  },
-  {
-    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-    "pubDate": "2026-12-30T14:28:47.000Z",
-    "source": "The Verge AI",
-    "category": "ai",
-    "content": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed.\nIn the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would  …\nRead the full story at The Verge.",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "",
-    "importance": 5
   },
   {
     "title": "When AI can outthink us, what still makes humans special?",
@@ -931,6 +909,18 @@
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
     "summary": "The Wikimedia Foundation is facing significantly higher operational costs due to rising hardware demands and increased server strain. This surge in resource utilization is largely driven by the heavy scraping of Wikipedia data by artificial intelligence companies. Consequently, the foundation must pay much more to maintain and operate its 2,500 dedicated servers.",
     "importance": 5,
+    "classified": true
+  },
+  {
+    "title": "Fed officials float larger rate hikes as inflation progress stalls",
+    "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Wed, 30 Dec 2026 21:46:13 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB46S4B20W46GAH1G5VG2TCR/us-federal-reserve-rate-1.jpg",
+    "summary": "Federal Reserve officials have indicated potential for larger interest rate hikes due to stalled progress on inflation. Meanwhile, Bitcoin maintained its position near $48,500 following the release of the December meeting minutes.",
+    "importance": 4,
     "classified": true
   },
   {
@@ -1018,6 +1008,18 @@
     "classified": true
   },
   {
+    "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+    "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+    "pubDate": "Wed, 30 Dec 2026 22:31:02 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2297382972-scaled.jpg",
+    "summary": "The article outlines the cryptocurrency outlook for 2027, highlighting anticipated market recovery, increased real-world adoption, quantum security considerations, and the growth of the stablecoin market to $600 billion. It reflects the industry's strategic focus on maturation and technological resilience in the coming years.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
     "pubDate": "Wed, 30 Dec 2026 14:46:11 +0000",
@@ -1086,18 +1088,6 @@
     "content": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-452171240-scaled.jpg",
     "summary": "An Israeli officer indicted for placing Polymarket bets on an Iran strike also wagered on a Yemen strike just 23 minutes before a public warning. This detail reportedly went uncovered by Israeli media covering the soldier's indictment.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-    "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-    "pubDate": "Sun, 27 Dec 2026 18:59:19 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-965243508-scaled.jpg",
-    "summary": "Bitcoin and Ethereum exchange-traded funds experienced modest inflows totaling $282 million on Christmas Eve, marking a positive market rebound. Meanwhile, Grayscale's Zcash ETF emerged as the top-performing cryptocurrency fund of the previous trading week.",
     "importance": 4,
     "classified": true
   },
@@ -1378,6 +1368,18 @@
     "classified": true
   },
   {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "pubDate": "Wed, 30 Dec 2026 15:27:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "image": "",
+    "summary": "This article provides instructions on how to disable the \"write with Gemini\" artificial intelligence pop-ups in Google Docs. It offers a practical guide for users looking to remove unwanted AI integration from their word processor.",
+    "importance": 2,
+    "classified": true
+  },
+  {
     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
     "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
     "pubDate": "Tue, 29 Dec 2026 23:23:56 +0000",
@@ -1392,7 +1394,7 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Wed, 30 Dec 2026 13:20:30 +0000",
+    "pubDate": "Wed, 30 Dec 2026 22:19:54 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
