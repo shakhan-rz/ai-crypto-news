@@ -1,5 +1,17 @@
 [
   {
+    "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+    "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 31 Dec 2026 16:59:29 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
+    "summary": "Ethereum researcher Justin Drake has warned that privacy protocols relying on the BN254 elliptic curve face a critical vulnerability, putting up to $500 million at risk. He urged users to withdraw their funds immediately, cautioning that these pools could be drained within days or weeks, despite not providing publicly verifiable proof.",
+    "importance": 8,
+    "classified": true
+  },
+  {
     "title": "Bittensor co-founder pledges to repay users after $39M hack",
     "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Wed, 30 Dec 2026 18:25:50 +0000",
@@ -36,6 +48,18 @@
     "classified": true
   },
   {
+    "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+    "pubDate": "Thu, 31 Dec 2026 14:37:52 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2025/07/bittensor-tao-decentralized-ai.jpg",
+    "summary": "Developers of the Bittensor network failed to apply a previously released security fix, leaving a vulnerability exposed. This oversight allowed attackers to exploit a wallet migration flaw and steal 229,000 TAO tokens.",
+    "importance": 8,
+    "classified": true
+  },
+  {
     "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
     "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
     "pubDate": "Wed, 30 Dec 2026 09:01:02 +0000",
@@ -44,30 +68,6 @@
     "content": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/wesley-tingey-iR-Han1OJ7c-unsplash-scaled-e1796987113636.jpg",
     "summary": "Crypto hack losses reached a record $9 billion in 2026, more than tripling the totals from 2025 according to DefiLlama. The majority of these massive losses were caused by failures in infrastructure, processes, and key management rather than isolated smart-contract bugs.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "image": "",
-    "summary": "OpenAI CEO Sam Altman has proposed the creation of a new federal agency to oversee artificial intelligence, arguing that advanced AI models now surpass human intelligence in certain areas and demand direct government oversight. He emphasized on social media that ensuring AI safety requires the serious attention of the federal government.",
-    "importance": 8,
-    "classified": true
-  },
-  {
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
-    "source": "TechCrunch AI",
-    "category": "ai",
-    "content": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-    "image": "",
-    "summary": "According to employee accounts and independent research reports, Anthropic is currently operated by tens of thousands of AI agents while human staff struggle to keep pace. This internal dynamic highlights the rapidly growing autonomy and operational scale of artificial intelligence within leading frontier labs.",
     "importance": 8,
     "classified": true
   },
@@ -216,6 +216,30 @@
     "classified": true
   },
   {
+    "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+    "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+    "pubDate": "Thu, 31 Dec 2026 17:00:00 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November. In 2025, most of the growth was fueled by tokenized Treasuries. In 2026, Treasuries peaked in […]",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Article-cover-image-Free-metaphor-choice_Output_01_2026-12-29_14-36-36.png",
+    "summary": "In 2026, the onchain real-world asset (RWA) market, excluding stablecoins, grew significantly from $25 billion to $41.6 billion. However, Ethereum's dominance in RWA volume dropped sharply from 80% to 14% as other networks captured the market share.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+    "pubDate": "Thu, 31 Dec 2026 14:54:45 +0000",
+    "source": "The Block",
+    "category": "crypto",
+    "content": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2024/07/20240710_Cypherpunks_News_1.jpg",
+    "summary": "Security firm Kaspersky discovered a malicious Android app disguised as a VPN that functions as a backdoor to steal cryptocurrency wallet private keys. This threat highlights ongoing security risks for mobile crypto users.",
+    "importance": 7,
+    "classified": true
+  },
+  {
     "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
     "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
     "pubDate": "Thu, 31 Dec 2026 09:13:35 +0000",
@@ -284,30 +308,6 @@
     "content": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-951165786-scaled.jpg",
     "summary": "Ethereum researcher Antonio Sanso announced that his team has developed an AI-assisted cryptanalysis method that outperforms standard attacks on the P-521 elliptic curve, while work on the P-256 curve continues. However, the researchers are currently withholding the specific implementation details for security reasons.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
-    "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
-    "pubDate": "Tue, 29 Dec 2026 04:36:52 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1368575092-scaled.jpg",
-    "summary": "Russian President Vladimir Putin has signed a new law that criminalizes illegal cryptocurrency mining and unregistered infrastructure operations. Violators of the legislation face severe penalties, including up to five years in prison for aggravated offenses.",
-    "importance": 7,
-    "classified": true
-  },
-  {
-    "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-    "link": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-    "pubDate": "Mon, 28 Dec 2026 18:45:16 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1127024172-594x594-1.jpg",
-    "summary": "Vietnam has granted its first-ever cryptocurrency exchange license to Sacom Crypto Asset Exchange (SCEX). This approval marks a significant step forward as the country's regulated crypto market begins to take shape.",
     "importance": 7,
     "classified": true
   },
@@ -392,6 +392,18 @@
     "content": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
     "image": "",
     "summary": "Nicholas Card worked as a neural implant trainer, conducting 84 training sessions with an ALS patient who had microelectrode arrays implanted in his speech motor cortex. This emerging profession highlights the practical intersection of advanced neurotechnology and human assistance, aiding patients with impaired speech to communicate effectively.",
+    "importance": 7,
+    "classified": true
+  },
+  {
+    "title": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "pubDate": "Thu, 31 Dec 2026 19:27:58 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "image": "",
+    "summary": "Artificial intelligence is beginning to generate its own original concepts, including a novel and unusual form of mathematics. This development suggests that AI systems are moving beyond mere data processing into generating genuinely novel theoretical insights.",
     "importance": 7,
     "classified": true
   },
@@ -672,14 +684,14 @@
     "classified": true
   },
   {
-    "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-    "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 22:09:54 +0000",
-    "source": "Cointelegraph",
+    "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+    "link": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+    "pubDate": "Thu, 31 Dec 2026 17:41:02 +0000",
+    "source": "The Block",
     "category": "crypto",
-    "content": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1WQ172V19CVE7MP2GGEG5E/hi-polygon-blockchain-explaine-1.jpg",
-    "summary": "In 2026, Polygon processed a record 2.4 billion transactions by expanding its payments business in emerging markets to drive new revenue. This growth highlights the blockchain network's successful strategic shift toward global digital payments.",
+    "content": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2305766253-594x594-1.jpg",
+    "summary": "Senator Richard Blumenthal has criticized the prediction market platform Polymarket, labeling it a notorious haven for insider trading. The scrutiny follows suspicious bets placed on the platform ahead of US strikes on Cuba.",
     "importance": 6,
     "classified": true
   },
@@ -704,18 +716,6 @@
     "content": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
     "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2301078477-scaled.jpg",
     "summary": "Initia is shutting down its blockchain following a series of exploits that resulted in losses of approximately $6.8 million. In response to the security failures, the network is migrating its token to Ethereum.",
-    "importance": 6,
-    "classified": true
-  },
-  {
-    "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-    "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-    "pubDate": "Mon, 28 Dec 2026 09:51:23 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/getty-images-xq37Grcd5JM-unsplash-scaled-e1798450860600.jpg",
-    "summary": "South Korea's Financial Services Commission has announced plans to establish a public-private consultative body in January 2027 to develop post-quantum cryptography roadmaps and guidelines for the financial and cryptocurrency sectors. This initiative aims to protect sensitive financial and crypto infrastructure from future quantum computing threats. The move highlights growing proactive regulatory measures in the region regarding advanced cybersecurity.",
     "importance": 6,
     "classified": true
   },
@@ -840,38 +840,26 @@
     "classified": true
   },
   {
-    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-    "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 22:12:43 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5W4P12K292NZBRSP8W9DG6M/michael-saylors-big-bet-institutional-investments-role-in-bitcoins-price3-1.jpg",
-    "summary": "MicroStrategy recently spent $1.17 billion to repurchase its preferred stock over a four-week period, which significantly outpaced its investment in Bitcoin. Despite adding 2,500 BTC to its treasury, the company's Bitcoin holdings per share fell by 5%.",
+    "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+    "link": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+    "pubDate": "Thu, 31 Dec 2026 19:31:02 +0000",
+    "source": "The Block",
+    "category": "both",
+    "content": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-yBIvVaFNWjU-unsplash-scaled.jpg",
+    "summary": "Crypto stocks faced a difficult year in 2026, with major declines seen in companies like Strategy and Coinbase, while Riot Platforms managed to buck the downward trend through artificial intelligence data center deals. Other crypto-related equities, such as GEMI and XXII, suffered severe drops of over 90%.",
     "importance": 5,
     "classified": true
   },
   {
-    "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
-    "link": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
-    "pubDate": "Tue, 29 Dec 2026 08:12:31 +0000",
+    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+    "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+    "pubDate": "Thu, 31 Dec 2026 19:01:38 +0000",
     "source": "The Block",
     "category": "crypto",
-    "content": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/daniel-bernard-RbaGeW_LbGs-unsplash-scaled-e1798530711345.jpg",
-    "summary": "South Korea is easing restrictions to promote blockchain adoption among financial institutions. Additionally, the country's Fair Trade Commission plans to allow liquidity providers to reduce market concentration in large crypto exchanges.",
-    "importance": 5,
-    "classified": true
-  },
-  {
-    "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-    "link": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-    "pubDate": "Mon, 28 Dec 2026 09:45:58 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/nomura.png",
-    "summary": "Japanese financial giant Nomura is reportedly selling its crypto subsidiary, Laser Digital, to UK-based Marex due to low profitability. Despite the divestment, Nomura plans to maintain its involvement in the cryptocurrency sector through a continued collaboration with Marex.",
+    "content": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
+    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1312574813-scaled.jpg",
+    "summary": "CryptoQuant has released its price projections for bitcoin, estimating a peak of $99,000 by 2027 in an upside scenario. The forecasts, which also include base and downside estimates of $84,000 and $74,000, depend heavily on Federal Reserve policies and quantum computing developments.",
     "importance": 5,
     "classified": true
   },
@@ -948,6 +936,30 @@
     "classified": true
   },
   {
+    "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+    "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 31 Dec 2026 18:00:00 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2SP0FZHMAZC8J9H1XWRB6T/ethereum-10-year-anniversary-of-whitepaper-2.png",
+    "summary": "Crypto executives share their priorities and New Year's resolutions for 2027, focusing on integrating stablecoins into everyday life and preparing blockchains for quantum computing. These goals highlight the industry's forward-looking strategies to enhance mainstream adoption and technological security.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+    "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "pubDate": "Thu, 31 Dec 2026 17:32:01 +0000",
+    "source": "Cointelegraph",
+    "category": "crypto",
+    "content": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6B3FBDNEDC8A5Q6QTJ173V/article-covers-256252-bitcoin-taco-pumps-71k-oil-crashes-trump-pauses-iran-strikes-960x640.webp",
+    "summary": "Bitcoin fought to maintain the key psychological level of $50,000 as U.S. stocks experienced a slump during the final Wall Street trading session of 2026. The cryptocurrency aimed to close its yearly candle above this critical threshold amidst broader market declines.",
+    "importance": 4,
+    "classified": true
+  },
+  {
     "title": "Fed officials float larger rate hikes as inflation progress stalls",
     "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "pubDate": "Wed, 30 Dec 2026 21:46:13 +0000",
@@ -992,18 +1004,6 @@
     "content": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp",
     "summary": "According to Glassnode, Bitcoin buyers on exchanges like Coinbase and Binance could help push the cryptocurrency past the $50,000 threshold. This potential breakout is supported by relatively weak selling pressure near the upper end of its current trading range.",
-    "importance": 4,
-    "classified": true
-  },
-  {
-    "title": "21Shares to shutter 9 US crypto ETFs in January",
-    "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Tue, 29 Dec 2026 23:02:40 +0000",
-    "source": "Cointelegraph",
-    "category": "crypto",
-    "content": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
-    "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1.jpg",
-    "summary": "Asset manager 21Shares is shutting down nine of its US cryptocurrency exchange-traded funds (ETFs) in January. The closures follow a routine review and include products focused on Ethereum and Solana staking, as well as a Dogecoin ETF.",
     "importance": 4,
     "classified": true
   },
@@ -1068,18 +1068,6 @@
     "classified": true
   },
   {
-    "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-    "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-    "pubDate": "Mon, 28 Dec 2026 15:58:28 +0000",
-    "source": "The Block",
-    "category": "crypto",
-    "content": "Strategy and Strive take different approaches to deploying capital as both sell more common stock.",
-    "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321733343.jpg",
-    "summary": "Strategy chose to forgo bitcoin purchases in favor of a $243 million buyback of its STRC shares while selling common stock. Meanwhile, Strive took a different capital deployment approach by adding 94 BTC to its holdings.",
-    "importance": 4,
-    "classified": true
-  },
-  {
     "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
     "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
     "pubDate": "Wed, 30 Dec 2026 10:00:00 +0000",
@@ -1100,6 +1088,18 @@
     "content": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
     "summary": "A Johns Hopkins history professor utilized Anthropic's AI software Claude to successfully organize a massive conference while relaxing at the beach. This anecdote highlights the rapid integration of artificial intelligence into everyday professional tasks, contributing to a sense of 'future shock' among the public.",
+    "importance": 4,
+    "classified": true
+  },
+  {
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "pubDate": "Thu, 31 Dec 2026 18:30:00 +0000",
+    "source": "TechCrunch AI",
+    "category": "ai",
+    "content": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "image": "",
+    "summary": "This article provides a running list of high-profile artificial intelligence projects, startups, and initiatives that have either shut down or failed to meet expectations. It highlights struggles across the industry, ranging from Apple's repeatedly delayed Siri AI to messy product launches by companies like OpenAI.",
     "importance": 4,
     "classified": true
   },
@@ -1406,7 +1406,7 @@
   {
     "title": "Here’s what happened in crypto today",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "pubDate": "Thu, 31 Dec 2026 06:00:00 +0000",
+    "pubDate": "Thu, 31 Dec 2026 14:10:18 +0000",
     "source": "Cointelegraph",
     "category": "crypto",
     "content": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
